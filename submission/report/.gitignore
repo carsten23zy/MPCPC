@@ -1,0 +1,2 @@
+# Compiled output; rebuild with: typst compile --root . submission/report/main.typ (from the repo root)
+*.pdf

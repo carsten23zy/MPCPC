@@ -1,0 +1,88 @@
+{
+  "c0": -62.42048645900291,
+  "c_cpu": 1.3728280452506438,
+  "c_gpu": 1.0216559124395805,
+  "kappa_gpu": 0.0,
+  "kappa_cpu": 0.15,
+  "rmse_w": 15.1529532273976,
+  "n": 4008,
+  "act": {
+    "levoit_w": [
+      0.0,
+      1.398,
+      2.796,
+      3.394,
+      3.992,
+      4.949,
+      5.906,
+      7.414,
+      8.922,
+      10.975000000000001,
+      13.028,
+      16.2415,
+      19.455
+    ],
+    "fan_duty": {
+      "chassis": [
+        0.0,
+        20.0,
+        40.0,
+        60.0,
+        90.0,
+        100.0
+      ],
+      "cpu": [
+        0.0,
+        20.0,
+        40.0,
+        60.0,
+        90.0,
+        100.0
+      ],
+      "gpu": [
+        0.0,
+        30.0,
+        50.0,
+        70.0,
+        100.0,
+        100.0
+      ]
+    },
+    "fan_w": {
+      "chassis": [
+        0.0,
+        0.0,
+        0.0,
+        1.546,
+        3.093,
+        3.093
+      ],
+      "cpu": [
+        0.0,
+        4.354,
+        4.354,
+        4.354,
+        4.354,
+        4.354
+      ],
+      "gpu": [
+        0.0,
+        1.53,
+        1.53,
+        4.478,
+        5.064,
+        6.426
+      ]
+    },
+    "source": "C:\\Users\\CarstenZ\\OneDrive - Imperial College London\\SIoT\\commissioning\\results\\power_map.csv"
+  },
+  "leak_fit": {
+    "kappa": 0.0,
+    "estimate": -0.0138,
+    "lo": -1.384,
+    "hi": 0.588,
+    "n": 2102,
+    "method": "model.power.fit_leakage (GPU-fan instrument, power-limited and idle blocks left out), fit3 training split, 9 Dec 2026",
+    "replaces": "OLS within-label slope 1.746 W/K (reverse causation: power drives temperature)"
+  }
+}

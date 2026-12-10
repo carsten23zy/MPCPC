@@ -1,0 +1,137 @@
+# Signals for the dynamics model (design: "Learned dynamics model", Signals table). Not secret.
+#
+# Each entry maps a model signal to columns of the 5 s block table built by processing/blocks5s.py
+# (`<source>.<field>` means). A list is averaged over the columns present (e.g. the front/back pair
+# on each panel). Sensor names are the node's (processing/sensor_offsets.toml): amb, lev_out,
+# cpu_front/back (port panel), gpu_front/back (starboard panel), top_front/back (exhaust).
+
+[sample]
+period_s = 5
+
+# Measured outputs y (absolute °C; the model works in rise above ambient).
+[outputs]
+cpu_die = ["ws_hwinfo.t_cpu_pkg"]
+gpu_die = ["ws_nvml.t_gpu", "ws_hwinfo.t_gpu"]          # first present column wins (NVML first)
+exh = ["sensors_array.t_top_front", "sensors_array.t_top_back"]
+port = ["sensors_array.t_cpu_front", "sensors_array.t_cpu_back"]     # port panel = CPU side
+stbd = ["sensors_array.t_gpu_front", "sensors_array.t_gpu_back"]     # starboard panel = GPU side
+lev = ["sensors_array.t_lev_out"]
+
+# How a list is combined: "mean" over present columns, or "first" present column.
+[combine]
+gpu_die = "first"
+
+# Controlled inputs u. The model's fan inputs are RPM (what the fans did), not the command.
+[inputs]
+levoit = ["levoit_state.level"]
+rpm_chassis = ["ws_hwinfo.rpm_chassis"]
+rpm_cpu = ["ws_hwinfo.rpm_cpu_fan"]
+rpm_gpu = ["ws_hwinfo.rpm_gpu_fan"]
+
+# Measured disturbances w.
+[disturbances]
+p_cpu = ["ws_hwinfo.p_cpu_pkg_w"]
+p_gpu = ["ws_nvml.p_gpu_w", "ws_hwinfo.p_gpu_w"]
+# Ambient reference: lev_out (room air drawn by the Levoit, upstream of the case), not amb. The
+# Levoit stirs the stratified air under the desk at the amb sensor (amb - lev_out: -0.4 °C with it off,
+# +0.75 °C at levels 9-12; lev_out SD 0.2 °C per session), so amb would move the reference with an
+# actuator. First fits, 8 Dec 2026: lev_out gives the lower validation error (GPU die at 60 steps,
+# RC-only 2.18 vs 2.37 °C; N4SID 2.90 vs 3.27). model.train --amb overrides it per run.
+t_amb = ["sensors_array.t_lev_out"]
+
+# Extra columns carried along (power, commands, throughput flags) for the power model and metrics.
+[extra]
+p_wall = ["power_workstation.p_w"]
+p_levoit = ["power_levoit.p_w"]
+off_chassis = ["fans_state.chassis"]
+off_cpu = ["fans_state.cpu"]
+off_gpu = ["fans_state.gpu"]
+fans_stale = ["fans_state.stale"]
+clk_gpu = ["ws_nvml.clk_gpu_mhz", "ws_hwinfo.clk_gpu_mhz"]
+clk_cpu = ["ws_hwinfo.clk_cpu_eff_mhz"]
+thr_gpu_thermal = ["ws_nvml.thr_sw_thermal", "ws_hwinfo.lim_gpu_thermal"]
+thr_cpu_thermal = ["ws_hwinfo.thr_cpu_pkg_thermal"]
+
+# Blocks where a source delivered fewer samples than this are treated as missing for that source's
+# columns. On 8 Dec 2026 (excitation session 2, 16:33-16:39) an all-core 7-Zip block starved the
+# HWiNFO logger: it wrote a row every 5-10 s with stale values (CPU power 66.9 W four rows running),
+# so 5 s blocks held one repeated sample. 3 of 5 keeps every normal block (95 % have 5).
+# Training loss: each output's error is divided by this scale (°C) before squaring. Dividing by the
+# output's spread over the training data (the first fits) gave the GPU die 1 % of the loss and the
+# side-panel air 70 %: the model was fitted to the panels, not to the die it exists to predict. These
+# are the errors that matter equally: the GPU die (the controlled output) at 0.5 °C, the CPU package
+# at 2 °C (its 5 s noise), the air nodes at 1 °C.
+[loss_scale_c]
+cpu_die = 2.0
+gpu_die = 0.5
+exh = 1.0
+port = 1.0
+stbd = 1.0
+lev = 1.0
+
+[min_samples]
+ws_hwinfo = 3
+
+[combine_extra]
+p_gpu = "first"
+clk_gpu = "first"
+thr_gpu_thermal = "first"
+
+# Fans: flat floor of the Experiment configuration (duty %), and RPM at 100 % (normalises RPM to
+# 0-1 airflow). duty_rpm is FanControl's own calibration (workstation/config/fancontrol/stock.json),
+# used to turn a commanded duty into RPM when planning.
+[fans.chassis]
+floor = 20
+rpm_max = 2006
+duty_rpm = [[0, 549], [10, 551], [20, 697], [30, 911], [40, 1104], [50, 1266], [60, 1412], [70, 1551], [80, 1682], [90, 1801], [100, 2006]]
+
+[fans.cpu]
+floor = 20
+rpm_max = 1652
+duty_rpm = [[0, 341], [10, 345], [20, 537], [30, 750], [40, 928], [50, 1070], [60, 1211], [70, 1329], [80, 1438], [90, 1536], [100, 1652]]
+
+[fans.gpu]
+floor = 30
+rpm_max = 2994
+duty_rpm = [[0, 1084], [30, 1085], [40, 1284], [50, 1572], [60, 1862], [70, 2145], [80, 2436], [90, 2728], [100, 2994]]
+
+# Stock curves (FanControl Stock configuration = C0): duty % against temperature, piecewise linear.
+[stock]
+chassis = { source = "cpu_die", points = [[40, 20], [55, 30.3], [70, 45], [90, 75.36], [100, 95]] }
+cpu = { source = "cpu_die", points = [[40, 20], [55, 30.3], [70, 45], [90, 75.36], [100, 95]] }
+gpu = { source = "gpu_die", points = [[40, 30], [59.96, 40], [80.26, 60], [100, 95]] }
+step_per_s = 8          # FanControl's command step (SelectedCommandStepUp/Down), % per second
+
+# Experiment configuration safety curve: each fan ramps to 100 % from 3 °C below its limit.
+[safety]
+cpu_limit = 95.0       # raised from 90 on 8 Dec 2026 (CPU Limit Ramp 92->95 °C in experiment.json)
+gpu_limit = 84.0       # raised from 82 on 8 Dec 2026 (GPU Limit Ramp 81->84 °C in experiment.json)
+ramp_c = 3.0
+# HysteresisConfig of both Limit Ramps (9 Dec 2026, after session 2's 33-99 % GPU fan oscillation):
+# step up at once (0 °C, 1 s), step down only after a 3 °C fall held for 15 s; IgnoreHysteresisAtLimits off.
+hyst_up_c = 0.0
+hyst_down_c = 3.0
+resp_down_s = 15.0
+
+# Sensor noise for the EKF's R (standard deviation of a 5 s mean, °C). Array: closed-box test
+# (0.09-0.13 °C at 1 Hz). Die sensors, from second differences of the 5 s blocks over both
+# excitation sessions (an upper bound: it includes dynamics faster than a block): CPU package
+# (hottest core) 1.6 °C idle, 3.0 °C overall; GPU 0.26 °C idle, 1.0 °C overall. Was 0.6 / 0.3.
+[noise_sd]
+cpu_die = 2.0
+gpu_die = 0.5
+exh = 0.06
+port = 0.06
+stbd = 0.06
+lev = 0.06
+
+# First-order lag of the array boards (s), from commissioning/sensor_lag.py. 0 = no lag state.
+# Measured 8 Dec 2026 by the finger-release test (commissioning/results/sensor_lag.csv):
+# lev_out in the Levoit's stream (level 6) 35-48 s depending on where the fit starts (40 s taken);
+# amb in still air 100-110 s. exh, port and stbd were not measured; they sit in fan-driven air, so
+# they take the in-stream value (a stated approximation).
+[sensor_tau_s]
+exh = 40.0
+port = 40.0
+stbd = 40.0
+lev = 40.0

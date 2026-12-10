@@ -1,0 +1,33 @@
+# Levoit remote, learned with the VS1838B on 2026-11-12 (output of `dump`).
+# All three are standard NEC, address 0x05:
+#   power       nec 0x05 0x01
+#   speed_up    nec 0x05 0x04
+#   speed_down  nec 0x05 0x06
+# Restore on a fresh board with: save <name> <durations>
+power: 8953,4467,570,1669,569,555,569,1670,568,556,567,555,569,555,569,555,568,556,568,555,568,1670,569,555,568,1670,569,1668,569,1670,569,1669,569,1671,569,1669,569,555,568,556,568,555,569,555,568,555,569,555,568,555,569,555,568,1670,570,1668,571,1666,571,1667,570,1669,568,1670,570,1664,570
+speed_up: 8954,4468,571,1668,569,554,570,1668,571,553,570,554,570,553,571,554,569,554,570,554,570,1668,571,553,570,1669,570,1668,570,1669,570,1667,571,1669,570,554,570,554,570,1668,570,555,569,554,570,553,571,554,569,554,571,1668,570,1668,571,553,570,1669,571,1668,570,1668,571,1669,569,1666,569
+speed_down: 8933,4491,549,1668,570,555,568,1671,569,555,568,556,569,555,568,556,568,556,568,556,568,1670,569,555,569,1669,569,1670,569,1669,570,1668,570,1669,570,555,568,1670,569,1670,569,555,569,555,569,555,569,555,568,555,569,1669,569,555,569,555,569,1669,568,1670,569,1669,569,1670,568,1666,569
+
+# Power table and behaviour, `fan cal` + `fan test all` on 2026-12-02 (P110 on the Levoit,
+# fan at its test placement). Stored on the node in NVS (namespace "levoit"); restore by rerunning
+# `fan cal`, or with `fan set` for the flags.
+#   level      W     gap
+#       0   0.00    0.00   (off)
+#       1   2.26    2.26
+#       2   2.76    0.50
+#       3   3.40    0.64
+#       4   4.18    0.78
+#       5   5.08    0.90
+#       6   6.21    1.12
+#       7   7.60    1.39
+#       8   9.18    1.58
+#       9  10.97    1.79
+#      10  13.27    2.30
+#      11  15.98    2.71
+#      12  18.72    2.74
+#   noise (sd of a 3-4 s reading) 0.03 W; levels read from below are 0.3-0.7 W lower at 6-11
+#   wrap:   up from 12 -> 12, down from 1 -> 1: STOPS at the ends            (wraps=0)
+#   resume: off at 4 -> on at 4, off at 9 -> on at 9: RESUMES the last level
+#   wake:   display sleeps 3-4 s after a press; the next press is swallowed  (wake=1, wake_idle=2)
+#           applies to power too while running (power x2 switches off); not while off
+#   steps:  3, 11, 1, 12, 6, 0, 7, 2, 0 -> 9/9 reached and verified, 18-40 s each

@@ -1,0 +1,15 @@
+# External APIs polled by hub/pollers/ext_poller.py (both free, no API key). Not secret: the MQTT
+# password of user `apis` lives in /opt/cooling/.env on the hub.
+
+period_s = 300        # the data changes every 15 min (weather) or 30 min (carbon)
+timeout_s = 10
+
+[weather]             # Open-Meteo current conditions -> cooling/ext/weather
+enabled = true
+latitude = 51.50      # Imperial College London, South Kensington (51.4988, -0.1749), 2 decimals
+longitude = -0.17
+
+[carbon]              # NESO Carbon Intensity API (GB) -> cooling/ext/carbon
+enabled = true
+region_id = 13        # 13 = London (regional forecast + generation mix); 0 = national only
+history_h = 3         # slots re-fetched each poll so the national actual is filled in later

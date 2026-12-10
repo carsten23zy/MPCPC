@@ -1,0 +1,13 @@
+{
+    "terminal.integrated.profiles.windows": {
+        "ESP-IDF": {
+            "path": "pwsh.exe",
+            "args": [
+                "-NoExit",
+                "-ExecutionPolicy", "Bypass",
+                "-Command", ". '${workspaceFolder}\\firmware\\esp32\\idf-env.ps1'"
+            ],
+            "icon": "chip"
+        }
+    }
+}

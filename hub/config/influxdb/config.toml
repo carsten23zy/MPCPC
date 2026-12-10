@@ -1,0 +1,7 @@
+# /etc/influxdb/config.toml on the hub. Memory caps sized for the 1 GB Orange Pi Zero3.
+bolt-path = "/var/lib/influxdb/influxd.bolt"
+engine-path = "/var/lib/influxdb/engine"
+storage-cache-max-memory-size = 67108864
+storage-cache-snapshot-memory-size = 16777216
+query-concurrency = 2
+query-memory-bytes = 67108864

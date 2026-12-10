@@ -1,0 +1,121 @@
+# Excitation scheduler (workstation/scheduler/excite.py). Not secret: the MQTT password is
+# WS_MQTT_PASS in C:\cooling\telemetry\.env (same broker user as the telemetry publisher).
+
+[mqtt]
+host = "192.168.8.108"
+port = 8883
+username = "workstation"
+client_id = "ws-scheduler"
+ca_path = 'C:\cooling\telemetry\ca.crt'
+
+# Design doc, "Actuator excitation". Each actuator steps to a different value from its set after
+# its own uniform hold time; about stock_fraction of the time everything is at rest (Levoit off,
+# offsets 0). Runs on FanControl's Experiment configuration, so offset 0 is each fan's flat floor
+# (chassis 20 %, CPU cooler 20 %, GPU 30 %), not the stock curve; "stock" periods are floor periods.
+[excitation]
+levoit_levels = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]   # 0 = off
+offsets = [0, 10, 20, 30, 40, 50, 60, 70]                      # points above each fan's floor; reaches stock's load duties
+hold_min_s = 180
+hold_max_s = 480
+stock_fraction = 0.2
+stock_hold_min_s = 120
+stock_hold_max_s = 600
+start_stock = true          # begin each session with a stock period
+fan_refresh_s = 5           # the FanControl plugin falls back to full cooling after 15 s of silence
+levoit_refresh_s = 60
+state_refresh_s = 5
+cmd_expiry_s = 15           # MQTT 5 message expiry on cooling/fans/cmd and cooling/levoit/cmd
+on_exit_levoit = -1         # on stop: -1 = release the Levoit to manual, 0 = switch it off
+
+# Workload blocks (workstation/scheduler/workloads.py), drawn at random by weight (default 1), each for a
+# duration uniform over [min_s, max_s]. Throughput per run goes to cooling/jobs/perf.
+# Blocks with eval_only = true are never drawn by excite.py; run_block.py runs them by name.
+[workload]
+cinebench_exe = 'C:\Programs (Others)\CinebenchR23\Cinebench.exe'
+furmark_exe = 'C:\Programs (Others)\FurMark\furmark.exe'   # FurMark 2.11 command line, not FurMark_GUI.exe
+furmark_demo = "furmark-gl"
+furmark_width = 1280
+furmark_height = 720
+python_exe = 'C:\Users\CarstenZ\AppData\Local\Programs\Python\Python312\python.exe'   # torch 2.6 + CUDA 12.4
+train_model = "resnet50"
+train_batch = 64
+sevenzip_exe = "7z"          # NanaZip 7.0's 7z alias on this machine; 7-Zip's 7z.exe works the same
+# LLM inference (T4): llama.cpp b13056, Windows CUDA 12.4 release, with the three DLLs of the
+# matching cudart-llama-bin zip (cudart64_12, cublas64_12, cublasLt64_12) copied beside
+# llama-bench.exe, and a ~7-8B Q4_K_M GGUF model. If either file is missing an llm block only idles.
+# Checked 2026-12-07 on the RTX 4090: pp512 ~12,100 tokens/s, tg128 ~171 tokens/s.
+# T4 heat check (9 Dec 2026, Stock, Levoit off): -p 512 -n 128 -r 3 only reached 71 °C peak, 61 °C steady
+# at ~210 W (each run is mostly model loading and memory-bound generation), far below the GPU's 78 °C
+# T_ref, so T4 is now prefill-heavy (long prompts, as in RAG or summarisation): -p 8192 holds ~440 W,
+# near the card's 450 W limit, at ~10,900 tokens/s.
+llama_bench_exe = 'C:\Programs (Others)\llama.cpp\llama-b13056-bin-win-cuda-12.4-x64\llama-bench.exe'
+llm_model = 'C:\Programs (Others)\llama.cpp\models\Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf'
+llm_prompt_tokens = 8192     # llama-bench -p 8192: prompt-processing test (compute-bound, ~440 W)
+llm_gen_tokens = 32          # llama-bench -n 32: generation test (memory-bound, ~250 W; kept short)
+llm_reps = 20                # llama-bench -r 20: ~20 s runs, so model loading is a small share
+llm_gpu_layers = 99          # llama-bench -ngl 99: the whole model on the GPU
+# TODO: MLPerf Client as a second T4 runner; not installed on this machine.
+heartbeat_s = 5
+
+[[workload.blocks]]
+label = "idle"
+kind = "idle"
+class = "idle"
+min_s = 300
+max_s = 1800
+
+[[workload.blocks]]
+label = "cinebench"          # Cinebench R23 multi-core, one pass (~49 s) after another
+kind = "cinebench"
+class = "cpu"
+weight = 0.25                # quarter weight: on all-core load the CPU sits at TjMax and FanControl's
+                             # CPU safety ramp (92->95 °C) holds the chassis and CPU fans at 100 %,
+                             # so these blocks carry little fan excitation (commissioning, 8 Dec 2026).
+                             # 0.5 until session 1, where CPU-only blocks still took 51 % of the time
+min_s = 300
+max_s = 1200
+
+[[workload.blocks]]
+label = "furmark"            # FurMark 2 timed benchmark loops of loop_s; frames and FPS per loop
+kind = "furmark"
+class = "gpu"
+min_s = 300
+max_s = 1200
+loop_s = 60
+
+[[workload.blocks]]
+label = "train"              # PyTorch ResNet-50, synthetic data, fp16; images/s every log_every iterations
+kind = "train"
+class = "mixed"
+min_s = 900
+max_s = 3600
+log_every = 100              # ~4.6 s per message on the RTX 4090 (about 1400 images/s)
+
+[[workload.blocks]]
+label = "sevenzip"           # `7z b 1` passes, ~21 s each; MIPS per pass. CPU-bursty
+kind = "sevenzip"
+class = "cpu"
+weight = 0.25                # as cinebench
+min_s = 300
+max_s = 900
+
+[[workload.blocks]]
+label = "combo"              # FurMark loops + 7-Zip passes at once: both chips loaded together, so CPU and
+kind = "combo"               # GPU power vary independently (they correlated at -0.6 in session 1)
+class = "mixed"
+min_s = 300
+max_s = 900
+loop_s = 60                  # FurMark loop, as the furmark block
+threads = [2, 4, 6, 8]       # 7-Zip -mmt<n>, one drawn per block. With FurMark running (its own ~45 W of CPU),
+                             # 4 threads gave 93 W and 8 threads 114 W of CPU package power, at or above
+                             # 92 °C in only 3-10 % of samples (brief spikes); all 20 threads alone give
+                             # ~145 W at TjMax. 12+ threads would pin the CPU ramp (8 Dec 2026)
+
+# Held out (T4, the unseen workload): never drawn by excite.py, whatever its weight.
+[[workload.blocks]]
+label = "llm"                # llama-bench runs back to back; pp and tg tokens/s per run
+kind = "llm"
+class = "gpu"
+min_s = 600
+max_s = 1200
+eval_only = true

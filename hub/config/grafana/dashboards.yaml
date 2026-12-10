@@ -1,0 +1,16 @@
+# /etc/grafana/provisioning/dashboards/cooling.yaml on the hub (mode 640, root:grafana).
+# Loads every dashboard JSON in /var/lib/grafana/dashboards/cooling (copied from
+# hub/config/grafana/dashboards/) into the folder "Cooling". The dashboards pick the InfluxDB
+# data source through their "Data source" variable, so they do not depend on its uid.
+apiVersion: 1
+providers:
+  - name: cooling
+    orgId: 1
+    folder: Cooling
+    type: file
+    disableDeletion: true
+    allowUiUpdates: false
+    updateIntervalSeconds: 60
+    options:
+      path: /var/lib/grafana/dashboards/cooling
+      foldersFromFilesStructure: false

@@ -1,0 +1,85 @@
+# Controller settings (design: "MPC controller", "Safety", "Evaluation protocol"). Not secret: the
+# MQTT password of broker user `controller` is CTRL_MQTT_PASS in C:\cooling\telemetry\.env.
+
+[mqtt]
+host = "192.168.8.108"
+port = 8883
+username = "controller"
+client_id = "ws-controller"
+ca_path = 'C:\cooling\telemetry\ca.crt'
+env_file = 'C:\cooling\telemetry\.env'
+password_env = "CTRL_MQTT_PASS"
+cmd_expiry_s = 15             # MQTT 5 message expiry on actuator commands (as the scheduler)
+
+[model]
+run = "fit3_rc"               # folder under model/runs: fit3's RC-only variant (9 Dec 2026). The residual
+                              # was not robust (better by 0.09 °C on fit3's validation, worse by 0.12 °C
+                              # on the session swap's), so the physics-only model; GPU die 1.58 °C at 5 min
+
+# Hard limits and soft targets, fixed before any results (design: Constraints), set at commissioning
+# on 8 Dec 2026 by one rule for both chips: the hard limit is where the chip starts protecting itself.
+# GPU: 84 °C, the card's own temperature target (Stock FurMark held 84-85 °C with 40-46 s of thermal
+# throttling per 4 min window); was 82, T_ref 75. CPU: 100 °C, TjMax (Stock Cinebench held 100 °C with
+# about 198 s of throttling per 4 min window whatever the Levoit did); was 90 then 95, T_ref 80 then 85.
+# The CPU cannot be cooled below TjMax under all-core load, so its target has a small weight
+# (mpc.lambda_t_cpu) and its throttle time is reported, not controlled.
+[limits]
+cpu_max = 100.0
+gpu_max = 84.0
+cpu_ref = 85.0
+gpu_ref = 78.0
+
+[mpc]
+horizon = 60                  # steps of 5 s (5 min)
+segments = 6                  # move blocking: 6 segments of 10 steps
+samples = 256
+iterations = 4
+elite_frac = 0.10
+substeps = 1                  # model substeps per 5 s step inside the planner (the EKF uses the run's)
+# substeps was 2. On fit3_rc (1 thread, 100 bench states, 9 Dec 2026) that gave p99 1.14-1.21 s, over the
+# 1 s target. 1 substep gives p99 0.81 s. On the fitted 5-substep model, its plans cost +0.1 % (median)
+# vs 2 substeps and are worse in 22 % of states, the same as a seed change at 2 substeps (21 %).
+# Trade-off: the planner's model is coarser (semi-implicit Euler, stays stable); the EKF is unaffected.
+# Fewer samples barely saves time (per-step overhead dominates: 128 samples p99 1.04 s, worse plans),
+# and 3 iterations hits 0.86 s but costs +1.1 % median, p90 +56 %.
+offset_max = 70               # offsets above the floor seen in excitation (training range)
+offset_rate = 10              # max change per 5 s step, points
+levoit_dwell_steps = 6        # at most one Levoit change per 30 s
+lambda_e = 0.001              # per J of wall energy (times c_k)
+lambda_t = 1.0                # per K^2 above the GPU's T_ref, per step
+lambda_t_cpu = 0.1            # per K^2 above the CPU's T_ref (the CPU sits at TjMax under all-core load)
+lambda_d = 2.0                # per normalised move^2 (levoit/12, offsets/offset_max)
+lambda_lev_switch = 0.5       # per Levoit level change (added 9 Dec 2026, before any evaluation run). In the quick
+                              # sim matrix on fit3_rc the MPCs toggled the Levoit 0 <-> 1-2 (2.8 W) 6-17 times per
+                              # 20 min run for no measurable gain (C4 - C7 ~ 0); lambda_d's (dlev/12)^2 is ~0.014 per
+                              # level. 0.5 (= 500 J of wall energy) cut it to 0-3.5 switches, primary metrics unchanged.
+rho = 100.0                   # per K^2 above the hard limit (slack)
+deadline_s = 5.0
+threads = 1                   # pin the planner to one core (it is part of the heat load)
+
+[forecast]
+smoothing_alpha = 0.3         # exponential smoothing of the last 60 s of power (unannounced load)
+smoothing_window = 12
+profiles = "model/runs/main/job_profiles.json"   # per-class power profiles (python -m controller.mpc.forecast)
+
+[rule]                        # C2: PI on the hottest temperature's excess over its T_ref
+kp = 0.08                     # per K
+ki = 0.004                    # per K per step
+offset_step = 10
+
+[shield]
+margin_c = 3.0                # act within 3 °C of a hard limit, per chip (GPU: all fans + Levoit; CPU: chassis + CPU fans)
+release_c = 2.0               # ...and release 2 °C further below, after
+release_steps = 6             # 30 s
+
+[hook]                         # controller/cool_run.py publishes as the workstation's broker user
+username = "workstation"
+password_env = "WS_MQTT_PASS"
+carbon_region = 13            # NESO region: London
+
+[run]
+period_s = 5
+block_delay_s = 1.5           # wait this long after a block boundary for late 1 Hz messages
+levoit_refresh_s = 60
+state_topic = "cooling/controller/state"
+announce_topic = "cooling/jobs/announce"

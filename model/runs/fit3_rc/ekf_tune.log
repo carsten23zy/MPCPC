@@ -1,0 +1,18 @@
+C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\model\ekf.py:337: RuntimeWarning: Mean of empty slice
+  v = np.nanmean(I ** 2 / S, axis=0)                 # normalised innovation variance
+C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\model\ekf.py:338: RuntimeWarning: Mean of empty slice
+  Sm = np.nanmean(S, axis=0)
+  q_bias -1: train loglik -5460  GPU 60-step 1.076  v [1.0, 0.801, 1.0, 1.006, 1.011, nan]
+  q_bias 0: train loglik -5375  GPU 60-step 1.187  v [1.0, 0.801, 1.0, 1.006, 1.011, nan]
+  q_bias 0.0001: train loglik -5242  GPU 60-step 1.102  v [1.0, 0.815, 1.0, 1.006, 1.011, nan]
+  q_bias 0.001: train loglik -5200  GPU 60-step 1.039  v [1.0, 0.727, 1.0, 1.006, 1.01, nan]
+  q_bias 0.01: train loglik -4940  GPU 60-step 1.041  v [1.0, 0.727, 1.001, 1.006, 1.01, nan]
+Q tuning: {'q_bias': 0.001, 'R_sd': [2.0, 0.413, 0.06, 0.06, 0.06, 0.06], 'train_loglik': {-1.0: -5460, 0.0: -5375, 0.0001: -5242, 0.001: -5200, 0.01: -4940}, 'train_gpu60': {-1.0: 1.076, 0.0: 1.187, 0.0001: 1.102, 0.001: 1.039, 0.01: 1.041}, 'val_loglik': -1338.652569477753}
+checking on the validation data (Q and R are tuned on the training data)
+segment 0: NIS {'mean': 5.934284493411515, 'expected': 4.989942528735632, 'lo95': 4.7579796777386125, 'hi95': 5.227348562006152, 'consistent': False, 'share_inside_95': 0.7959770114942529}
+  cpu_die  mean -0.208 sd 1.22 white 0%
+  gpu_die  mean -0.036 sd 0.99 white 5%
+  exh      mean -0.044 sd 1.01 white 30%
+  port     mean +0.041 sd 1.16 white 55%
+  stbd     mean +0.157 sd 1.02 white 45%
+  latent check (60-step RMSE): {'ekf_bias': {'cpu_die': 4.889794229701531, 'gpu_die': 1.6175648678456276, 'exh': 2.287525087813066, 'port': 2.8950484043387563, 'stbd': 0.9633679307921638, 'lev': 0.11026029605001655}, 'ekf': {'cpu_die': 4.804827098511224, 'gpu_die': 1.5747712987265032, 'exh': 2.287525087813066, 'port': 2.8950484043387563, 'stbd': 0.9633679307921638, 'lev': 0.11026029605001655}, 'measured_equilibrium': {'cpu_die': 4.041238543455154, 'gpu_die': 1.8567391653505088, 'exh': 2.336353107309219, 'port': 2.7491625673593645, 'stbd': 1.0038266213744902, 'lev': 0.05227186536535236}, 'starts': 26}

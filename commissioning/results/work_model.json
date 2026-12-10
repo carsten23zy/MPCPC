@@ -1,0 +1,29 @@
+{
+  "gpu_knee_c": 55.0,
+  "gpu_slope": 0.0014668901049905215,
+  "gpu_throttle_c": 84.0,
+  "gpu_throttle_factor": 0.9958228490613116,
+  "cpu_knee_c": 85.0,
+  "cpu_slope": 0.002,
+  "cpu_throttle_c": 100.0,
+  "cpu_throttle_factor": 0.85,
+  "fit": {
+    "source": [
+      "data\\raw\\commissioning\\pilot-20261208-043312"
+    ],
+    "gpu_knee_c": 55.0,
+    "gpu_slope": 0.0014668901049905215,
+    "fps_loops": 20,
+    "fps_t_range_c": [
+      67.2089552238806,
+      83.42424242424242
+    ],
+    "clock_slope": 0.00159712869221107,
+    "gpu_throttle_factor": 0.9958228490613116,
+    "throttle_samples": [
+      86,
+      241
+    ]
+  },
+  "note": "gpu_* fitted (model.clock_fit); cpu_* are assumptions (no unthrottled CPU reference)"
+}

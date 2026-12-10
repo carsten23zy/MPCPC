@@ -1,0 +1,15 @@
+[Unit]
+Description=Cooling: Tapo P110 poller (cooling/power/*)
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+User=carsten
+WorkingDirectory=/opt/cooling
+EnvironmentFile=/opt/cooling/.env
+ExecStart=/opt/cooling/.venv/bin/python -u hub/pollers/tapo_poller.py --config hub/config/tapo.toml
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

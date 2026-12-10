@@ -1,0 +1,15 @@
+[Unit]
+Description=Cooling: watchdog (ntfy alert when a source is silent for 2 min)
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+User=carsten
+WorkingDirectory=/opt/cooling
+EnvironmentFile=/opt/cooling/.env
+ExecStart=/opt/cooling/.venv/bin/python -u hub/watchdog/watchdog.py --config hub/config/watchdog.toml
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,29 @@
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+.env
+.venv/
+__pycache__/
+
+# FanControl plugin: build output and the real config (holds the broker password)
+workstation/fancontrol-plugin/**/bin/
+workstation/fancontrol-plugin/**/obj/
+FanControl.CoolingMqtt.json
+ca.crt
+
+# ESP-IDF firmware build output (sdkconfig is generated from sdkconfig.defaults)
+firmware/esp32/build/
+firmware/esp32/sdkconfig
+firmware/esp32/sdkconfig.old
+firmware/esp32/managed_components/
+
+docs/
+video/
+
+# Model runs and evaluation outputs are rebuilt from data (model.train, evaluation.matrix);
+# commit a final run deliberately with `git add -f`.
+model/runs/
+evaluation/results/
+
+# Built by evaluation.figures; holds absolute local paths
+evaluation/figures/figures.json

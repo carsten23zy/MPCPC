@@ -1,0 +1,16 @@
+# /etc/grafana/provisioning/datasources/influx.yaml on the hub (mode 640, root:grafana).
+# The token is Grafana's own read-only token (`grafana-20261209b`, read on raw and agg5s; token
+# on the same line as `token:`); placeholder here.
+apiVersion: 1
+datasources:
+  - name: InfluxDB
+    type: influxdb
+    access: proxy
+    url: http://127.0.0.1:8086
+    isDefault: true
+    jsonData:
+      version: Flux
+      organization: cooling
+      defaultBucket: raw
+    secureJsonData:
+      token: <readonly token>

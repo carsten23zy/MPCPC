@@ -1,0 +1,121 @@
+# Sources for processing/ (export, 5 s blocks, data-quality report). Not secret.
+#
+# Telegraf (hub/config/telegraf/telegraf.conf) stores topic cooling/<measurement>/<device> as
+# InfluxDB measurement <measurement> with tag device=<device>, every numeric JSON field as a field,
+# `class`, `label` and `mode` as string fields, and the payload's source `ts` as the point time.
+# Field names below come from the publishers (firmware/esp32, workstation/telemetry,
+# hub/pollers, the FanControl plugin, workstation/scheduler); the exporter takes every field.
+#
+# period_s   nominal publish period (0 = event-driven: exported, but no rate or gap checks)
+# seq        "message": seq counts every message from that publisher, so seq jumps are lost
+#                       messages and repeats are duplicates
+#            "command": seq is the last command's seq (cooling/fans/state), not a message counter
+#            "none"   : timestamps are the time the data refers to and are re-polled (ext APIs)
+# blocks     true = averaged into the 5 s block table
+
+[influx]
+bucket = "raw"
+ssh_host = "opz3"                 # default transport: `ssh opz3 influx query` (the hub's admin CLI config)
+url = "http://127.0.0.1:8086"     # --http transport, e.g. through `ssh -L 8086:127.0.0.1:8086 opz3`
+org = "cooling"                   # token in INFLUX_TOKEN (the read-only `readonly` token)
+chunk_h = 2                       # hours per query (the hub has 64 MB of query memory)
+
+[blocks]
+period_s = 5
+offsets_file = "processing/sensor_offsets.toml"
+
+[sources.sensors_array]
+topic = "cooling/sensors/array"   # ESP32: {"ts","seq","n","ok","t_<key>"...}, calibrated by off_<key>
+period_s = 1
+seq = "message"
+blocks = true
+
+[sources.sensors_meta]
+topic = "cooling/sensors/meta"    # ESP32: {"ts","seq","n","backlog","dropped","no_clock","off_<key>","ch_<key>","addr_<key>"}
+period_s = 60
+seq = "message"
+blocks = false
+
+[sources.ws_hwinfo]
+topic = "cooling/ws/hwinfo"       # workstation/config/telemetry.toml [hwinfo.fields]
+period_s = 1
+seq = "message"
+blocks = true
+
+[sources.ws_nvml]
+topic = "cooling/ws/nvml"         # {"ts","seq","p_gpu_w","e_gpu_j","t_gpu","clk_*","thr_*",...}
+period_s = 1
+seq = "message"
+blocks = true
+
+[sources.power_workstation]
+topic = "cooling/power/workstation"   # {"ts","seq","p_plug_w","p_monitor_w","p_w","e_today_wh"}
+period_s = 1
+seq = "message"
+blocks = true
+
+[sources.power_levoit]
+topic = "cooling/power/levoit"    # {"ts","seq","p_w","e_today_wh"}
+period_s = 1
+seq = "message"
+blocks = true
+
+[sources.levoit_state]
+topic = "cooling/levoit/state"    # ESP32: {"ts","seq","level","target","verified",...,"mode"}
+period_s = 1
+seq = "message"
+blocks = true
+
+[sources.fans_state]
+topic = "cooling/fans/state"      # plugin: {"ts","seq"(= last command's),"chassis","cpu","gpu","age","stale"}
+period_s = 1
+seq = "command"
+blocks = true
+
+[sources.ext_weather]
+topic = "cooling/ext/weather"     # Open-Meteo current conditions, 15 min resolution
+period_s = 900
+seq = "none"
+blocks = false
+
+[sources.ext_carbon]
+topic = "cooling/ext/carbon"      # NESO carbon intensity, 30 min slots
+period_s = 1800
+seq = "none"
+blocks = false
+
+[sources.jobs_block]
+topic = "cooling/jobs/block"      # workload blocks: start, 5 s heartbeat, end
+period_s = 0
+seq = "message"
+blocks = false
+
+[sources.jobs_perf]
+topic = "cooling/jobs/perf"       # throughput per run / training window
+period_s = 0
+seq = "message"
+blocks = false
+
+[sources.jobs_excitation]
+topic = "cooling/jobs/excitation" # commanded excitation schedule
+period_s = 0
+seq = "message"
+blocks = false
+
+[sources.jobs_commission]
+topic = "cooling/jobs/commission" # commissioning start/step/end markers (commissioning/)
+period_s = 0
+seq = "message"
+blocks = false
+
+[sources.jobs_announce]
+topic = "cooling/jobs/announce"   # job hook (controller/cool_run.py): announced, started, ended
+period_s = 0
+seq = "message"
+blocks = false
+
+[sources.controller_state]
+topic = "cooling/controller/state"   # controller/run.py: action, solve time, shield, EKF latent states
+period_s = 5
+seq = "message"
+blocks = false

@@ -1,0 +1,75 @@
+{
+ "args": {
+  "cmd": "run",
+  "n": [
+   1,
+   5,
+   10
+  ],
+  "warmup": 60,
+  "measure": 120,
+  "baseline": true,
+  "probe_nodes": 3,
+  "probe_period": 0.5,
+  "hub_period": 5.0,
+  "grace": 5.0,
+  "agg_wait": 150,
+  "keep": false,
+  "dry_run": false,
+  "yes": true
+ },
+ "dry_run": false,
+ "sensor_keys": [
+  "t_top_front",
+  "t_top_back",
+  "t_cpu_front",
+  "t_cpu_back",
+  "t_gpu_front",
+  "t_gpu_back",
+  "t_lev_out",
+  "t_amb"
+ ],
+ "measurement": "loadtest",
+ "steps": [
+  {
+   "n": 0,
+   "t0": 1796832083.0,
+   "measure_start": 1796832143.0,
+   "measure_end": 1796832263.0,
+   "sent": 0,
+   "stored": 0.0,
+   "probe_errors": 0
+  },
+  {
+   "n": 1,
+   "t0": 1796832270.0,
+   "measure_start": 1796832330.0,
+   "measure_end": 1796832450.0,
+   "sent": 120,
+   "stored": 120.0,
+   "probe_errors": 0
+  },
+  {
+   "n": 5,
+   "t0": 1796832456.0,
+   "measure_start": 1796832516.0,
+   "measure_end": 1796832636.0,
+   "sent": 600,
+   "stored": 600.0,
+   "probe_errors": 0
+  },
+  {
+   "n": 10,
+   "t0": 1796832643.0,
+   "measure_start": 1796832703.0,
+   "measure_end": 1796832823.0,
+   "sent": 1200,
+   "stored": 1200.0,
+   "probe_errors": 0
+  }
+ ],
+ "hub": {
+  "tck": 100.0,
+  "ncpu": 4
+ }
+}

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="410" viewBox="0 0 400 410" role="img" aria-labelledby="title desc">
+  <title id="title">ESP32-S3 sensor node wiring</title>
+  <desc id="desc">GPIO 6, 7 and 15 connect to the PCA9548A for eight air probes. The 5 V transmitter uses two TSAL6200 LEDs in series, followed by four parallel 100 ohm resistors and the collector of a 2N2222. GPIO 4 drives its base through 400 ohms. The emitter goes to ground. The 5 V rail is bypassed by 1 microfarad and 100 nanofarad capacitors. The VS1838B receiver is powered from 3.3 V through 100 ohms with a 100 nanofarad bypass capacitor. Its output goes to GPIO 5. All ground symbols share the ESP32-S3 ground.</desc>
+
+  <g font-family="Arial, sans-serif" font-size="12" fill="#183246">
+    <g aria-label="Temperature probe connections">
+      <g stroke-width="1.2">
+        <rect x="10" y="8" width="90" height="44" rx="4" fill="#f1f4f5" stroke="#183246"/>
+        <rect x="202" y="8" width="88" height="44" rx="4" fill="#e7f2fa" stroke="#23658a"/>
+        <rect x="309" y="8" width="81" height="44" rx="4" fill="#e7f2fa" stroke="#23658a"/>
+      </g>
+      <path d="M100 33H199 M290 33H306" fill="none" stroke="#23658a" stroke-width="1.5"/>
+      <path d="M202 33l-6-3v6z M309 33l-6-3v6z" fill="#23658a"/>
+      <g text-anchor="middle">
+        <text x="55" y="27" font-size="13" font-weight="bold">ESP32-S3</text>
+        <text x="55" y="42">Common GND</text>
+        <text x="151" y="26">GPIO 6, 7, 15</text>
+        <text x="246" y="27" font-size="13" font-weight="bold">PCA9548A</text>
+        <text x="246" y="42">8 I²C branches</text>
+        <text x="349.5" y="27" font-size="13" font-weight="bold">8 air probes</text>
+        <text x="349.5" y="42">1 per branch</text>
+      </g>
+    </g>
+
+    <g aria-label="Infrared transmitter">
+      <rect x="10" y="64" width="380" height="198" rx="5" fill="#f5faf8" stroke="#087567" stroke-width="1.2"/>
+      <text x="22" y="86" font-size="14" font-weight="bold" fill="#087567">IR transmitter</text>
+
+      <g fill="none" stroke="#183246" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <!-- 5 V rail and two series IR LEDs -->
+        <path d="M39 114V124H167 M183 124H233 M249 124H362"/>
+        <path d="M167 117v14l16-7z M183 116v16 M233 117v14l16-7z M249 116v16"/>
+        <path d="m169 112 8-8m-4 0h4v4 m2 4 8-8m-4 0h4v4
+                 m48 4 8-8m-4 0h4v4 m2 4 8-8m-4 0h4v4"/>
+
+        <!-- 1 µF and 100 nF bypass capacitors -->
+        <path d="M55 124V150 M111 124V150 M48 150H62 M104 150H118
+                 M48 155H62 M104 155H118 M55 155V185 M111 155V174H55"/>
+        <path d="M47 185H63 M50 189H60 M53 193H57"/>
+
+        <!-- Four parallel 100 Ω resistors and collector connection -->
+        <path d="M278 124V141 M306 124V141 M334 124V141 M362 124V141
+                 M278 161V177H362V161 M306 161V177 M334 161V198"/>
+        <rect x="273" y="141" width="10" height="20"/>
+        <rect x="301" y="141" width="10" height="20"/>
+        <rect x="329" y="141" width="10" height="20"/>
+        <rect x="357" y="141" width="10" height="20"/>
+
+        <!-- GPIO 4 base drive and NPN low-side switch -->
+        <path d="M83 214H158 M198 214H314 M314 203V225 M314 210L334 198 M314 218L334 230V241"/>
+        <rect x="158" y="208" width="40" height="12"/>
+        <path d="M326 241H342 M329 245H339 M332 249H336"/>
+      </g>
+      <path d="M334 230l-9-1.5 3.5-5.8z"/>
+      <g>
+        <circle cx="55" cy="124" r="2.2"/>
+        <circle cx="111" cy="124" r="2.2"/>
+        <circle cx="55" cy="174" r="2.2"/>
+        <circle cx="278" cy="124" r="2.2"/>
+        <circle cx="306" cy="124" r="2.2"/>
+        <circle cx="334" cy="124" r="2.2"/>
+        <circle cx="306" cy="177" r="2.2"/>
+        <circle cx="334" cy="177" r="2.2"/>
+        <circle cx="83" cy="214" r="2.2"/>
+      </g>
+      <g text-anchor="middle">
+        <text x="39" y="109">5 V</text>
+        <text x="175" y="148">TSAL6200</text>
+        <text x="241" y="148">TSAL6200</text>
+        <text x="320" y="114">4 × 100 Ω</text>
+        <text x="178" y="201">400 Ω</text>
+      </g>
+      <text x="65" y="149">1 µF</text>
+      <text x="65" y="163">(105)</text>
+      <text x="121" y="162">100 nF</text>
+      <text x="121" y="176">(104)</text>
+      <text x="70" y="192">GND</text>
+      <text x="25" y="210">ESP32-S3</text>
+      <text x="25" y="225">GPIO 4</text>
+      <text x="302" y="207">B</text>
+      <text x="341" y="202">C</text>
+      <text x="341" y="234">E</text>
+      <text x="267" y="239" font-weight="bold">2N2222</text>
+      <text x="348" y="249">GND</text>
+    </g>
+
+    <g aria-label="Infrared receiver">
+      <rect x="10" y="272" width="380" height="130" rx="5" fill="#fdf8f0" stroke="#a34b22" stroke-width="1.2"/>
+      <text x="22" y="294" font-size="14" font-weight="bold" fill="#a34b22">IR receiver</text>
+
+      <g fill="none" stroke="#183246" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="216" y="307" width="96" height="79" rx="3" fill="#fff0db"/>
+        <path d="M39 331V341H81 M121 341H216 M312 356H375"/>
+        <rect x="81" y="335" width="40" height="12"/>
+        <path d="M158 341V354 M151 354H165 M151 359H165 M158 359V388 M158 373H216
+                 M150 388H166 M153 392H163 M156 396H160"/>
+      </g>
+      <circle cx="158" cy="341" r="2.2"/>
+      <circle cx="158" cy="373" r="2.2"/>
+      <circle cx="375" cy="356" r="2.2"/>
+      <g text-anchor="middle">
+        <text x="39" y="327">3V3</text>
+        <text x="101" y="328">100 Ω</text>
+        <text x="264" y="323" font-size="13" font-weight="bold">VS1838B</text>
+        <text x="348" y="348">GPIO 5</text>
+        <text x="348" y="373">ESP32-S3</text>
+      </g>
+      <text x="169" y="356">100 nF</text>
+      <text x="169" y="370">(104)</text>
+      <text x="171" y="397">GND</text>
+      <text x="224" y="345">VCC (3)</text>
+      <text x="304" y="360" text-anchor="end">OUT (1)</text>
+      <text x="224" y="377">GND (2)</text>
+    </g>
+  </g>
+</svg>

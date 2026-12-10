@@ -1,0 +1,10 @@
+[Unit]
+Description=Cooling: nightly InfluxDB backup at 03:30
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+# Run at boot if the hub was off at 03:30.
+Persistent=true
+
+[Install]
+WantedBy=timers.target

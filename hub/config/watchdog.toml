@@ -1,0 +1,38 @@
+# Sources watched by hub/watchdog/watchdog.py. Not secret: the MQTT password and the ntfy URL
+# live in /opt/cooling/.env on the hub. Each source is one exact topic; it alerts when nothing has
+# arrived for silence_s. Set enabled = false for a source that is not deployed yet.
+
+silence_s = 120
+check_every_s = 10
+
+[sources.array]
+topic = "cooling/sensors/array"
+
+[sources.power_workstation]
+topic = "cooling/power/workstation"
+
+[sources.power_levoit]
+topic = "cooling/power/levoit"
+
+[sources.fans_state]
+topic = "cooling/fans/state"
+
+[sources.ext_weather]        # ext_poller.py publishes every 5 min: alert after 4 missed polls
+topic = "cooling/ext/weather"
+silence_s = 1200
+
+[sources.ext_carbon]
+topic = "cooling/ext/carbon"
+silence_s = 1200
+
+[sources.ws_hwinfo]          # workstation telemetry: enable once ws_telemetry.py is deployed
+topic = "cooling/ws/hwinfo"
+enabled = false
+
+[sources.ws_nvml]
+topic = "cooling/ws/nvml"
+enabled = false
+
+[backup]                     # written by influx-backup.sh at 03:30
+file = "/var/backups/influx/latest/COMPLETED"
+max_age_h = 26

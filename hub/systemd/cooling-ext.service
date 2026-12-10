@@ -1,0 +1,15 @@
+[Unit]
+Description=Cooling: external APIs: weather + carbon (cooling/ext/*)
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+User=carsten
+WorkingDirectory=/opt/cooling
+EnvironmentFile=/opt/cooling/.env
+ExecStart=/opt/cooling/.venv/bin/python -u hub/pollers/ext_poller.py --config hub/config/ext.toml
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

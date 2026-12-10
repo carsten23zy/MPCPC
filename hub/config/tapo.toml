@@ -1,0 +1,17 @@
+# Tapo P110 plugs, polled by hub/pollers/tapo_poller.py. Not secret: the Tapo account and the
+# MQTT password live in /opt/cooling/.env on the hub. Both plugs need a fixed IP (DHCP reservation).
+
+period_s = 1.0
+timeout_s = 0.8
+
+[plugs.workstation]   # PC + monitor on one plug; the monitor is subtracted below
+ip = "192.168.8.107"
+
+[plugs.levoit]        # Levoit tower fan only
+ip = "192.168.8.109"
+
+[monitor]
+# Monitor share of the workstation plug (W), subtracted to give the PC's p_w. 0 = not yet
+# calibrated (no subtraction). Measure with hub/pollers/tapo_calibrate.py.
+w = 118.36
+calibrated = "2026-11-16: 4x30 s on/off pairs at PC idle, deltas 119.84/117.80/116.57/119.24 W, SD 1.47 W; brightness 25%"

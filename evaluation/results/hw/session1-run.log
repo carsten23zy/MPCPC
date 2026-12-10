@@ -1,0 +1,2066 @@
+start 2026-12-09T06:31:15Z
+2026-12-09 06:31:16,308 INFO === session 1: C3 on T4 ===
+2026-12-09 06:31:16,493 INFO recording the schedule to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C3_T4-20261209-063116\blocks.jsonl
+2026-12-09 06:31:16,494 INFO C3_T4 start start
+2026-12-09 06:31:16,496 INFO FanControl configuration experiment.json; 10 s for it to take over
+2026-12-09 06:31:16,574 INFO MQTT connected to 192.168.8.108:8883 as workstation
+2026-12-09 06:31:26,497 INFO C3_T4 phase precool
+  pre-cool:  8.0 min left
+  pre-cool:  7.5 min left
+  pre-cool:  7.0 min left
+  pre-cool:  6.5 min left
+  pre-cool:  6.0 min left
+  pre-cool:  5.5 min left
+  pre-cool:  5.0 min left
+  pre-cool:  4.5 min left
+  pre-cool:  4.0 min left
+  pre-cool:  3.5 min left
+  pre-cool:  3.0 min left
+  pre-cool:  2.0 min left
+  pre-cool:  1.5 min left
+  pre-cool:  1.0 min left
+  pre-cool:  0.5 min left
+  pre-cool:  0.0 min left
+2026-12-09 06:39:26,503 INFO C3_T4 phase settle
+  settle:  2.0 min left
+  settle:  1.5 min left
+  settle:  1.0 min left
+  settle:  0.5 min left
+  settle:  0.0 min left
+2026-12-09 06:41:32,361 INFO controller C3 running (live)
+2026-12-09 06:41:32,466 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 06:41:35,404 INFO C3_T4 trace start
+2026-12-09 06:41:35,464 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 06:41:36,520 WARNING block 1796798490.0: no ['rpm_chassis', 'rpm_cpu', 'rpm_gpu', 'p_cpu']; sending nothing (the plugin falls back to full cooling)
+2026-12-09 06:41:41,747 INFO C3 lev 0 off [0, 0, 0] solve 227 ms
+2026-12-09 06:41:47,339 INFO C3 lev 0 off [0, 0, 0] solve 825 ms
+2026-12-09 06:41:51,773 INFO C3 lev 0 off [0, 0, 0] solve 246 ms
+2026-12-09 06:41:56,758 INFO C3 lev 0 off [0, 0, 0] solve 246 ms
+2026-12-09 06:42:01,759 INFO C3 lev 0 off [0, 0, 0] solve 239 ms
+  idle:  1.5 min left
+2026-12-09 06:42:06,754 INFO C3 lev 0 off [0, 0, 0] solve 239 ms
+2026-12-09 06:42:11,759 INFO C3 lev 0 off [0, 0, 0] solve 238 ms
+2026-12-09 06:42:16,750 INFO C3 lev 0 off [0, 0, 0] solve 231 ms
+2026-12-09 06:42:21,744 INFO C3 lev 0 off [0, 0, 0] solve 225 ms
+2026-12-09 06:42:26,752 INFO C3 lev 0 off [0, 0, 0] solve 236 ms
+2026-12-09 06:42:31,748 INFO C3 lev 0 off [0, 0, 0] solve 229 ms
+  idle:  1.0 min left
+2026-12-09 06:42:36,758 INFO C3 lev 0 off [0, 0, 0] solve 236 ms
+2026-12-09 06:42:41,747 INFO C3 lev 0 off [0, 0, 0] solve 230 ms
+2026-12-09 06:42:46,750 INFO C3 lev 0 off [0, 0, 0] solve 234 ms
+2026-12-09 06:42:51,772 INFO C3 lev 0 off [0, 0, 0] solve 259 ms
+2026-12-09 06:42:56,762 INFO C3 lev 0 off [0, 0, 0] solve 237 ms
+2026-12-09 06:43:01,760 INFO C3 lev 0 off [0, 0, 0] solve 234 ms
+  idle:  0.5 min left
+2026-12-09 06:43:06,744 INFO C3 lev 0 off [0, 0, 0] solve 231 ms
+2026-12-09 06:43:11,757 INFO C3 lev 0 off [0, 0, 0] solve 241 ms
+2026-12-09 06:43:16,761 INFO C3 lev 0 off [0, 0, 0] solve 238 ms
+2026-12-09 06:43:21,757 INFO C3 lev 0 off [0, 0, 0] solve 241 ms
+2026-12-09 06:43:26,764 INFO C3 lev 0 off [0, 0, 0] solve 241 ms
+2026-12-09 06:43:31,763 INFO C3 lev 0 off [0, 0, 0] solve 240 ms
+  idle:  0.0 min left
+2026-12-09 06:43:35,408 INFO block 7978761: llm for 7.0 min
+2026-12-09 06:43:36,735 INFO C3 lev 0 off [0, 0, 0] solve 223 ms
+2026-12-09 06:43:41,757 INFO C3 lev 0 off [0, 0, 0] solve 234 ms
+2026-12-09 06:43:46,910 INFO C3 lev 0 off [0, 0, 0] solve 377 ms
+2026-12-09 06:43:51,917 INFO C3 lev 4 off [10, 10, 10] solve 392 ms
+2026-12-09 06:43:56,932 INFO C3 lev 4 off [20, 20, 20] solve 398 ms
+2026-12-09 06:44:01,741 INFO C3 lev 4 off [30, 30, 30] solve 228 ms
+2026-12-09 06:44:02,723 INFO llm run 1: pp_tps 11383.3, tg_tps 170.94, ttft_ms 719.7, tokens 164480, reps 20 in 27 s
+2026-12-09 06:44:07,041 INFO C3 lev 4 off [30, 30, 30] solve 509 ms
+2026-12-09 06:44:11,953 INFO C3 lev 4 off [31, 37, 20] solve 441 ms
+2026-12-09 06:44:16,971 INFO C3 lev 4 off [41, 41, 25] solve 448 ms
+2026-12-09 06:44:21,752 INFO C3 lev 4 off [51, 43, 35] solve 233 ms
+2026-12-09 06:44:23,970 INFO llm run 2: pp_tps 11316.06, tg_tps 171.42, ttft_ms 723.9, tokens 164480, reps 20 in 21 s
+2026-12-09 06:44:27,075 INFO C3 lev 4 off [51, 43, 35] solve 554 ms
+2026-12-09 06:44:32,055 INFO C3 lev 4 off [51, 43, 35] solve 522 ms
+2026-12-09 06:44:37,078 INFO C3 lev 12 off [61, 53, 42] solve 556 ms
+2026-12-09 06:44:41,773 INFO C3 lev 12 off [70, 63, 52] solve 248 ms
+2026-12-09 06:44:46,185 INFO llm run 3: pp_tps 11268.86, tg_tps 171.64, ttft_ms 727.0, tokens 164480, reps 20 in 22 s
+2026-12-09 06:44:46,768 INFO C3 lev 12 off [60, 53, 49] solve 242 ms
+2026-12-09 06:44:51,913 INFO C3 lev 12 off [56, 49, 39] solve 376 ms
+2026-12-09 06:44:57,051 INFO C3 lev 12 off [66, 54, 49] solve 527 ms
+2026-12-09 06:45:01,929 INFO C3 lev 12 off [70, 50, 59] solve 398 ms
+2026-12-09 06:45:06,767 INFO C3 lev 12 off [70, 60, 69] solve 242 ms
+2026-12-09 06:45:08,432 INFO llm run 4: pp_tps 11180.23, tg_tps 172.94, ttft_ms 732.7, tokens 164480, reps 20 in 22 s
+2026-12-09 06:45:12,063 INFO C3 lev 12 off [65, 52, 59] solve 538 ms
+2026-12-09 06:45:17,002 INFO C3 lev 10 off [55, 62, 56] solve 481 ms
+2026-12-09 06:45:21,956 INFO C3 lev 10 off [65, 54, 57] solve 431 ms
+2026-12-09 06:45:26,753 INFO C3 lev 10 off [70, 50, 62] solve 240 ms
+2026-12-09 06:45:30,670 INFO llm run 5: pp_tps 11228.09, tg_tps 172.1, ttft_ms 729.6, tokens 164480, reps 20 in 22 s
+2026-12-09 06:45:31,764 INFO C3 lev 10 off [60, 51, 52] solve 249 ms
+2026-12-09 06:45:36,940 INFO C3 lev 10 off [61, 49, 52] solve 414 ms
+2026-12-09 06:45:41,918 INFO C3 lev 10 off [68, 57, 62] solve 387 ms
+2026-12-09 06:45:46,991 INFO C3 lev 10 off [70, 55, 70] solve 455 ms
+2026-12-09 06:45:51,763 INFO C3 lev 12 off [70, 65, 66] solve 241 ms
+2026-12-09 06:45:52,891 INFO llm run 6: pp_tps 11248.81, tg_tps 173.08, ttft_ms 728.3, tokens 164480, reps 20 in 22 s
+2026-12-09 06:45:56,979 INFO C3 lev 12 off [70, 68, 67] solve 444 ms
+2026-12-09 06:46:01,982 INFO C3 lev 12 off [60, 58, 57] solve 456 ms
+2026-12-09 06:46:07,098 INFO C3 lev 12 off [70, 65, 67] solve 563 ms
+2026-12-09 06:46:11,754 INFO C3 lev 12 off [70, 65, 67] solve 235 ms
+2026-12-09 06:46:15,143 INFO llm run 7: pp_tps 11259.44, tg_tps 171.86, ttft_ms 727.6, tokens 164480, reps 20 in 22 s
+2026-12-09 06:46:16,772 INFO C3 lev 12 off [60, 60, 66] solve 248 ms
+2026-12-09 06:46:22,063 INFO C3 lev 12 off [70, 69, 66] solve 539 ms
+2026-12-09 06:46:26,977 INFO C3 lev 12 off [70, 69, 66] solve 455 ms
+2026-12-09 06:46:31,998 INFO C3 lev 12 off [70, 69, 66] solve 478 ms
+2026-12-09 06:46:36,762 INFO C3 lev 12 off [70, 69, 66] solve 245 ms
+2026-12-09 06:46:37,371 INFO llm run 8: pp_tps 11248.06, tg_tps 171.44, ttft_ms 728.3, tokens 164480, reps 20 in 22 s
+2026-12-09 06:46:42,000 INFO C3 lev 12 off [60, 70, 56] solve 473 ms
+2026-12-09 06:46:47,095 INFO C3 lev 12 off [61, 60, 61] solve 571 ms
+2026-12-09 06:46:52,026 INFO C3 lev 11 off [70, 70, 61] solve 502 ms
+2026-12-09 06:46:56,761 INFO C3 lev 11 off [70, 70, 61] solve 240 ms
+2026-12-09 06:46:59,613 INFO llm run 9: pp_tps 11187.11, tg_tps 172.22, ttft_ms 732.3, tokens 164480, reps 20 in 22 s
+2026-12-09 06:47:02,028 INFO C3 lev 11 off [69, 67, 54] solve 492 ms
+2026-12-09 06:47:07,026 INFO C3 lev 11 off [59, 57, 64] solve 495 ms
+2026-12-09 06:47:11,957 INFO C3 lev 11 off [69, 60, 69] solve 436 ms
+2026-12-09 06:47:16,941 INFO C3 lev 11 off [70, 53, 59] solve 415 ms
+2026-12-09 06:47:21,758 INFO C3 lev 11 off [69, 61, 66] solve 237 ms
+2026-12-09 06:47:21,842 INFO llm run 10: pp_tps 11252.03, tg_tps 172.08, ttft_ms 728.0, tokens 164480, reps 20 in 22 s
+2026-12-09 06:47:26,911 INFO C3 lev 9 off [59, 51, 68] solve 390 ms
+2026-12-09 06:47:31,960 INFO C3 lev 9 off [69, 61, 58] solve 428 ms
+2026-12-09 06:47:37,003 INFO C3 lev 9 off [70, 59, 50] solve 478 ms
+2026-12-09 06:47:41,764 INFO C3 lev 9 off [70, 65, 60] solve 241 ms
+2026-12-09 06:47:44,117 INFO llm run 11: pp_tps 11251.87, tg_tps 171.31, ttft_ms 728.1, tokens 164480, reps 20 in 22 s
+2026-12-09 06:47:46,835 INFO C3 lev 9 off [66, 68, 60] solve 315 ms
+2026-12-09 06:47:51,945 INFO C3 lev 9 off [57, 70, 59] solve 416 ms
+2026-12-09 06:47:57,033 INFO C3 lev 9 off [67, 60, 59] solve 507 ms
+2026-12-09 06:48:01,753 INFO C3 lev 12 off [70, 50, 65] solve 237 ms
+2026-12-09 06:48:06,374 INFO llm run 12: pp_tps 11238.22, tg_tps 172.32, ttft_ms 728.9, tokens 164480, reps 20 in 22 s
+2026-12-09 06:48:06,768 INFO C3 lev 12 off [62, 40, 59] solve 245 ms
+2026-12-09 06:48:12,087 INFO C3 lev 12 off [56, 38, 52] solve 564 ms
+2026-12-09 06:48:17,017 INFO C3 lev 12 off [63, 32, 62] solve 493 ms
+2026-12-09 06:48:22,105 INFO C3 lev 12 off [70, 42, 65] solve 580 ms
+2026-12-09 06:48:26,743 INFO C3 lev 12 off [69, 52, 68] solve 228 ms
+2026-12-09 06:48:28,646 INFO llm run 13: pp_tps 11237.79, tg_tps 171.02, ttft_ms 729.0, tokens 164480, reps 20 in 22 s
+2026-12-09 06:48:32,072 INFO C3 lev 12 off [68, 58, 61] solve 535 ms
+2026-12-09 06:48:36,921 INFO C3 lev 12 off [58, 62, 54] solve 387 ms
+2026-12-09 06:48:42,075 INFO C3 lev 12 off [68, 58, 63] solve 553 ms
+2026-12-09 06:48:46,748 INFO C3 lev 12 off [70, 60, 68] solve 228 ms
+2026-12-09 06:48:50,890 INFO llm run 14: pp_tps 11250.6, tg_tps 171.53, ttft_ms 728.1, tokens 164480, reps 20 in 22 s
+2026-12-09 06:48:51,809 INFO C3 lev 11 off [70, 57, 63] solve 294 ms
+2026-12-09 06:48:56,944 INFO C3 lev 11 off [60, 56, 56] solve 423 ms
+2026-12-09 06:49:01,960 INFO C3 lev 11 off [70, 64, 66] solve 428 ms
+2026-12-09 06:49:06,950 INFO C3 lev 11 off [69, 60, 56] solve 425 ms
+2026-12-09 06:49:11,751 INFO C3 lev 11 off [70, 50, 66] solve 229 ms
+2026-12-09 06:49:13,097 INFO llm run 15: pp_tps 11218.6, tg_tps 171.73, ttft_ms 730.2, tokens 164480, reps 20 in 22 s
+2026-12-09 06:49:16,995 INFO C3 lev 11 off [70, 47, 69] solve 464 ms
+2026-12-09 06:49:21,967 INFO C3 lev 11 off [60, 44, 61] solve 439 ms
+2026-12-09 06:49:26,996 INFO C3 lev 12 off [69, 45, 66] solve 474 ms
+2026-12-09 06:49:31,742 INFO C3 lev 12 off [70, 55, 65] solve 223 ms
+2026-12-09 06:49:35,343 INFO llm run 16: pp_tps 11241.81, tg_tps 172.09, ttft_ms 728.7, tokens 164480, reps 20 in 22 s
+2026-12-09 06:49:36,746 INFO C3 lev 12 off [60, 51, 70] solve 231 ms
+2026-12-09 06:49:42,010 INFO C3 lev 12 off [50, 42, 60] solve 477 ms
+2026-12-09 06:49:46,899 INFO C3 lev 12 off [60, 52, 51] solve 370 ms
+2026-12-09 06:49:52,051 INFO C3 lev 12 off [69, 62, 61] solve 529 ms
+2026-12-09 06:49:56,766 INFO C3 lev 12 off [70, 59, 68] solve 240 ms
+2026-12-09 06:49:57,537 INFO llm run 17: pp_tps 11239.41, tg_tps 171.11, ttft_ms 728.9, tokens 164480, reps 20 in 22 s
+2026-12-09 06:50:02,029 INFO C3 lev 12 off [63, 58, 70] solve 504 ms
+2026-12-09 06:50:06,867 INFO C3 lev 12 off [67, 57, 70] solve 336 ms
+2026-12-09 06:50:11,989 INFO C3 lev 12 off [70, 47, 70] solve 466 ms
+2026-12-09 06:50:16,760 INFO C3 lev 12 off [70, 47, 70] solve 246 ms
+2026-12-09 06:50:19,788 INFO llm run 18: pp_tps 11229.25, tg_tps 171.1, ttft_ms 729.5, tokens 164480, reps 20 in 22 s
+2026-12-09 06:50:21,808 INFO C3 lev 12 off [63, 57, 60] solve 290 ms
+2026-12-09 06:50:27,095 INFO C3 lev 11 off [53, 64, 57] solve 564 ms
+2026-12-09 06:50:32,106 INFO C3 lev 11 off [63, 58, 47] solve 578 ms
+2026-12-09 06:50:36,756 INFO C3 lev 11 off [70, 59, 57] solve 236 ms
+2026-12-09 06:50:41,743 INFO C3 lev 11 off [64, 57, 67] solve 225 ms
+2026-12-09 06:50:46,749 INFO C3 lev 11 off [54, 51, 57] solve 227 ms
+2026-12-09 06:50:51,788 INFO C3 lev 11 off [55, 51, 50] solve 260 ms
+2026-12-09 06:50:56,742 INFO C3 lev 11 off [51, 51, 50] solve 230 ms
+2026-12-09 06:51:01,765 INFO C3 lev 5 off [48, 41, 40] solve 239 ms
+  idle:  1.5 min left
+2026-12-09 06:51:06,752 INFO C3 lev 5 off [41, 42, 33] solve 232 ms
+2026-12-09 06:51:11,744 INFO C3 lev 5 off [31, 44, 23] solve 232 ms
+2026-12-09 06:51:16,754 INFO C3 lev 5 off [31, 44, 23] solve 230 ms
+2026-12-09 06:51:21,764 INFO C3 lev 5 off [31, 44, 23] solve 240 ms
+2026-12-09 06:51:26,764 INFO C3 lev 5 off [31, 44, 23] solve 238 ms
+2026-12-09 06:51:31,752 INFO C3 lev 5 off [33, 43, 13] solve 238 ms
+2026-12-09 06:51:36,757 INFO C3 lev 5 off [33, 43, 13] solve 232 ms
+2026-12-09 06:51:41,759 INFO C3 lev 0 off [31, 49, 7] solve 241 ms
+2026-12-09 06:51:46,762 INFO C3 lev 0 off [25, 43, 14] solve 237 ms
+2026-12-09 06:51:51,762 INFO C3 lev 0 off [26, 42, 12] solve 237 ms
+2026-12-09 06:51:56,750 INFO C3 lev 0 off [19, 45, 12] solve 237 ms
+2026-12-09 06:52:01,759 INFO C3 lev 0 off [19, 45, 12] solve 236 ms
+  idle:  0.5 min left
+2026-12-09 06:52:06,749 INFO C3 lev 0 off [19, 45, 12] solve 235 ms
+2026-12-09 06:52:11,750 INFO C3 lev 0 off [19, 45, 12] solve 232 ms
+2026-12-09 06:52:16,750 INFO C3 lev 0 off [19, 45, 12] solve 238 ms
+2026-12-09 06:52:21,763 INFO C3 lev 0 off [19, 45, 12] solve 246 ms
+2026-12-09 06:52:26,766 INFO C3 lev 0 off [19, 45, 12] solve 243 ms
+2026-12-09 06:52:31,764 INFO C3 lev 0 off [19, 45, 12] solve 243 ms
+  idle:  0.0 min left
+2026-12-09 06:52:35,415 INFO block 7978762: llm for 7.0 min
+2026-12-09 06:52:36,755 INFO C3 lev 0 off [19, 45, 12] solve 241 ms
+2026-12-09 06:52:42,036 INFO C3 lev 0 off [19, 45, 12] solve 512 ms
+2026-12-09 06:52:47,020 INFO C3 lev 1 off [29, 35, 22] solve 501 ms
+2026-12-09 06:52:52,058 INFO C3 lev 1 off [39, 42, 32] solve 534 ms
+2026-12-09 06:52:56,651 INFO llm run 1: pp_tps 11288.85, tg_tps 173.36, ttft_ms 725.7, tokens 164480, reps 20 in 21 s
+2026-12-09 06:52:56,760 INFO C3 lev 1 off [49, 52, 42] solve 240 ms
+2026-12-09 06:53:02,023 INFO C3 lev 1 off [49, 52, 42] solve 489 ms
+2026-12-09 06:53:07,006 INFO C3 lev 1 off [59, 52, 52] solve 473 ms
+2026-12-09 06:53:11,950 INFO C3 lev 1 off [69, 62, 55] solve 422 ms
+2026-12-09 06:53:16,746 INFO C3 lev 1 off [70, 61, 64] solve 229 ms
+2026-12-09 06:53:17,912 INFO llm run 2: pp_tps 11277.08, tg_tps 172.31, ttft_ms 726.4, tokens 164480, reps 20 in 21 s
+2026-12-09 06:53:21,956 INFO C3 lev 1 off [70, 61, 64] solve 430 ms
+2026-12-09 06:53:26,886 INFO C3 lev 1 off [70, 61, 64] solve 355 ms
+2026-12-09 06:53:31,919 INFO C3 lev 7 off [70, 51, 64] solve 397 ms
+2026-12-09 06:53:36,753 INFO C3 lev 7 off [69, 52, 63] solve 240 ms
+2026-12-09 06:53:40,164 INFO llm run 3: pp_tps 11252.33, tg_tps 171.98, ttft_ms 728.0, tokens 164480, reps 20 in 22 s
+2026-12-09 06:53:41,748 INFO C3 lev 7 off [69, 52, 63] solve 227 ms
+2026-12-09 06:53:47,067 INFO C3 lev 7 off [69, 52, 63] solve 539 ms
+2026-12-09 06:53:52,026 INFO C3 lev 7 off [69, 58, 62] solve 493 ms
+2026-12-09 06:53:57,082 INFO C3 lev 7 off [69, 68, 61] solve 560 ms
+2026-12-09 06:54:01,748 INFO C3 lev 7 off [68, 65, 70] solve 232 ms
+2026-12-09 06:54:02,384 INFO llm run 4: pp_tps 11230.55, tg_tps 172.01, ttft_ms 729.4, tokens 164480, reps 20 in 22 s
+2026-12-09 06:54:07,093 INFO C3 lev 7 off [68, 65, 70] solve 559 ms
+2026-12-09 06:54:12,064 INFO C3 lev 7 off [68, 65, 70] solve 534 ms
+2026-12-09 06:54:16,919 INFO C3 lev 12 off [69, 70, 60] solve 397 ms
+2026-12-09 06:54:21,754 INFO C3 lev 12 off [70, 60, 59] solve 238 ms
+2026-12-09 06:54:24,676 INFO llm run 5: pp_tps 11239.24, tg_tps 171.88, ttft_ms 728.9, tokens 164480, reps 20 in 22 s
+2026-12-09 06:54:26,968 INFO C3 lev 12 off [60, 70, 49] solve 441 ms
+2026-12-09 06:54:32,150 INFO C3 lev 12 off [60, 60, 55] solve 618 ms
+2026-12-09 06:54:36,947 INFO C3 lev 12 off [70, 61, 45] solve 432 ms
+2026-12-09 06:54:41,933 INFO C3 lev 12 off [70, 62, 55] solve 411 ms
+2026-12-09 06:54:46,758 INFO C3 lev 12 off [68, 56, 53] solve 235 ms
+2026-12-09 06:54:46,886 INFO llm run 6: pp_tps 11243.57, tg_tps 171.31, ttft_ms 728.6, tokens 164480, reps 20 in 22 s
+2026-12-09 06:54:52,078 INFO C3 lev 12 off [70, 60, 50] solve 558 ms
+2026-12-09 06:54:56,966 INFO C3 lev 12 off [70, 60, 50] solve 444 ms
+2026-12-09 06:55:01,986 INFO C3 lev 12 off [70, 60, 50] solve 452 ms
+2026-12-09 06:55:06,761 INFO C3 lev 12 off [70, 70, 60] solve 237 ms
+2026-12-09 06:55:09,079 INFO llm run 7: pp_tps 11157.59, tg_tps 171.52, ttft_ms 734.2, tokens 164480, reps 20 in 22 s
+2026-12-09 06:55:12,064 INFO C3 lev 12 off [60, 66, 68] solve 549 ms
+2026-12-09 06:55:17,119 INFO C3 lev 12 off [53, 58, 58] solve 594 ms
+2026-12-09 06:55:21,970 INFO C3 lev 11 off [63, 61, 48] solve 443 ms
+2026-12-09 06:55:26,738 INFO C3 lev 11 off [70, 51, 40] solve 221 ms
+2026-12-09 06:55:31,320 INFO llm run 8: pp_tps 11212.66, tg_tps 172.23, ttft_ms 730.6, tokens 164480, reps 20 in 22 s
+2026-12-09 06:55:31,743 INFO C3 lev 11 off [70, 61, 50] solve 225 ms
+2026-12-09 06:55:37,085 INFO C3 lev 11 off [70, 64, 44] solve 556 ms
+2026-12-09 06:55:42,034 INFO C3 lev 11 off [70, 64, 44] solve 503 ms
+2026-12-09 06:55:47,102 INFO C3 lev 11 off [69, 70, 54] solve 570 ms
+2026-12-09 06:55:51,752 INFO C3 lev 11 off [70, 64, 64] solve 235 ms
+2026-12-09 06:55:53,529 INFO llm run 9: pp_tps 11230.02, tg_tps 172.89, ttft_ms 729.5, tokens 164480, reps 20 in 22 s
+2026-12-09 06:55:57,106 INFO C3 lev 11 off [62, 57, 56] solve 573 ms
+2026-12-09 06:56:01,909 INFO C3 lev 7 off [54, 64, 54] solve 382 ms
+2026-12-09 06:56:07,092 INFO C3 lev 7 off [64, 62, 49] solve 569 ms
+2026-12-09 06:56:11,753 INFO C3 lev 7 off [70, 70, 59] solve 228 ms
+2026-12-09 06:56:15,756 INFO llm run 10: pp_tps 11222.63, tg_tps 171.46, ttft_ms 730.0, tokens 164480, reps 20 in 22 s
+2026-12-09 06:56:16,765 INFO C3 lev 7 off [70, 70, 59] solve 238 ms
+2026-12-09 06:56:21,945 INFO C3 lev 7 off [70, 70, 59] solve 410 ms
+2026-12-09 06:56:27,035 INFO C3 lev 7 off [70, 70, 59] solve 503 ms
+2026-12-09 06:56:31,983 INFO C3 lev 7 off [70, 60, 62] solve 452 ms
+2026-12-09 06:56:36,740 INFO C3 lev 12 off [70, 70, 59] solve 226 ms
+2026-12-09 06:56:37,981 INFO llm run 11: pp_tps 11213.18, tg_tps 171.39, ttft_ms 730.6, tokens 164480, reps 20 in 22 s
+2026-12-09 06:56:41,980 INFO C3 lev 12 off [60, 70, 58] solve 456 ms
+2026-12-09 06:56:47,071 INFO C3 lev 12 off [70, 60, 68] solve 534 ms
+2026-12-09 06:56:52,003 INFO C3 lev 12 off [70, 60, 68] solve 479 ms
+2026-12-09 06:56:56,774 INFO C3 lev 12 off [70, 60, 68] solve 247 ms
+2026-12-09 06:57:00,239 INFO llm run 12: pp_tps 11048.47, tg_tps 172.27, ttft_ms 741.5, tokens 164480, reps 20 in 22 s
+2026-12-09 06:57:01,751 INFO C3 lev 12 off [68, 59, 60] solve 239 ms
+2026-12-09 06:57:07,104 INFO C3 lev 12 off [58, 50, 50] solve 575 ms
+2026-12-09 06:57:12,068 INFO C3 lev 11 off [67, 60, 54] solve 542 ms
+2026-12-09 06:57:17,122 INFO C3 lev 11 off [70, 68, 58] solve 591 ms
+2026-12-09 06:57:21,759 INFO C3 lev 11 off [70, 70, 68] solve 242 ms
+2026-12-09 06:57:22,479 INFO llm run 13: pp_tps 11215.55, tg_tps 172.82, ttft_ms 730.4, tokens 164480, reps 20 in 22 s
+2026-12-09 06:57:26,983 INFO C3 lev 11 off [70, 64, 60] solve 449 ms
+2026-12-09 06:57:32,108 INFO C3 lev 11 off [67, 58, 64] solve 580 ms
+2026-12-09 06:57:37,096 INFO C3 lev 11 off [68, 68, 70] solve 562 ms
+2026-12-09 06:57:41,756 INFO C3 lev 11 off [69, 58, 60] solve 240 ms
+2026-12-09 06:57:44,738 INFO llm run 14: pp_tps 11225.34, tg_tps 172.87, ttft_ms 729.8, tokens 164480, reps 20 in 22 s
+2026-12-09 06:57:47,040 INFO C3 lev 10 off [59, 58, 51] solve 524 ms
+2026-12-09 06:57:52,114 INFO C3 lev 10 off [49, 54, 41] solve 587 ms
+2026-12-09 06:57:57,068 INFO C3 lev 10 off [59, 50, 51] solve 544 ms
+2026-12-09 06:58:02,035 INFO C3 lev 10 off [68, 60, 60] solve 504 ms
+2026-12-09 06:58:06,756 INFO C3 lev 10 off [69, 70, 65] solve 240 ms
+2026-12-09 06:58:07,009 INFO llm run 15: pp_tps 11232.63, tg_tps 172.41, ttft_ms 729.3, tokens 164480, reps 20 in 22 s
+2026-12-09 06:58:12,044 INFO C3 lev 10 off [59, 67, 55] solve 521 ms
+2026-12-09 06:58:17,163 INFO C3 lev 10 off [69, 57, 65] solve 629 ms
+2026-12-09 06:58:21,938 INFO C3 lev 12 off [70, 58, 68] solve 404 ms
+2026-12-09 06:58:26,748 INFO C3 lev 12 off [70, 58, 68] solve 235 ms
+2026-12-09 06:58:29,250 INFO llm run 16: pp_tps 11217.53, tg_tps 171.63, ttft_ms 730.3, tokens 164480, reps 20 in 22 s
+2026-12-09 06:58:32,084 INFO C3 lev 12 off [69, 56, 70] solve 551 ms
+2026-12-09 06:58:37,115 INFO C3 lev 12 off [60, 66, 60] solve 582 ms
+2026-12-09 06:58:42,148 INFO C3 lev 12 off [70, 56, 58] solve 614 ms
+2026-12-09 06:58:46,762 INFO C3 lev 12 off [70, 56, 58] solve 245 ms
+2026-12-09 06:58:51,498 INFO llm run 17: pp_tps 11227.49, tg_tps 172.47, ttft_ms 729.6, tokens 164480, reps 20 in 22 s
+2026-12-09 06:58:51,794 INFO C3 lev 12 off [70, 56, 58] solve 268 ms
+2026-12-09 06:58:57,008 INFO C3 lev 12 off [60, 58, 48] solve 480 ms
+2026-12-09 06:59:02,149 INFO C3 lev 12 off [70, 64, 46] solve 624 ms
+2026-12-09 06:59:07,071 INFO C3 lev 12 off [70, 59, 56] solve 544 ms
+2026-12-09 06:59:11,762 INFO C3 lev 12 off [70, 68, 49] solve 249 ms
+2026-12-09 06:59:13,732 INFO llm run 18: pp_tps 11238.86, tg_tps 172.46, ttft_ms 728.9, tokens 164480, reps 20 in 22 s
+2026-12-09 06:59:16,966 INFO C3 lev 12 off [60, 62, 52] solve 437 ms
+2026-12-09 06:59:21,985 INFO C3 lev 12 off [61, 64, 44] solve 450 ms
+2026-12-09 06:59:27,012 INFO C3 lev 10 off [70, 54, 54] solve 493 ms
+2026-12-09 06:59:31,752 INFO C3 lev 10 off [70, 60, 57] solve 235 ms
+2026-12-09 06:59:35,407 INFO llm run 19: pp_tps 11233.94, tg_tps 171.67, ttft_ms 729.2, tokens 164480, reps 20 in 22 s
+2026-12-09 06:59:36,761 INFO C3 lev 10 off [70, 56, 57] solve 237 ms
+2026-12-09 06:59:41,762 INFO C3 lev 10 off [63, 61, 47] solve 239 ms
+2026-12-09 06:59:46,754 INFO C3 lev 10 off [70, 70, 47] solve 238 ms
+2026-12-09 06:59:51,748 INFO C3 lev 10 off [62, 60, 37] solve 235 ms
+2026-12-09 06:59:56,754 INFO C3 lev 10 off [52, 56, 47] solve 235 ms
+2026-12-09 07:00:01,756 INFO C3 lev 10 off [44, 56, 37] solve 236 ms
+  idle:  1.5 min left
+2026-12-09 07:00:06,753 INFO C3 lev 4 off [48, 55, 27] solve 235 ms
+2026-12-09 07:00:11,756 INFO C3 lev 4 off [48, 55, 27] solve 237 ms
+2026-12-09 07:00:16,754 INFO C3 lev 4 off [40, 60, 20] solve 233 ms
+2026-12-09 07:00:21,757 INFO C3 lev 4 off [34, 50, 10] solve 238 ms
+2026-12-09 07:00:26,752 INFO C3 lev 4 off [27, 43, 10] solve 230 ms
+2026-12-09 07:00:31,749 INFO C3 lev 4 off [26, 44, 11] solve 237 ms
+  idle:  1.0 min left
+2026-12-09 07:00:36,768 INFO C3 lev 4 off [21, 49, 9] solve 245 ms
+2026-12-09 07:00:41,773 INFO C3 lev 4 off [20, 46, 8] solve 245 ms
+2026-12-09 07:00:46,762 INFO C3 lev 4 off [20, 46, 8] solve 239 ms
+2026-12-09 07:00:51,786 INFO C3 lev 4 off [20, 46, 8] solve 260 ms
+2026-12-09 07:00:56,759 INFO C3 lev 4 off [20, 46, 8] solve 240 ms
+2026-12-09 07:01:01,778 INFO C3 lev 0 off [10, 48, 6] solve 252 ms
+  idle:  0.5 min left
+2026-12-09 07:01:06,769 INFO C3 lev 0 off [10, 48, 6] solve 248 ms
+2026-12-09 07:01:11,771 INFO C3 lev 0 off [10, 48, 6] solve 248 ms
+2026-12-09 07:01:16,769 INFO C3 lev 0 off [10, 48, 6] solve 244 ms
+2026-12-09 07:01:21,759 INFO C3 lev 0 off [10, 48, 6] solve 241 ms
+2026-12-09 07:01:26,749 INFO C3 lev 0 off [10, 48, 6] solve 227 ms
+2026-12-09 07:01:31,743 INFO C3 lev 0 off [10, 48, 6] solve 229 ms
+  idle:  0.0 min left
+2026-12-09 07:01:35,417 INFO C3_T4 trace end
+2026-12-09 07:01:35,918 WARNING MQTT disconnected
+2026-12-09 07:01:35,963 INFO C3_T4 end end
+2026-12-09 07:01:36,969 WARNING MQTT disconnected: Normal disconnection
+exporting 06:30:16-07:01:46 UTC to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C3_T4-20261209-063116
+  sensors_array         1890 rows   11 fields  (2.3 s)
+  sensors_meta            41 rows   21 fields  (1.0 s)
+  ws_hwinfo             1890 rows   39 fields  (2.0 s)
+  ws_nvml               1890 rows   22 fields  (1.6 s)
+  power_workstation     1890 rows    5 fields  (1.2 s)
+  power_levoit          1890 rows    3 fields  (1.2 s)
+  levoit_state          1930 rows   15 fields  (1.4 s)
+  fans_state            1890 rows    6 fields  (1.2 s)
+  ext_weather              2 rows    9 fields  (1.2 s)
+  ext_carbon               0 rows    0 fields  (1.1 s)
+  jobs_block             170 rows   11 fields  (1.2 s)
+  jobs_perf               37 rows   10 fields  (1.2 s)
+  jobs_excitation          0 rows    0 fields  (1.2 s)
+  jobs_commission          6 rows    5 fields  (1.0 s)
+  jobs_announce            2 rows    6 fields  (1.0 s)
+  controller_state       239 rows   19 fields  (1.1 s)
+2026-12-09 07:02:07,942 INFO === session 1: C4 on T4 ===
+2026-12-09 07:02:07,947 INFO recording the schedule to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C4_T4-20261209-070207\blocks.jsonl
+2026-12-09 07:02:07,947 INFO C4_T4 start start
+2026-12-09 07:02:07,948 INFO FanControl configuration experiment.json; 10 s for it to take over
+2026-12-09 07:02:08,018 INFO MQTT connected to 192.168.8.108:8883 as workstation
+2026-12-09 07:02:17,948 INFO C4_T4 phase precool
+  pre-cool:  8.0 min left
+  pre-cool:  7.5 min left
+  pre-cool:  7.0 min left
+  pre-cool:  6.5 min left
+  pre-cool:  6.0 min left
+  pre-cool:  5.5 min left
+  pre-cool:  5.0 min left
+  pre-cool:  4.5 min left
+  pre-cool:  4.0 min left
+  pre-cool:  3.5 min left
+  pre-cool:  3.0 min left
+  pre-cool:  2.5 min left
+  pre-cool:  2.0 min left
+  pre-cool:  1.5 min left
+  pre-cool:  1.0 min left
+  pre-cool:  0.5 min left
+  pre-cool:  0.0 min left
+2026-12-09 07:10:17,949 INFO C4_T4 phase settle
+  settle:  2.0 min left
+  settle:  1.5 min left
+  settle:  1.0 min left
+  settle:  0.5 min left
+  settle:  0.0 min left
+2026-12-09 07:12:20,890 INFO not within 1 °„C of the reference ({'gpu_die': 31.0, 'exh': 26.507416666666668} vs {'gpu_die': 31.0, 'exh': 25.210942307692306}): settling 60 s more
+  settle:  1.0 min left
+  settle:  0.5 min left
+  settle:  0.0 min left
+2026-12-09 07:13:23,865 INFO not within 1 °„C of the reference ({'gpu_die': 32.0, 'exh': 27.51932142857143} vs {'gpu_die': 31.0, 'exh': 25.210942307692306}): settling 60 s more
+  settle:  1.0 min left
+  settle:  0.5 min left
+  settle:  0.0 min left
+2026-12-09 07:14:26,033 INFO not within 1 °„C of the reference ({'gpu_die': 33.0, 'exh': 28.199083333333334} vs {'gpu_die': 31.0, 'exh': 25.210942307692306}): settling 60 s more
+  settle:  1.0 min left
+  settle:  0.5 min left
+  settle:  0.0 min left
+2026-12-09 07:15:28,927 INFO not within 1 °„C of the reference ({'gpu_die': 33.0, 'exh': 28.451326923076923} vs {'gpu_die': 31.0, 'exh': 25.210942307692306}): settling 60 s more
+  settle:  1.0 min left
+EXIT 127 2026-12-09T07:15:42Z
+restart 2026-12-09T07:15:50Z (acceptance at pre-cool end; run 2 C4/T4 stopped before its trace and restarted)
+2026-12-09 07:15:53,313 INFO C3/T4 already done in session 1
+2026-12-09 07:15:53,313 INFO === session 1: C4 on T4 ===
+2026-12-09 07:15:53,498 INFO recording the schedule to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C4_T4-20261209-071553\blocks.jsonl
+2026-12-09 07:15:53,499 INFO C4_T4 start start
+2026-12-09 07:15:53,500 INFO FanControl configuration experiment.json; 10 s for it to take over
+2026-12-09 07:15:53,577 INFO MQTT connected to 192.168.8.108:8883 as workstation
+2026-12-09 07:16:03,502 INFO C4_T4 phase precool
+  pre-cool:  8.0 min left
+  pre-cool:  7.5 min left
+  pre-cool:  7.0 min left
+  pre-cool:  6.5 min left
+  pre-cool:  6.0 min left
+  pre-cool:  5.5 min left
+  pre-cool:  5.0 min left
+  pre-cool:  4.5 min left
+  pre-cool:  4.0 min left
+  pre-cool:  3.5 min left
+  pre-cool:  3.0 min left
+  pre-cool:  2.5 min left
+  pre-cool:  2.0 min left
+  pre-cool:  1.5 min left
+  pre-cool:  1.0 min left
+  pre-cool:  0.5 min left
+  pre-cool:  0.0 min left
+2026-12-09 07:24:06,415 INFO C4_T4 phase settle
+  settle:  2.0 min left
+  settle:  1.5 min left
+  settle:  1.0 min left
+  settle:  0.5 min left
+  settle:  0.0 min left
+2026-12-09 07:26:12,275 INFO controller C4 running (live)
+2026-12-09 07:26:12,372 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 07:26:15,327 INFO C4_T4 trace start
+2026-12-09 07:26:15,424 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 07:26:16,517 WARNING block 1796801170.0: no ['rpm_chassis', 'rpm_cpu', 'rpm_gpu', 'p_cpu']; sending nothing (the plugin falls back to full cooling)
+2026-12-09 07:26:21,730 INFO C4 lev 0 off [6, 6, 7] solve 215 ms
+2026-12-09 07:26:27,295 INFO C4 lev 0 off [6, 6, 7] solve 776 ms
+2026-12-09 07:26:31,743 INFO C4 lev 0 off [6, 6, 7] solve 230 ms
+2026-12-09 07:26:36,747 INFO C4 lev 0 off [7, 12, 8] solve 234 ms
+2026-12-09 07:26:41,758 INFO C4 lev 0 off [12, 15, 13] solve 236 ms
+  idle:  1.5 min left
+2026-12-09 07:26:46,756 INFO C4 lev 0 off [12, 15, 13] solve 233 ms
+2026-12-09 07:26:51,775 INFO C4 lev 0 off [12, 15, 13] solve 261 ms
+2026-12-09 07:26:56,751 INFO C4 lev 0 off [12, 15, 13] solve 232 ms
+2026-12-09 07:27:01,742 INFO C4 lev 0 off [14, 16, 10] solve 225 ms
+2026-12-09 07:27:06,758 INFO C4 lev 0 off [14, 16, 10] solve 235 ms
+2026-12-09 07:27:11,750 INFO C4 lev 0 off [14, 16, 10] solve 230 ms
+  idle:  1.0 min left
+2026-12-09 07:27:16,755 INFO C4 lev 0 off [14, 16, 10] solve 231 ms
+2026-12-09 07:27:21,744 INFO C4 lev 0 off [14, 20, 11] solve 238 ms
+2026-12-09 07:27:26,758 INFO C4 lev 0 off [14, 19, 11] solve 233 ms
+2026-12-09 07:27:31,747 INFO C4 lev 0 off [16, 22, 10] solve 235 ms
+2026-12-09 07:27:36,748 INFO C4 lev 0 off [14, 21, 9] solve 236 ms
+2026-12-09 07:27:41,762 INFO C4 lev 0 off [14, 22, 12] solve 238 ms
+  idle:  0.5 min left
+2026-12-09 07:27:46,744 INFO C4 lev 0 off [18, 18, 9] solve 236 ms
+2026-12-09 07:27:51,740 INFO C4 lev 0 off [14, 20, 12] solve 230 ms
+2026-12-09 07:27:56,766 INFO C4 lev 0 off [19, 19, 15] solve 235 ms
+2026-12-09 07:28:01,752 INFO C4 lev 0 off [14, 21, 12] solve 232 ms
+2026-12-09 07:28:06,750 INFO C4 lev 0 off [15, 27, 14] solve 234 ms
+2026-12-09 07:28:11,744 INFO C4 lev 0 off [14, 25, 17] solve 228 ms
+  idle:  0.0 min left
+2026-12-09 07:28:15,331 INFO block 8005531: llm for 7.0 min
+2026-12-09 07:28:16,766 INFO C4 lev 0 off [15, 29, 12] solve 236 ms
+2026-12-09 07:28:22,094 INFO C4 lev 0 off [13, 27, 13] solve 569 ms
+2026-12-09 07:28:26,887 INFO C4 lev 0 off [13, 26, 13] solve 353 ms
+2026-12-09 07:28:31,926 INFO C4 lev 0 off [20, 28, 16] solve 394 ms
+2026-12-09 07:28:36,554 INFO llm run 1: pp_tps 11387.54, tg_tps 171.49, ttft_ms 719.4, tokens 164480, reps 20 in 21 s
+2026-12-09 07:28:36,751 INFO C4 lev 0 off [19, 32, 18] solve 237 ms
+2026-12-09 07:28:41,985 INFO C4 lev 0 off [18, 30, 17] solve 461 ms
+2026-12-09 07:28:47,070 INFO C4 lev 0 off [16, 29, 17] solve 547 ms
+2026-12-09 07:28:52,129 INFO C4 lev 0 off [19, 28, 19] solve 613 ms
+2026-12-09 07:28:56,761 INFO C4 lev 0 off [18, 32, 13] solve 240 ms
+2026-12-09 07:28:58,771 INFO llm run 2: pp_tps 11259.16, tg_tps 172.35, ttft_ms 727.6, tokens 164480, reps 20 in 22 s
+2026-12-09 07:29:02,028 INFO C4 lev 0 off [20, 34, 17] solve 495 ms
+2026-12-09 07:29:07,059 INFO C4 lev 0 off [17, 33, 18] solve 537 ms
+2026-12-09 07:29:12,031 INFO C4 lev 0 off [25, 31, 19] solve 510 ms
+2026-12-09 07:29:16,762 INFO C4 lev 0 off [24, 27, 18] solve 237 ms
+2026-12-09 07:29:20,901 INFO llm run 3: pp_tps 11252.0, tg_tps 171.36, ttft_ms 728.0, tokens 164480, reps 20 in 22 s
+2026-12-09 07:29:21,759 INFO C4 lev 0 off [24, 22, 20] solve 235 ms
+2026-12-09 07:29:26,961 INFO C4 lev 0 off [22, 25, 10] solve 449 ms
+2026-12-09 07:29:31,901 INFO C4 lev 0 off [24, 26, 16] solve 381 ms
+2026-12-09 07:29:37,012 INFO C4 lev 0 off [29, 28, 12] solve 485 ms
+2026-12-09 07:29:41,752 INFO C4 lev 0 off [29, 28, 12] solve 241 ms
+2026-12-09 07:29:43,092 INFO llm run 4: pp_tps 11203.54, tg_tps 171.7, ttft_ms 731.2, tokens 164480, reps 20 in 22 s
+2026-12-09 07:29:46,929 INFO C4 lev 0 off [29, 28, 12] solve 404 ms
+2026-12-09 07:29:52,008 INFO C4 lev 0 off [29, 28, 12] solve 479 ms
+2026-12-09 07:29:57,085 INFO C4 lev 0 off [29, 28, 12] solve 553 ms
+2026-12-09 07:30:01,736 INFO C4 lev 0 off [30, 31, 10] solve 221 ms
+2026-12-09 07:30:05,287 INFO llm run 5: pp_tps 11155.45, tg_tps 171.85, ttft_ms 734.3, tokens 164480, reps 20 in 22 s
+2026-12-09 07:30:06,753 INFO C4 lev 0 off [30, 31, 10] solve 242 ms
+2026-12-09 07:30:12,032 INFO C4 lev 0 off [30, 31, 10] solve 504 ms
+2026-12-09 07:30:17,037 INFO C4 lev 0 off [30, 31, 10] solve 507 ms
+2026-12-09 07:30:22,050 INFO C4 lev 0 off [30, 31, 10] solve 520 ms
+2026-12-09 07:30:26,741 INFO C4 lev 0 off [30, 31, 10] solve 229 ms
+2026-12-09 07:30:27,481 INFO llm run 6: pp_tps 11102.09, tg_tps 170.97, ttft_ms 737.9, tokens 164480, reps 20 in 22 s
+2026-12-09 07:30:31,938 INFO C4 lev 0 off [30, 31, 10] solve 417 ms
+2026-12-09 07:30:37,012 INFO C4 lev 12 off [100, 100, 100] solve 481 ms  SHIELD
+2026-12-09 07:30:42,047 INFO C4 lev 12 off [100, 100, 100] solve 520 ms  SHIELD
+2026-12-09 07:30:46,755 INFO C4 lev 12 off [100, 100, 100] solve 243 ms  SHIELD
+2026-12-09 07:30:49,726 INFO llm run 7: pp_tps 11051.01, tg_tps 171.04, ttft_ms 741.3, tokens 164480, reps 20 in 22 s
+2026-12-09 07:30:52,036 INFO C4 lev 12 off [100, 100, 100] solve 519 ms  SHIELD
+2026-12-09 07:30:57,076 INFO C4 lev 12 off [100, 100, 100] solve 547 ms  SHIELD
+2026-12-09 07:31:01,846 INFO C4 lev 12 off [100, 100, 100] solve 315 ms  SHIELD
+2026-12-09 07:31:07,113 INFO C4 lev 12 off [100, 100, 100] solve 596 ms  SHIELD
+2026-12-09 07:31:11,753 INFO C4 lev 12 off [100, 100, 100] solve 232 ms  SHIELD
+2026-12-09 07:31:11,871 INFO llm run 8: pp_tps 11056.43, tg_tps 171.04, ttft_ms 740.9, tokens 164480, reps 20 in 22 s
+2026-12-09 07:31:17,042 INFO C4 lev 12 off [100, 100, 100] solve 512 ms  SHIELD
+2026-12-09 07:31:21,977 INFO C4 lev 12 off [100, 100, 100] solve 457 ms  SHIELD
+2026-12-09 07:31:27,097 INFO C4 lev 12 off [100, 100, 100] solve 577 ms  SHIELD
+2026-12-09 07:31:31,746 INFO C4 lev 12 off [100, 100, 100] solve 224 ms  SHIELD
+2026-12-09 07:31:34,037 INFO llm run 9: pp_tps 11128.99, tg_tps 172.2, ttft_ms 736.1, tokens 164480, reps 20 in 22 s
+2026-12-09 07:31:37,062 INFO C4 lev 12 off [90, 90, 90] solve 526 ms
+2026-12-09 07:31:41,918 INFO C4 lev 12 off [80, 80, 80] solve 398 ms
+2026-12-09 07:31:47,042 INFO C4 lev 7 off [70, 70, 70] solve 512 ms
+2026-12-09 07:31:51,746 INFO C4 lev 7 off [60, 60, 60] solve 231 ms
+2026-12-09 07:31:56,233 INFO llm run 10: pp_tps 11177.92, tg_tps 171.17, ttft_ms 732.9, tokens 164480, reps 20 in 22 s
+2026-12-09 07:31:56,764 INFO C4 lev 7 off [50, 60, 50] solve 235 ms
+2026-12-09 07:32:02,029 INFO C4 lev 7 off [40, 57, 40] solve 503 ms
+2026-12-09 07:32:07,055 INFO C4 lev 7 off [40, 59, 30] solve 529 ms
+2026-12-09 07:32:11,975 INFO C4 lev 7 off [32, 58, 20] solve 440 ms
+2026-12-09 07:32:16,746 INFO C4 lev 7 off [26, 55, 20] solve 227 ms
+2026-12-09 07:32:18,384 INFO llm run 11: pp_tps 11100.79, tg_tps 171.28, ttft_ms 738.0, tokens 164480, reps 20 in 22 s
+2026-12-09 07:32:21,857 INFO C4 lev 7 off [26, 55, 20] solve 335 ms
+2026-12-09 07:32:27,101 INFO C4 lev 7 off [26, 55, 20] solve 573 ms
+2026-12-09 07:32:32,016 INFO C4 lev 3 off [28, 48, 18] solve 501 ms
+2026-12-09 07:32:36,750 INFO C4 lev 3 off [31, 48, 22] solve 239 ms
+2026-12-09 07:32:40,559 INFO llm run 12: pp_tps 11198.38, tg_tps 171.47, ttft_ms 731.5, tokens 164480, reps 20 in 22 s
+2026-12-09 07:32:41,789 INFO C4 lev 3 off [29, 54, 18] solve 269 ms
+2026-12-09 07:32:47,046 INFO C4 lev 3 off [29, 54, 18] solve 518 ms
+2026-12-09 07:32:52,142 INFO C4 lev 3 off [31, 48, 11] solve 620 ms
+2026-12-09 07:32:56,984 INFO C4 lev 3 off [32, 50, 11] solve 469 ms
+2026-12-09 07:33:01,744 INFO C4 lev 3 off [33, 48, 18] solve 240 ms
+2026-12-09 07:33:02,726 INFO llm run 13: pp_tps 11083.88, tg_tps 171.46, ttft_ms 739.1, tokens 164480, reps 20 in 22 s
+2026-12-09 07:33:07,020 INFO C4 lev 3 off [34, 47, 17] solve 499 ms
+2026-12-09 07:33:11,993 INFO C4 lev 3 off [34, 47, 17] solve 459 ms
+2026-12-09 07:33:16,955 INFO C4 lev 0 off [36, 52, 14] solve 422 ms
+2026-12-09 07:33:21,765 INFO C4 lev 12 off [100, 100, 100] solve 239 ms  SHIELD
+2026-12-09 07:33:24,941 INFO llm run 14: pp_tps 11090.93, tg_tps 171.66, ttft_ms 738.6, tokens 164480, reps 20 in 22 s
+2026-12-09 07:33:26,789 INFO C4 lev 12 off [100, 100, 100] solve 272 ms  SHIELD
+2026-12-09 07:33:32,003 INFO C4 lev 12 off [100, 100, 100] solve 481 ms  SHIELD
+2026-12-09 07:33:37,096 INFO C4 lev 12 off [100, 100, 100] solve 575 ms  SHIELD
+2026-12-09 07:33:42,060 INFO C4 lev 12 off [100, 100, 100] solve 525 ms  SHIELD
+2026-12-09 07:33:46,748 INFO C4 lev 12 off [100, 100, 100] solve 238 ms  SHIELD
+2026-12-09 07:33:47,097 INFO llm run 15: pp_tps 11047.2, tg_tps 171.9, ttft_ms 741.5, tokens 164480, reps 20 in 22 s
+2026-12-09 07:33:52,054 INFO C4 lev 12 off [100, 100, 100] solve 529 ms  SHIELD
+2026-12-09 07:33:57,100 INFO C4 lev 12 off [100, 100, 100] solve 571 ms  SHIELD
+2026-12-09 07:34:02,076 INFO C4 lev 12 off [100, 100, 100] solve 552 ms  SHIELD
+2026-12-09 07:34:06,749 INFO C4 lev 12 off [100, 100, 100] solve 235 ms  SHIELD
+2026-12-09 07:34:09,282 INFO llm run 16: pp_tps 11095.82, tg_tps 170.02, ttft_ms 738.3, tokens 164480, reps 20 in 22 s
+2026-12-09 07:34:11,966 INFO C4 lev 12 off [90, 90, 90] solve 438 ms
+2026-12-09 07:34:17,035 INFO C4 lev 12 off [80, 80, 80] solve 497 ms
+2026-12-09 07:34:22,060 INFO C4 lev 12 off [70, 70, 70] solve 531 ms
+2026-12-09 07:34:26,800 INFO C4 lev 12 off [60, 60, 60] solve 279 ms
+2026-12-09 07:34:31,429 INFO llm run 17: pp_tps 11157.59, tg_tps 171.47, ttft_ms 734.2, tokens 164480, reps 20 in 22 s
+2026-12-09 07:34:31,758 INFO C4 lev 5 off [50, 62, 50] solve 241 ms
+2026-12-09 07:34:36,990 INFO C4 lev 5 off [40, 57, 40] solve 461 ms
+2026-12-09 07:34:42,138 INFO C4 lev 5 off [30, 57, 30] solve 604 ms
+2026-12-09 07:34:46,979 INFO C4 lev 5 off [23, 65, 30] solve 459 ms
+2026-12-09 07:34:51,784 INFO C4 lev 5 off [16, 58, 20] solve 269 ms
+2026-12-09 07:34:53,590 INFO llm run 18: pp_tps 11198.75, tg_tps 167.37, ttft_ms 731.5, tokens 164480, reps 20 in 22 s
+2026-12-09 07:34:56,942 INFO C4 lev 5 off [16, 58, 20] solve 413 ms
+2026-12-09 07:35:02,096 INFO C4 lev 5 off [16, 58, 20] solve 564 ms
+2026-12-09 07:35:06,985 INFO C4 lev 5 off [16, 58, 20] solve 455 ms
+2026-12-09 07:35:11,744 INFO C4 lev 5 off [19, 57, 12] solve 231 ms
+2026-12-09 07:35:15,334 INFO llm run 19: pp_tps 11174.49, tg_tps 171.22, ttft_ms 733.1, tokens 164480, reps 20 in 22 s
+2026-12-09 07:35:16,756 INFO C4 lev 7 off [29, 55, 22] solve 235 ms
+2026-12-09 07:35:21,739 INFO C4 lev 7 off [29, 55, 22] solve 228 ms
+2026-12-09 07:35:26,759 INFO C4 lev 7 off [29, 55, 22] solve 235 ms
+2026-12-09 07:35:31,749 INFO C4 lev 7 off [33, 54, 16] solve 234 ms
+2026-12-09 07:35:36,755 INFO C4 lev 7 off [29, 54, 22] solve 232 ms
+2026-12-09 07:35:41,742 INFO C4 lev 7 off [29, 54, 22] solve 233 ms
+  idle:  1.5 min left
+2026-12-09 07:35:46,755 INFO C4 lev 7 off [19, 45, 17] solve 236 ms
+2026-12-09 07:35:51,743 INFO C4 lev 7 off [19, 45, 17] solve 228 ms
+2026-12-09 07:35:56,753 INFO C4 lev 5 off [16, 35, 8] solve 233 ms
+2026-12-09 07:36:01,748 INFO C4 lev 5 off [16, 35, 8] solve 232 ms
+2026-12-09 07:36:06,747 INFO C4 lev 5 off [16, 35, 8] solve 237 ms
+2026-12-09 07:36:11,756 INFO C4 lev 5 off [16, 35, 8] solve 229 ms
+  idle:  1.0 min left
+2026-12-09 07:36:16,760 INFO C4 lev 5 off [16, 35, 8] solve 233 ms
+2026-12-09 07:36:21,753 INFO C4 lev 5 off [16, 35, 8] solve 231 ms
+2026-12-09 07:36:26,755 INFO C4 lev 5 off [20, 45, 18] solve 229 ms
+2026-12-09 07:36:31,748 INFO C4 lev 5 off [20, 45, 18] solve 234 ms
+2026-12-09 07:36:36,746 INFO C4 lev 5 off [20, 45, 18] solve 235 ms
+2026-12-09 07:36:41,762 INFO C4 lev 5 off [20, 45, 18] solve 239 ms
+  idle:  0.5 min left
+2026-12-09 07:36:46,760 INFO C4 lev 5 off [20, 45, 18] solve 234 ms
+2026-12-09 07:36:51,776 INFO C4 lev 5 off [20, 45, 18] solve 263 ms
+2026-12-09 07:36:56,759 INFO C4 lev 5 off [20, 45, 18] solve 232 ms
+2026-12-09 07:37:01,759 INFO C4 lev 5 off [20, 45, 18] solve 234 ms
+2026-12-09 07:37:06,739 INFO C4 lev 5 off [20, 45, 18] solve 229 ms
+2026-12-09 07:37:11,757 INFO C4 lev 5 off [20, 45, 18] solve 233 ms
+  idle:  0.0 min left
+2026-12-09 07:37:15,338 INFO block 8005532: llm for 7.0 min
+2026-12-09 07:37:16,768 INFO C4 lev 5 off [20, 45, 18] solve 246 ms
+2026-12-09 07:37:21,983 INFO C4 lev 5 off [20, 45, 18] solve 457 ms
+2026-12-09 07:37:26,917 INFO C4 lev 5 off [20, 45, 18] solve 382 ms
+2026-12-09 07:37:31,893 INFO C4 lev 5 off [20, 45, 18] solve 354 ms
+2026-12-09 07:37:36,551 INFO llm run 1: pp_tps 11329.16, tg_tps 172.51, ttft_ms 723.1, tokens 164480, reps 20 in 21 s
+2026-12-09 07:37:36,746 INFO C4 lev 5 off [20, 45, 18] solve 235 ms
+2026-12-09 07:37:41,918 INFO C4 lev 5 off [20, 45, 18] solve 397 ms
+2026-12-09 07:37:46,975 INFO C4 lev 5 off [20, 45, 18] solve 448 ms
+2026-12-09 07:37:51,809 INFO C4 lev 5 off [20, 45, 18] solve 274 ms
+2026-12-09 07:37:56,742 INFO C4 lev 5 off [20, 45, 18] solve 224 ms
+2026-12-09 07:37:58,759 INFO llm run 2: pp_tps 11255.01, tg_tps 171.14, ttft_ms 727.9, tokens 164480, reps 20 in 22 s
+2026-12-09 07:38:01,997 INFO C4 lev 5 off [20, 45, 18] solve 468 ms
+2026-12-09 07:38:07,015 INFO C4 lev 0 off [30, 50, 15] solve 494 ms
+2026-12-09 07:38:11,878 INFO C4 lev 0 off [30, 50, 15] solve 347 ms
+2026-12-09 07:38:16,742 INFO C4 lev 0 off [30, 50, 15] solve 229 ms
+2026-12-09 07:38:21,018 INFO llm run 3: pp_tps 11204.67, tg_tps 171.1, ttft_ms 731.1, tokens 164480, reps 20 in 22 s
+2026-12-09 07:38:21,758 INFO C4 lev 0 off [30, 50, 15] solve 241 ms
+2026-12-09 07:38:27,057 INFO C4 lev 0 off [30, 50, 15] solve 524 ms
+2026-12-09 07:38:31,931 INFO C4 lev 0 off [35, 45, 9] solve 407 ms
+2026-12-09 07:38:37,000 INFO C4 lev 0 off [35, 45, 9] solve 487 ms
+2026-12-09 07:38:41,747 INFO C4 lev 0 off [35, 45, 9] solve 234 ms
+2026-12-09 07:38:43,212 INFO llm run 4: pp_tps 11147.39, tg_tps 171.54, ttft_ms 734.9, tokens 164480, reps 20 in 22 s
+2026-12-09 07:38:46,978 INFO C4 lev 0 off [35, 45, 9] solve 446 ms
+2026-12-09 07:38:52,093 INFO C4 lev 0 off [35, 45, 9] solve 568 ms
+2026-12-09 07:38:56,915 INFO C4 lev 0 off [35, 45, 9] solve 393 ms
+2026-12-09 07:39:01,740 INFO C4 lev 12 off [100, 100, 100] solve 228 ms  SHIELD
+2026-12-09 07:39:05,402 INFO llm run 5: pp_tps 10991.17, tg_tps 171.83, ttft_ms 745.3, tokens 164480, reps 20 in 22 s
+2026-12-09 07:39:06,755 INFO C4 lev 12 off [100, 100, 100] solve 238 ms  SHIELD
+2026-12-09 07:39:11,924 INFO C4 lev 12 off [100, 100, 100] solve 403 ms  SHIELD
+2026-12-09 07:39:16,978 INFO C4 lev 12 off [100, 100, 100] solve 444 ms  SHIELD
+2026-12-09 07:39:21,964 INFO C4 lev 12 off [100, 100, 100] solve 439 ms  SHIELD
+2026-12-09 07:39:26,758 INFO C4 lev 12 off [100, 100, 100] solve 240 ms  SHIELD
+2026-12-09 07:39:27,582 INFO llm run 6: pp_tps 11026.12, tg_tps 172.29, ttft_ms 743.0, tokens 164480, reps 20 in 22 s
+2026-12-09 07:39:32,027 INFO C4 lev 12 off [100, 100, 100] solve 492 ms  SHIELD
+2026-12-09 07:39:37,038 INFO C4 lev 12 off [100, 100, 100] solve 502 ms  SHIELD
+2026-12-09 07:39:41,999 INFO C4 lev 12 off [100, 100, 100] solve 476 ms  SHIELD
+2026-12-09 07:39:46,762 INFO C4 lev 12 off [100, 100, 100] solve 235 ms  SHIELD
+2026-12-09 07:39:49,826 INFO llm run 7: pp_tps 11094.42, tg_tps 172.03, ttft_ms 738.4, tokens 164480, reps 20 in 22 s
+2026-12-09 07:39:51,798 INFO C4 lev 12 off [100, 100, 100] solve 287 ms  SHIELD
+2026-12-09 07:39:57,021 INFO C4 lev 12 off [90, 90, 90] solve 489 ms
+2026-12-09 07:40:01,988 INFO C4 lev 12 off [80, 80, 80] solve 466 ms
+2026-12-09 07:40:06,997 INFO C4 lev 12 off [70, 70, 70] solve 460 ms
+2026-12-09 07:40:11,748 INFO C4 lev 5 off [62, 60, 60] solve 234 ms
+2026-12-09 07:40:12,050 INFO llm run 8: pp_tps 11160.42, tg_tps 172.42, ttft_ms 734.0, tokens 164480, reps 20 in 22 s
+2026-12-09 07:40:17,058 INFO C4 lev 5 off [52, 58, 50] solve 527 ms
+2026-12-09 07:40:21,968 INFO C4 lev 5 off [52, 66, 40] solve 440 ms
+2026-12-09 07:40:26,987 INFO C4 lev 5 off [44, 58, 30] solve 461 ms
+2026-12-09 07:40:31,736 INFO C4 lev 5 off [53, 55, 29] solve 226 ms
+2026-12-09 07:40:34,249 INFO llm run 9: pp_tps 11171.86, tg_tps 171.61, ttft_ms 733.3, tokens 164480, reps 20 in 22 s
+2026-12-09 07:40:37,082 INFO C4 lev 5 off [59, 48, 21] solve 554 ms
+2026-12-09 07:40:41,994 INFO C4 lev 5 off [49, 55, 22] solve 462 ms
+2026-12-09 07:40:47,066 INFO C4 lev 5 off [47, 48, 23] solve 539 ms
+2026-12-09 07:40:51,816 INFO C4 lev 0 off [43, 40, 29] solve 290 ms
+2026-12-09 07:40:56,469 INFO llm run 10: pp_tps 11170.3, tg_tps 168.7, ttft_ms 733.4, tokens 164480, reps 20 in 22 s
+2026-12-09 07:40:56,757 INFO C4 lev 0 off [37, 39, 20] solve 239 ms
+2026-12-09 07:41:02,015 INFO C4 lev 0 off [34, 40, 13] solve 490 ms
+2026-12-09 07:41:07,093 INFO C4 lev 0 off [31, 42, 15] solve 571 ms
+2026-12-09 07:41:11,981 INFO C4 lev 0 off [31, 42, 15] solve 446 ms
+2026-12-09 07:41:16,753 INFO C4 lev 0 off [41, 41, 15] solve 238 ms
+2026-12-09 07:41:18,620 INFO llm run 11: pp_tps 11142.3, tg_tps 171.4, ttft_ms 735.2, tokens 164480, reps 20 in 22 s
+2026-12-09 07:41:22,083 INFO C4 lev 0 off [45, 46, 12] solve 567 ms
+2026-12-09 07:41:26,986 INFO C4 lev 0 off [38, 44, 10] solve 461 ms
+2026-12-09 07:41:31,976 INFO C4 lev 0 off [38, 44, 10] solve 450 ms
+2026-12-09 07:41:36,743 INFO C4 lev 12 off [100, 100, 100] solve 233 ms  SHIELD
+2026-12-09 07:41:40,823 INFO llm run 12: pp_tps 11083.6, tg_tps 171.4, ttft_ms 739.1, tokens 164480, reps 20 in 22 s
+2026-12-09 07:41:41,757 INFO C4 lev 12 off [100, 100, 100] solve 242 ms  SHIELD
+2026-12-09 07:41:46,933 INFO C4 lev 12 off [100, 100, 100] solve 408 ms  SHIELD
+2026-12-09 07:41:51,975 INFO C4 lev 12 off [100, 100, 100] solve 447 ms  SHIELD
+2026-12-09 07:41:57,030 INFO C4 lev 12 off [100, 100, 100] solve 495 ms  SHIELD
+2026-12-09 07:42:01,758 INFO C4 lev 12 off [100, 100, 100] solve 232 ms  SHIELD
+2026-12-09 07:42:03,033 INFO llm run 13: pp_tps 11025.97, tg_tps 171.77, ttft_ms 743.0, tokens 164480, reps 20 in 22 s
+2026-12-09 07:42:07,039 INFO C4 lev 12 off [100, 100, 100] solve 516 ms  SHIELD
+2026-12-09 07:42:11,950 INFO C4 lev 12 off [100, 100, 100] solve 418 ms  SHIELD
+2026-12-09 07:42:17,012 INFO C4 lev 12 off [100, 100, 100] solve 479 ms  SHIELD
+2026-12-09 07:42:21,754 INFO C4 lev 12 off [100, 100, 100] solve 234 ms  SHIELD
+2026-12-09 07:42:25,219 INFO llm run 14: pp_tps 11088.21, tg_tps 171.27, ttft_ms 738.8, tokens 164480, reps 20 in 22 s
+2026-12-09 07:42:26,753 INFO C4 lev 12 off [100, 100, 100] solve 233 ms  SHIELD
+2026-12-09 07:42:32,051 INFO C4 lev 12 off [90, 90, 90] solve 514 ms
+2026-12-09 07:42:36,998 INFO C4 lev 12 off [80, 80, 80] solve 472 ms
+2026-12-09 07:42:41,954 INFO C4 lev 12 off [70, 70, 70] solve 429 ms
+2026-12-09 07:42:46,748 INFO C4 lev 7 off [60, 60, 60] solve 230 ms
+2026-12-09 07:42:47,432 INFO llm run 15: pp_tps 11153.82, tg_tps 171.35, ttft_ms 734.5, tokens 164480, reps 20 in 22 s
+2026-12-09 07:42:52,118 INFO C4 lev 7 off [50, 58, 50] solve 594 ms
+2026-12-09 07:42:57,003 INFO C4 lev 7 off [40, 58, 40] solve 471 ms
+2026-12-09 07:43:02,028 INFO C4 lev 7 off [32, 55, 30] solve 495 ms
+2026-12-09 07:43:06,767 INFO C4 lev 7 off [24, 50, 23] solve 244 ms
+2026-12-09 07:43:09,625 INFO llm run 16: pp_tps 11123.12, tg_tps 171.19, ttft_ms 736.5, tokens 164480, reps 20 in 22 s
+2026-12-09 07:43:12,049 INFO C4 lev 7 off [24, 45, 17] solve 515 ms
+2026-12-09 07:43:16,962 INFO C4 lev 7 off [24, 45, 17] solve 440 ms
+2026-12-09 07:43:21,957 INFO C4 lev 7 off [22, 46, 19] solve 438 ms
+2026-12-09 07:43:26,855 INFO C4 lev 4 off [12, 48, 18] solve 326 ms
+2026-12-09 07:43:31,747 INFO C4 lev 4 off [12, 48, 18] solve 225 ms
+2026-12-09 07:43:31,818 INFO llm run 17: pp_tps 11176.36, tg_tps 172.41, ttft_ms 733.0, tokens 164480, reps 20 in 22 s
+2026-12-09 07:43:37,049 INFO C4 lev 4 off [13, 42, 17] solve 514 ms
+2026-12-09 07:43:42,089 INFO C4 lev 4 off [14, 46, 15] solve 560 ms
+2026-12-09 07:43:46,963 INFO C4 lev 4 off [13, 43, 15] solve 444 ms
+2026-12-09 07:43:51,740 INFO C4 lev 4 off [18, 41, 17] solve 222 ms
+2026-12-09 07:43:54,064 INFO llm run 18: pp_tps 11130.34, tg_tps 171.58, ttft_ms 736.0, tokens 164480, reps 20 in 22 s
+2026-12-09 07:43:56,971 INFO C4 lev 4 off [17, 40, 15] solve 437 ms
+2026-12-09 07:44:02,032 INFO C4 lev 4 off [17, 40, 15] solve 512 ms
+2026-12-09 07:44:07,021 INFO C4 lev 4 off [17, 40, 15] solve 505 ms
+2026-12-09 07:44:11,751 INFO C4 lev 12 off [100, 100, 100] solve 229 ms  SHIELD
+2026-12-09 07:44:15,539 INFO llm run 19: pp_tps 11083.64, tg_tps 171.05, ttft_ms 739.1, tokens 164480, reps 20 in 21 s
+2026-12-09 07:44:16,754 INFO C4 lev 12 off [100, 100, 100] solve 229 ms  SHIELD
+2026-12-09 07:44:21,740 INFO C4 lev 12 off [100, 100, 100] solve 225 ms  SHIELD
+2026-12-09 07:44:26,741 INFO C4 lev 12 off [100, 100, 100] solve 222 ms  SHIELD
+2026-12-09 07:44:31,740 INFO C4 lev 12 off [100, 100, 100] solve 227 ms  SHIELD
+2026-12-09 07:44:36,751 INFO C4 lev 12 off [100, 100, 100] solve 231 ms  SHIELD
+2026-12-09 07:44:41,756 INFO C4 lev 12 off [100, 100, 100] solve 230 ms  SHIELD
+  idle:  1.5 min left
+2026-12-09 07:44:46,740 INFO C4 lev 6 off [90, 90, 90] solve 223 ms
+2026-12-09 07:44:51,788 INFO C4 lev 6 off [80, 80, 80] solve 274 ms
+2026-12-09 07:44:56,742 INFO C4 lev 6 off [70, 70, 70] solve 232 ms
+2026-12-09 07:45:01,753 INFO C4 lev 6 off [60, 62, 60] solve 235 ms
+2026-12-09 07:45:06,757 INFO C4 lev 6 off [50, 65, 50] solve 240 ms
+2026-12-09 07:45:11,742 INFO C4 lev 6 off [40, 57, 40] solve 229 ms
+  idle:  1.0 min left
+2026-12-09 07:45:16,741 INFO C4 lev 6 off [31, 47, 30] solve 231 ms
+2026-12-09 07:45:21,756 INFO C4 lev 0 off [28, 50, 20] solve 234 ms
+2026-12-09 07:45:26,751 INFO C4 lev 0 off [25, 51, 16] solve 231 ms
+2026-12-09 07:45:31,755 INFO C4 lev 0 off [24, 50, 15] solve 231 ms
+2026-12-09 07:45:36,744 INFO C4 lev 0 off [21, 48, 13] solve 231 ms
+2026-12-09 07:45:41,755 INFO C4 lev 0 off [21, 48, 13] solve 233 ms
+  idle:  0.5 min left
+2026-12-09 07:45:46,746 INFO C4 lev 0 off [21, 48, 13] solve 234 ms
+2026-12-09 07:45:51,746 INFO C4 lev 0 off [21, 48, 13] solve 234 ms
+2026-12-09 07:45:56,732 INFO C4 lev 0 off [21, 48, 13] solve 218 ms
+2026-12-09 07:46:01,746 INFO C4 lev 0 off [21, 48, 13] solve 231 ms
+2026-12-09 07:46:06,745 INFO C4 lev 0 off [21, 48, 13] solve 231 ms
+2026-12-09 07:46:11,752 INFO C4 lev 0 off [21, 48, 13] solve 233 ms
+  idle:  0.0 min left
+2026-12-09 07:46:15,333 INFO C4_T4 trace end
+2026-12-09 07:46:15,860 WARNING MQTT disconnected
+2026-12-09 07:46:15,902 INFO C4_T4 end end
+2026-12-09 07:46:16,910 WARNING MQTT disconnected: Normal disconnection
+exporting 07:14:53-07:46:26 UTC to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C4_T4-20261209-071553
+  sensors_array         1893 rows   11 fields  (2.1 s)
+  sensors_meta            42 rows   21 fields  (1.1 s)
+  ws_hwinfo             1891 rows   39 fields  (1.9 s)
+  ws_nvml               1893 rows   22 fields  (1.5 s)
+  power_workstation     1893 rows    5 fields  (1.2 s)
+  power_levoit          1893 rows    3 fields  (1.1 s)
+  levoit_state          1936 rows   15 fields  (1.4 s)
+  fans_state            1893 rows    6 fields  (1.2 s)
+  ext_weather              3 rows    9 fields  (1.0 s)
+  ext_carbon               0 rows    0 fields  (1.0 s)
+  jobs_block             170 rows   11 fields  (1.0 s)
+  jobs_perf               38 rows   10 fields  (1.0 s)
+  jobs_excitation          0 rows    0 fields  (1.0 s)
+  jobs_commission          6 rows    5 fields  (1.0 s)
+  jobs_announce            2 rows    6 fields  (1.0 s)
+  controller_state       239 rows   19 fields  (1.1 s)
+2026-12-09 07:46:46,731 INFO === session 1: C0 on T4 ===
+2026-12-09 07:46:46,736 INFO recording the schedule to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C0_T4-20261209-074646\blocks.jsonl
+2026-12-09 07:46:46,736 INFO C0_T4 start start
+2026-12-09 07:46:46,736 INFO FanControl configuration experiment.json; 10 s for it to take over
+2026-12-09 07:46:46,806 INFO MQTT connected to 192.168.8.108:8883 as workstation
+2026-12-09 07:46:56,738 INFO C0_T4 phase precool
+  pre-cool:  8.0 min left
+  pre-cool:  7.5 min left
+  pre-cool:  7.0 min left
+  pre-cool:  6.5 min left
+  pre-cool:  6.0 min left
+  pre-cool:  5.5 min left
+  pre-cool:  5.0 min left
+  pre-cool:  4.5 min left
+  pre-cool:  4.0 min left
+  pre-cool:  3.5 min left
+  pre-cool:  3.0 min left
+  pre-cool:  2.5 min left
+  pre-cool:  2.0 min left
+  pre-cool:  1.5 min left
+  pre-cool:  1.0 min left
+  pre-cool:  0.5 min left
+  pre-cool:  0.0 min left
+2026-12-09 07:54:59,674 INFO C0_T4 phase settle
+2026-12-09 07:54:59,674 INFO switching FanControl to stock.json (now experiment.json)
+2026-12-09 07:55:01,681 INFO FanControl configuration stock.json; 10 s for it to take over
+  settle:  2.0 min left
+  settle:  1.5 min left
+  settle:  1.0 min left
+  settle:  0.5 min left
+  settle:  0.0 min left
+2026-12-09 07:57:15,235 INFO controller C0 running (live)
+2026-12-09 07:57:15,325 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 07:57:20,502 INFO C0_T4 trace start
+2026-12-09 07:57:20,566 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 07:57:21,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:57:26,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:57:31,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:57:36,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:57:41,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:57:46,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  1.5 min left
+2026-12-09 07:57:51,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:57:56,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:58:01,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:58:06,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:58:11,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:58:16,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  1.0 min left
+2026-12-09 07:58:21,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:58:26,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:58:31,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:58:36,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:58:41,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:58:46,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  0.5 min left
+2026-12-09 07:58:51,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:58:56,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:59:01,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:59:06,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:59:11,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:59:16,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  0.0 min left
+2026-12-09 07:59:20,513 INFO block 8024061: llm for 7.0 min
+2026-12-09 07:59:21,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:59:26,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:59:31,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:59:36,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:59:41,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:59:41,744 INFO llm run 1: pp_tps 11381.64, tg_tps 171.59, ttft_ms 719.8, tokens 164480, reps 20 in 21 s
+2026-12-09 07:59:46,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:59:51,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 07:59:56,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:01,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:02,979 INFO llm run 2: pp_tps 11310.87, tg_tps 172.16, ttft_ms 724.3, tokens 164480, reps 20 in 21 s
+2026-12-09 08:00:06,529 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:11,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:16,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:21,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:25,207 INFO llm run 3: pp_tps 11242.64, tg_tps 171.48, ttft_ms 728.7, tokens 164480, reps 20 in 22 s
+2026-12-09 08:00:26,528 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:31,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:36,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:41,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:46,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:47,457 INFO llm run 4: pp_tps 11186.45, tg_tps 171.16, ttft_ms 732.3, tokens 164480, reps 20 in 22 s
+2026-12-09 08:00:51,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:00:56,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:01,528 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:06,506 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:09,608 INFO llm run 5: pp_tps 11073.31, tg_tps 170.68, ttft_ms 739.8, tokens 164480, reps 20 in 22 s
+2026-12-09 08:01:11,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:16,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:21,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:26,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:31,530 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:31,692 INFO llm run 6: pp_tps 11041.08, tg_tps 170.2, ttft_ms 742.0, tokens 164480, reps 20 in 22 s
+2026-12-09 08:01:36,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:41,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:46,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:51,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:01:53,802 INFO llm run 7: pp_tps 11078.51, tg_tps 171.65, ttft_ms 739.4, tokens 164480, reps 20 in 22 s
+2026-12-09 08:01:56,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:01,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:06,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:11,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:15,942 INFO llm run 8: pp_tps 10965.44, tg_tps 171.79, ttft_ms 747.1, tokens 164480, reps 20 in 22 s
+2026-12-09 08:02:16,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:21,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:26,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:31,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:36,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:38,114 INFO llm run 9: pp_tps 11059.68, tg_tps 169.82, ttft_ms 740.7, tokens 164480, reps 20 in 22 s
+2026-12-09 08:02:41,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:46,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:51,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:02:56,502 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:00,316 INFO llm run 10: pp_tps 10979.39, tg_tps 172.38, ttft_ms 746.1, tokens 164480, reps 20 in 22 s
+2026-12-09 08:03:01,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:06,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:11,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:16,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:21,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:22,533 INFO llm run 11: pp_tps 11017.48, tg_tps 171.64, ttft_ms 743.5, tokens 164480, reps 20 in 22 s
+2026-12-09 08:03:26,530 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:31,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:36,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:41,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:44,747 INFO llm run 12: pp_tps 11018.51, tg_tps 171.51, ttft_ms 743.5, tokens 164480, reps 20 in 22 s
+2026-12-09 08:03:46,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:51,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:03:56,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:01,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:06,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:06,929 INFO llm run 13: pp_tps 11027.17, tg_tps 171.76, ttft_ms 742.9, tokens 164480, reps 20 in 22 s
+2026-12-09 08:04:11,531 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:16,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:21,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:26,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:29,093 INFO llm run 14: pp_tps 11015.3, tg_tps 171.14, ttft_ms 743.7, tokens 164480, reps 20 in 22 s
+2026-12-09 08:04:31,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:36,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:41,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:46,533 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:51,294 INFO llm run 15: pp_tps 11016.63, tg_tps 171.08, ttft_ms 743.6, tokens 164480, reps 20 in 22 s
+2026-12-09 08:04:51,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:04:56,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:01,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:06,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:11,506 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:13,452 INFO llm run 16: pp_tps 11003.7, tg_tps 171.23, ttft_ms 744.5, tokens 164480, reps 20 in 22 s
+2026-12-09 08:05:16,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:21,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:26,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:31,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:35,631 INFO llm run 17: pp_tps 11007.78, tg_tps 171.14, ttft_ms 744.2, tokens 164480, reps 20 in 22 s
+2026-12-09 08:05:36,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:41,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:46,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:51,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:56,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:05:57,791 INFO llm run 18: pp_tps 10990.54, tg_tps 171.96, ttft_ms 745.4, tokens 164480, reps 20 in 22 s
+2026-12-09 08:06:01,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:06:06,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:06:11,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:06:16,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:06:19,965 INFO llm run 19: pp_tps 11000.16, tg_tps 171.88, ttft_ms 744.7, tokens 164480, reps 20 in 22 s
+2026-12-09 08:06:21,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:06:26,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:06:31,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:06:36,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:06:41,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:06:46,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  1.5 min left
+2026-12-09 08:06:51,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:06:56,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:07:01,510 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:07:06,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:07:11,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:07:16,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  1.0 min left
+2026-12-09 08:07:21,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:07:26,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:07:31,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:07:36,510 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:07:41,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:07:46,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  0.5 min left
+2026-12-09 08:07:51,508 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:07:56,529 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:01,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:06,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:11,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:16,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:20,502 INFO block 8024062: llm for 7.0 min
+2026-12-09 08:08:21,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:26,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:31,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:36,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:41,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:42,737 INFO llm run 1: pp_tps 11218.45, tg_tps 171.8, ttft_ms 730.2, tokens 164480, reps 20 in 22 s
+2026-12-09 08:08:46,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:51,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:08:56,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:01,510 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:04,933 INFO llm run 2: pp_tps 11076.07, tg_tps 171.83, ttft_ms 739.6, tokens 164480, reps 20 in 22 s
+2026-12-09 08:09:06,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:11,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:16,528 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:21,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:26,508 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:27,114 INFO llm run 3: pp_tps 11085.43, tg_tps 171.54, ttft_ms 739.0, tokens 164480, reps 20 in 22 s
+2026-12-09 08:09:31,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:36,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:41,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:46,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:49,364 INFO llm run 4: pp_tps 11068.89, tg_tps 170.49, ttft_ms 740.1, tokens 164480, reps 20 in 22 s
+2026-12-09 08:09:51,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:09:56,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:01,529 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:06,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:11,510 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:11,586 INFO llm run 5: pp_tps 11053.25, tg_tps 172.51, ttft_ms 741.1, tokens 164480, reps 20 in 22 s
+2026-12-09 08:10:16,533 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:21,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:26,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:31,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:33,789 INFO llm run 6: pp_tps 11039.1, tg_tps 171.62, ttft_ms 742.1, tokens 164480, reps 20 in 22 s
+2026-12-09 08:10:36,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:41,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:46,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:51,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:10:56,025 INFO llm run 7: pp_tps 11040.95, tg_tps 167.83, ttft_ms 742.0, tokens 164480, reps 20 in 22 s
+2026-12-09 08:10:56,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:01,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:06,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:11,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:16,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:18,182 INFO llm run 8: pp_tps 11010.3, tg_tps 171.65, ttft_ms 744.0, tokens 164480, reps 20 in 22 s
+2026-12-09 08:11:21,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:26,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:31,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:36,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:40,380 INFO llm run 9: pp_tps 11012.88, tg_tps 171.18, ttft_ms 743.9, tokens 164480, reps 20 in 22 s
+2026-12-09 08:11:41,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:46,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:51,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:11:56,532 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:01,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:02,595 INFO llm run 10: pp_tps 11014.79, tg_tps 172.04, ttft_ms 743.7, tokens 164480, reps 20 in 22 s
+2026-12-09 08:12:06,531 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:11,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:16,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:21,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:24,801 INFO llm run 11: pp_tps 11011.95, tg_tps 171.4, ttft_ms 743.9, tokens 164480, reps 20 in 22 s
+2026-12-09 08:12:26,533 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:31,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:36,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:41,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:46,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:47,049 INFO llm run 12: pp_tps 11006.06, tg_tps 171.34, ttft_ms 744.3, tokens 164480, reps 20 in 22 s
+2026-12-09 08:12:51,530 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:12:56,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:01,535 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:06,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:09,230 INFO llm run 13: pp_tps 10922.73, tg_tps 170.99, ttft_ms 750.0, tokens 164480, reps 20 in 22 s
+2026-12-09 08:13:11,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:16,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:21,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:26,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:31,385 INFO llm run 14: pp_tps 10979.15, tg_tps 171.72, ttft_ms 746.1, tokens 164480, reps 20 in 22 s
+2026-12-09 08:13:31,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:36,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:41,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:46,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:51,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:13:53,620 INFO llm run 15: pp_tps 10994.7, tg_tps 171.95, ttft_ms 745.1, tokens 164480, reps 20 in 22 s
+2026-12-09 08:13:56,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:01,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:06,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:11,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:15,872 INFO llm run 16: pp_tps 10996.33, tg_tps 171.34, ttft_ms 745.0, tokens 164480, reps 20 in 22 s
+2026-12-09 08:14:16,510 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:21,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:26,528 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:31,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:36,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:38,080 INFO llm run 17: pp_tps 10995.99, tg_tps 172.66, ttft_ms 745.0, tokens 164480, reps 20 in 22 s
+2026-12-09 08:14:41,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:46,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:51,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:14:56,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:15:00,301 INFO llm run 18: pp_tps 10916.53, tg_tps 172.3, ttft_ms 750.4, tokens 164480, reps 20 in 22 s
+2026-12-09 08:15:01,528 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:15:06,528 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:15:11,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:15:16,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:15:21,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:15:26,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:15:31,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:15:36,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:15:41,510 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:15:46,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  1.5 min left
+2026-12-09 08:15:51,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:15:56,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:16:01,509 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:16:06,529 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:16:11,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:16:16,533 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  1.0 min left
+2026-12-09 08:16:21,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:16:26,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:16:31,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:16:36,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:16:41,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:16:46,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  0.5 min left
+2026-12-09 08:16:51,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:16:56,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:17:01,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:17:06,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:17:11,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:17:16,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  0.0 min left
+2026-12-09 08:17:20,506 INFO C0_T4 trace end
+2026-12-09 08:17:20,975 WARNING MQTT disconnected
+2026-12-09 08:17:20,984 INFO C0_T4 end end
+2026-12-09 08:17:21,986 WARNING MQTT disconnected: Normal disconnection
+exporting 07:45:46-08:17:31 UTC to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C0_T4-20261209-074646
+  sensors_array         1905 rows   11 fields  (2.1 s)
+  sensors_meta            42 rows   21 fields  (1.0 s)
+  ws_hwinfo             1903 rows   39 fields  (2.0 s)
+  ws_nvml               1905 rows   22 fields  (1.6 s)
+  power_workstation     1905 rows    5 fields  (1.2 s)
+  power_levoit          1905 rows    3 fields  (1.1 s)
+  levoit_state          1905 rows   15 fields  (1.4 s)
+  fans_state            1905 rows    6 fields  (1.2 s)
+  ext_weather              2 rows    9 fields  (1.0 s)
+  ext_carbon               0 rows    0 fields  (1.0 s)
+  jobs_block             170 rows   11 fields  (1.0 s)
+  jobs_perf               37 rows   10 fields  (1.0 s)
+  jobs_excitation          0 rows    0 fields  (1.0 s)
+  jobs_commission          8 rows    5 fields  (1.1 s)
+  jobs_announce            2 rows    6 fields  (1.0 s)
+  controller_state       246 rows   19 fields  (1.1 s)
+2026-12-09 08:17:51,902 INFO === session 1: C4 on T1 ===
+2026-12-09 08:17:51,902 INFO recording the schedule to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C4_T1-20261209-081751\blocks.jsonl
+2026-12-09 08:17:51,902 INFO C4_T1 start start
+2026-12-09 08:17:51,902 INFO switching FanControl to experiment.json (now stock.json)
+2026-12-09 08:17:51,975 INFO MQTT connected to 192.168.8.108:8883 as workstation
+2026-12-09 08:17:53,911 INFO FanControl configuration experiment.json; 10 s for it to take over
+2026-12-09 08:18:03,915 INFO C4_T1 phase precool
+  pre-cool:  8.0 min left
+  pre-cool:  7.5 min left
+  pre-cool:  7.0 min left
+  pre-cool:  6.5 min left
+  pre-cool:  6.0 min left
+  pre-cool:  5.5 min left
+  pre-cool:  5.0 min left
+  pre-cool:  4.5 min left
+  pre-cool:  4.0 min left
+  pre-cool:  3.5 min left
+  pre-cool:  3.0 min left
+  pre-cool:  2.5 min left
+  pre-cool:  2.0 min left
+  pre-cool:  1.5 min left
+  pre-cool:  1.0 min left
+  pre-cool:  0.5 min left
+  pre-cool:  0.0 min left
+2026-12-09 08:26:06,782 INFO C4_T1 phase settle
+  settle:  2.0 min left
+  settle:  1.5 min left
+  settle:  1.0 min left
+  settle:  0.5 min left
+  settle:  0.0 min left
+2026-12-09 08:28:12,605 INFO controller C4 running (live)
+2026-12-09 08:28:12,718 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 08:28:15,682 INFO C4_T1 trace start
+2026-12-09 08:28:15,746 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 08:28:16,517 WARNING block 1796804890.0: no ['rpm_chassis', 'rpm_cpu', 'rpm_gpu', 'p_cpu']; sending nothing (the plugin falls back to full cooling)
+2026-12-09 08:28:21,750 INFO C4 lev 0 off [0, 0, 0] solve 224 ms
+2026-12-09 08:28:27,300 INFO C4 lev 0 off [0, 0, 0] solve 781 ms
+2026-12-09 08:28:31,748 INFO C4 lev 0 off [0, 0, 0] solve 236 ms
+2026-12-09 08:28:36,750 INFO C4 lev 0 off [0, 0, 0] solve 231 ms
+2026-12-09 08:28:41,756 INFO C4 lev 0 off [0, 0, 0] solve 235 ms
+  idle:  4.5 min left
+2026-12-09 08:28:46,761 INFO C4 lev 0 off [0, 0, 0] solve 235 ms
+2026-12-09 08:28:51,781 INFO C4 lev 0 off [0, 0, 0] solve 267 ms
+2026-12-09 08:28:56,750 INFO C4 lev 0 off [0, 0, 0] solve 234 ms
+2026-12-09 08:29:01,750 INFO C4 lev 0 off [0, 0, 0] solve 232 ms
+2026-12-09 08:29:06,759 INFO C4 lev 0 off [0, 0, 0] solve 234 ms
+2026-12-09 08:29:11,747 INFO C4 lev 0 off [0, 0, 0] solve 236 ms
+  idle:  4.0 min left
+2026-12-09 08:29:16,754 INFO C4 lev 0 off [0, 0, 0] solve 234 ms
+2026-12-09 08:29:21,753 INFO C4 lev 0 off [0, 0, 0] solve 228 ms
+2026-12-09 08:29:26,748 INFO C4 lev 0 off [0, 0, 0] solve 225 ms
+2026-12-09 08:29:31,744 INFO C4 lev 0 off [0, 0, 0] solve 225 ms
+2026-12-09 08:29:36,744 INFO C4 lev 0 off [0, 0, 0] solve 233 ms
+2026-12-09 08:29:41,758 INFO C4 lev 0 off [0, 0, 0] solve 232 ms
+  idle:  3.5 min left
+2026-12-09 08:29:46,742 INFO C4 lev 0 off [0, 0, 0] solve 225 ms
+2026-12-09 08:29:51,746 INFO C4 lev 0 off [0, 0, 0] solve 230 ms
+2026-12-09 08:29:56,755 INFO C4 lev 0 off [0, 0, 0] solve 227 ms
+2026-12-09 08:30:01,738 INFO C4 lev 0 off [0, 0, 0] solve 222 ms
+2026-12-09 08:30:06,753 INFO C4 lev 0 off [0, 0, 0] solve 227 ms
+2026-12-09 08:30:11,749 INFO C4 lev 0 off [0, 0, 0] solve 233 ms
+  idle:  3.0 min left
+2026-12-09 08:30:16,731 INFO C4 lev 0 off [0, 0, 0] solve 218 ms
+2026-12-09 08:30:21,749 INFO C4 lev 0 off [0, 0, 0] solve 236 ms
+2026-12-09 08:30:26,748 INFO C4 lev 0 off [0, 0, 0] solve 229 ms
+2026-12-09 08:30:31,749 INFO C4 lev 0 off [0, 0, 0] solve 226 ms
+2026-12-09 08:30:36,748 INFO C4 lev 0 off [0, 0, 0] solve 236 ms
+2026-12-09 08:30:41,757 INFO C4 lev 0 off [0, 0, 0] solve 232 ms
+  idle:  2.5 min left
+2026-12-09 08:30:46,745 INFO C4 lev 0 off [0, 0, 0] solve 231 ms
+2026-12-09 08:30:51,781 INFO C4 lev 0 off [0, 0, 0] solve 271 ms
+2026-12-09 08:30:56,759 INFO C4 lev 0 off [0, 0, 0] solve 234 ms
+2026-12-09 08:31:01,750 INFO C4 lev 0 off [0, 0, 0] solve 234 ms
+2026-12-09 08:31:06,739 INFO C4 lev 0 off [0, 0, 0] solve 229 ms
+2026-12-09 08:31:11,755 INFO C4 lev 0 off [0, 0, 0] solve 231 ms
+  idle:  2.0 min left
+2026-12-09 08:31:16,750 INFO C4 lev 0 off [9, 10, 10] solve 232 ms
+2026-12-09 08:31:21,744 INFO C4 lev 0 off [2, 17, 7] solve 235 ms
+2026-12-09 08:31:26,749 INFO C4 lev 0 off [11, 19, 16] solve 235 ms
+2026-12-09 08:31:31,747 INFO C4 lev 0 off [12, 18, 16] solve 233 ms
+2026-12-09 08:31:36,745 INFO C4 lev 0 off [11, 18, 13] solve 231 ms
+2026-12-09 08:31:41,751 INFO C4 lev 0 off [14, 18, 13] solve 236 ms
+  idle:  1.5 min left
+2026-12-09 08:31:46,739 INFO C4 lev 0 off [14, 17, 16] solve 226 ms
+2026-12-09 08:31:51,739 INFO C4 lev 0 off [12, 21, 12] solve 220 ms
+2026-12-09 08:31:56,758 INFO C4 lev 0 off [14, 24, 10] solve 231 ms
+2026-12-09 08:32:01,749 INFO C4 lev 0 off [11, 21, 16] solve 229 ms
+2026-12-09 08:32:06,767 INFO C4 lev 0 off [13, 21, 17] solve 252 ms
+2026-12-09 08:32:11,762 INFO C4 lev 0 off [13, 19, 15] solve 237 ms
+  idle:  1.0 min left
+2026-12-09 08:32:16,754 INFO C4 lev 0 off [15, 20, 15] solve 230 ms
+2026-12-09 08:32:21,741 INFO C4 lev 0 off [16, 19, 15] solve 231 ms
+2026-12-09 08:32:26,732 INFO C4 lev 0 off [17, 23, 11] solve 217 ms
+2026-12-09 08:32:31,747 INFO C4 lev 0 off [17, 31, 14] solve 225 ms
+2026-12-09 08:32:36,754 INFO C4 lev 0 off [15, 26, 13] solve 230 ms
+2026-12-09 08:32:41,744 INFO C4 lev 0 off [14, 36, 15] solve 226 ms
+  idle:  0.5 min left
+2026-12-09 08:32:46,746 INFO C4 lev 0 off [15, 28, 18] solve 223 ms
+2026-12-09 08:32:51,784 INFO C4 lev 0 off [18, 29, 14] solve 267 ms
+2026-12-09 08:32:56,757 INFO C4 lev 0 off [17, 35, 14] solve 229 ms
+2026-12-09 08:33:01,744 INFO C4 lev 0 off [15, 33, 22] solve 228 ms
+2026-12-09 08:33:06,745 INFO C4 lev 0 off [17, 28, 21] solve 225 ms
+2026-12-09 08:33:11,747 INFO C4 lev 0 off [15, 29, 17] solve 224 ms
+  idle:  0.0 min left
+2026-12-09 08:33:15,692 INFO block 8042711: furmark for 5.0 min
+2026-12-09 08:33:16,787 INFO C4 lev 0 off [15, 24, 22] solve 270 ms
+2026-12-09 08:33:21,774 INFO C4 lev 0 off [15, 29, 20] solve 264 ms
+2026-12-09 08:33:26,784 INFO C4 lev 0 off [14, 26, 19] solve 269 ms
+2026-12-09 08:33:31,770 INFO C4 lev 0 off [15, 26, 20] solve 253 ms
+2026-12-09 08:33:36,771 INFO C4 lev 0 off [17, 24, 18] solve 240 ms
+2026-12-09 08:33:41,795 INFO C4 lev 0 off [7, 29, 19] solve 279 ms
+2026-12-09 08:33:46,769 INFO C4 lev 0 off [6, 32, 20] solve 242 ms
+2026-12-09 08:33:51,765 INFO C4 lev 0 off [10, 30, 30] solve 254 ms
+2026-12-09 08:33:56,762 INFO C4 lev 0 off [11, 36, 32] solve 245 ms
+2026-12-09 08:34:01,791 INFO C4 lev 0 off [14, 36, 36] solve 258 ms
+2026-12-09 08:34:06,766 INFO C4 lev 0 off [18, 36, 37] solve 250 ms
+2026-12-09 08:34:11,785 INFO C4 lev 0 off [14, 32, 45] solve 260 ms
+2026-12-09 08:34:16,786 INFO C4 lev 0 off [18, 27, 48] solve 265 ms
+2026-12-09 08:34:21,754 INFO C4 lev 0 off [14, 28, 54] solve 224 ms
+2026-12-09 08:34:22,089 INFO furmark run 1: frames 38062, score 38062, fps_min 622, fps_avg 635, fps_max 646, bench_ms 60000, t_gpu_max 71 in 66 s
+2026-12-09 08:34:26,773 INFO C4 lev 0 off [14, 28, 54] solve 252 ms
+2026-12-09 08:34:31,789 INFO C4 lev 0 off [14, 28, 54] solve 268 ms
+2026-12-09 08:34:36,795 INFO C4 lev 0 off [14, 28, 54] solve 271 ms
+2026-12-09 08:34:41,778 INFO C4 lev 0 off [14, 28, 54] solve 263 ms
+2026-12-09 08:34:46,785 INFO C4 lev 0 off [14, 28, 54] solve 263 ms
+2026-12-09 08:34:51,792 INFO C4 lev 0 off [14, 28, 54] solve 268 ms
+2026-12-09 08:34:56,763 INFO C4 lev 0 off [14, 28, 54] solve 248 ms
+2026-12-09 08:35:01,778 INFO C4 lev 0 off [14, 28, 54] solve 256 ms
+2026-12-09 08:35:06,784 INFO C4 lev 0 off [15, 31, 58] solve 256 ms
+2026-12-09 08:35:11,771 INFO C4 lev 0 off [13, 30, 54] solve 257 ms
+2026-12-09 08:35:16,756 INFO C4 lev 0 off [13, 30, 54] solve 241 ms
+2026-12-09 08:35:21,771 INFO C4 lev 0 off [13, 30, 54] solve 254 ms
+2026-12-09 08:35:26,779 INFO C4 lev 0 off [13, 29, 59] solve 262 ms
+2026-12-09 08:35:28,393 INFO furmark run 2: frames 37605, score 37605, fps_min 603, fps_avg 627, fps_max 635, bench_ms 60001, t_gpu_max 73 in 66 s
+2026-12-09 08:35:31,777 INFO C4 lev 0 off [15, 23, 57] solve 263 ms
+2026-12-09 08:35:36,781 INFO C4 lev 0 off [14, 24, 61] solve 254 ms
+2026-12-09 08:35:41,775 INFO C4 lev 0 off [15, 22, 58] solve 261 ms
+2026-12-09 08:35:46,777 INFO C4 lev 0 off [11, 22, 60] solve 260 ms
+2026-12-09 08:35:51,769 INFO C4 lev 0 off [13, 24, 59] solve 256 ms
+2026-12-09 08:35:56,793 INFO C4 lev 0 off [15, 25, 58] solve 271 ms
+2026-12-09 08:36:01,789 INFO C4 lev 0 off [14, 23, 59] solve 277 ms
+2026-12-09 08:36:06,787 INFO C4 lev 0 off [14, 23, 59] solve 270 ms
+2026-12-09 08:36:11,789 INFO C4 lev 0 off [14, 25, 58] solve 265 ms
+2026-12-09 08:36:16,793 INFO C4 lev 0 off [7, 25, 59] solve 273 ms
+2026-12-09 08:36:21,781 INFO C4 lev 0 off [9, 23, 59] solve 263 ms
+2026-12-09 08:36:26,790 INFO C4 lev 0 off [9, 25, 61] solve 271 ms
+2026-12-09 08:36:31,791 INFO C4 lev 0 off [11, 26, 55] solve 269 ms
+2026-12-09 08:36:34,799 INFO furmark run 3: frames 37648, score 37648, fps_min 605, fps_avg 627, fps_max 637, bench_ms 60000, t_gpu_max 74 in 66 s
+2026-12-09 08:36:36,785 INFO C4 lev 0 off [12, 28, 60] solve 263 ms
+2026-12-09 08:36:41,792 INFO C4 lev 0 off [11, 28, 62] solve 268 ms
+2026-12-09 08:36:46,806 INFO C4 lev 0 off [14, 27, 60] solve 279 ms
+2026-12-09 08:36:51,787 INFO C4 lev 0 off [13, 28, 62] solve 268 ms
+2026-12-09 08:36:56,792 INFO C4 lev 0 off [18, 27, 58] solve 272 ms
+2026-12-09 08:37:01,780 INFO C4 lev 0 off [19, 34, 61] solve 253 ms
+2026-12-09 08:37:06,783 INFO C4 lev 0 off [18, 34, 60] solve 268 ms
+2026-12-09 08:37:11,784 INFO C4 lev 0 off [13, 28, 62] solve 259 ms
+2026-12-09 08:37:16,782 INFO C4 lev 0 off [11, 28, 59] solve 262 ms
+2026-12-09 08:37:21,787 INFO C4 lev 0 off [9, 30, 57] solve 261 ms
+2026-12-09 08:37:26,773 INFO C4 lev 0 off [11, 28, 54] solve 257 ms
+2026-12-09 08:37:31,768 INFO C4 lev 0 off [12, 23, 55] solve 257 ms
+2026-12-09 08:37:36,768 INFO C4 lev 0 off [12, 26, 53] solve 250 ms
+2026-12-09 08:37:41,320 INFO furmark run 4: frames 37608, score 37608, fps_min 606, fps_avg 627, fps_max 637, bench_ms 60000, t_gpu_max 75 in 67 s
+2026-12-09 08:37:41,787 INFO C4 lev 0 off [15, 24, 52] solve 270 ms
+2026-12-09 08:37:46,780 INFO C4 lev 0 off [12, 26, 50] solve 261 ms
+2026-12-09 08:37:51,782 INFO C4 lev 0 off [12, 24, 40] solve 260 ms
+2026-12-09 08:37:56,782 INFO C4 lev 0 off [11, 20, 30] solve 270 ms
+2026-12-09 08:38:01,794 INFO C4 lev 0 off [14, 24, 28] solve 268 ms
+2026-12-09 08:38:06,773 INFO C4 lev 0 off [11, 21, 19] solve 258 ms
+2026-12-09 08:38:11,623 INFO furmark run 5: frames 15035, score 15035, fps_min 619, fps_avg 626, fps_max 634, bench_ms 24001, t_gpu_max 77 in 30 s
+2026-12-09 08:38:11,753 INFO C4 lev 0 off [11, 21, 19] solve 230 ms
+2026-12-09 08:38:16,737 INFO C4 lev 2 off [21, 15, 29] solve 230 ms
+2026-12-09 08:38:21,743 INFO C4 lev 2 off [21, 15, 29] solve 224 ms
+2026-12-09 08:38:26,747 INFO C4 lev 2 off [21, 15, 29] solve 229 ms
+2026-12-09 08:38:31,742 INFO C4 lev 2 off [20, 25, 19] solve 221 ms
+2026-12-09 08:38:36,755 INFO C4 lev 2 off [18, 22, 17] solve 236 ms
+2026-12-09 08:38:41,742 INFO C4 lev 2 off [18, 24, 17] solve 227 ms
+  idle:  4.5 min left
+2026-12-09 08:38:46,733 INFO C4 lev 2 off [17, 22, 15] solve 223 ms
+2026-12-09 08:38:51,776 INFO C4 lev 2 off [15, 22, 17] solve 253 ms
+2026-12-09 08:38:56,745 INFO C4 lev 0 off [18, 25, 12] solve 227 ms
+2026-12-09 08:39:01,741 INFO C4 lev 0 off [18, 25, 12] solve 220 ms
+2026-12-09 08:39:06,748 INFO C4 lev 0 off [18, 25, 12] solve 226 ms
+2026-12-09 08:39:11,757 INFO C4 lev 0 off [18, 25, 12] solve 232 ms
+  idle:  4.0 min left
+2026-12-09 08:39:16,749 INFO C4 lev 0 off [18, 25, 12] solve 229 ms
+2026-12-09 08:39:21,751 INFO C4 lev 0 off [18, 25, 12] solve 236 ms
+2026-12-09 08:39:26,747 INFO C4 lev 0 off [18, 25, 12] solve 224 ms
+2026-12-09 08:39:31,750 INFO C4 lev 0 off [18, 25, 12] solve 233 ms
+2026-12-09 08:39:36,741 INFO C4 lev 0 off [18, 25, 12] solve 224 ms
+2026-12-09 08:39:41,747 INFO C4 lev 0 off [18, 25, 12] solve 227 ms
+  idle:  3.5 min left
+2026-12-09 08:39:46,759 INFO C4 lev 0 off [18, 25, 12] solve 235 ms
+2026-12-09 08:39:51,745 INFO C4 lev 0 off [18, 25, 12] solve 230 ms
+2026-12-09 08:39:56,751 INFO C4 lev 0 off [18, 25, 12] solve 231 ms
+2026-12-09 08:40:01,756 INFO C4 lev 0 off [18, 25, 12] solve 229 ms
+2026-12-09 08:40:06,739 INFO C4 lev 0 off [18, 25, 12] solve 235 ms
+2026-12-09 08:40:11,757 INFO C4 lev 0 off [18, 25, 12] solve 227 ms
+  idle:  3.0 min left
+2026-12-09 08:40:16,749 INFO C4 lev 0 off [18, 25, 12] solve 234 ms
+2026-12-09 08:40:21,748 INFO C4 lev 0 off [18, 25, 12] solve 233 ms
+2026-12-09 08:40:26,759 INFO C4 lev 0 off [18, 25, 12] solve 236 ms
+2026-12-09 08:40:31,749 INFO C4 lev 0 off [18, 25, 12] solve 233 ms
+2026-12-09 08:40:36,763 INFO C4 lev 0 off [18, 25, 12] solve 238 ms
+2026-12-09 08:40:41,753 INFO C4 lev 0 off [18, 25, 12] solve 236 ms
+  idle:  2.5 min left
+2026-12-09 08:40:46,751 INFO C4 lev 0 off [18, 25, 12] solve 237 ms
+2026-12-09 08:40:51,789 INFO C4 lev 0 off [18, 25, 12] solve 265 ms
+2026-12-09 08:40:56,750 INFO C4 lev 0 off [18, 25, 12] solve 238 ms
+2026-12-09 08:41:01,759 INFO C4 lev 0 off [18, 25, 12] solve 236 ms
+2026-12-09 08:41:06,752 INFO C4 lev 0 off [18, 25, 12] solve 235 ms
+2026-12-09 08:41:11,752 INFO C4 lev 0 off [18, 25, 12] solve 233 ms
+  idle:  2.0 min left
+2026-12-09 08:41:16,747 INFO C4 lev 0 off [13, 26, 19] solve 235 ms
+2026-12-09 08:41:21,745 INFO C4 lev 0 off [13, 18, 15] solve 236 ms
+2026-12-09 08:41:26,760 INFO C4 lev 0 off [12, 18, 17] solve 230 ms
+2026-12-09 08:41:31,743 INFO C4 lev 0 off [10, 24, 14] solve 232 ms
+2026-12-09 08:41:36,744 INFO C4 lev 0 off [17, 27, 13] solve 228 ms
+2026-12-09 08:41:41,744 INFO C4 lev 0 off [16, 26, 15] solve 229 ms
+  idle:  1.5 min left
+2026-12-09 08:41:46,743 INFO C4 lev 0 off [15, 29, 13] solve 232 ms
+2026-12-09 08:41:51,749 INFO C4 lev 0 off [20, 25, 15] solve 227 ms
+2026-12-09 08:41:56,738 INFO C4 lev 0 off [22, 27, 20] solve 221 ms
+2026-12-09 08:42:01,737 INFO C4 lev 0 off [20, 26, 18] solve 222 ms
+2026-12-09 08:42:06,747 INFO C4 lev 0 off [18, 27, 17] solve 228 ms
+2026-12-09 08:42:11,746 INFO C4 lev 0 off [19, 24, 13] solve 228 ms
+  idle:  1.0 min left
+2026-12-09 08:42:16,731 INFO C4 lev 0 off [20, 31, 17] solve 222 ms
+2026-12-09 08:42:21,738 INFO C4 lev 0 off [16, 26, 15] solve 224 ms
+2026-12-09 08:42:26,754 INFO C4 lev 0 off [16, 29, 12] solve 233 ms
+2026-12-09 08:42:31,749 INFO C4 lev 0 off [17, 23, 14] solve 224 ms
+2026-12-09 08:42:36,758 INFO C4 lev 0 off [20, 25, 15] solve 234 ms
+2026-12-09 08:42:41,749 INFO C4 lev 0 off [16, 26, 13] solve 228 ms
+  idle:  0.5 min left
+2026-12-09 08:42:46,747 INFO C4 lev 0 off [13, 33, 20] solve 227 ms
+2026-12-09 08:42:51,785 INFO C4 lev 0 off [12, 32, 16] solve 268 ms
+2026-12-09 08:42:56,752 INFO C4 lev 0 off [16, 27, 17] solve 230 ms
+2026-12-09 08:43:01,735 INFO C4 lev 0 off [15, 29, 20] solve 220 ms
+2026-12-09 08:43:06,751 INFO C4 lev 0 off [17, 30, 16] solve 230 ms
+2026-12-09 08:43:11,753 INFO C4 lev 0 off [18, 25, 23] solve 230 ms
+  idle:  0.0 min left
+2026-12-09 08:43:15,695 INFO block 8042712: furmark for 5.0 min
+2026-12-09 08:43:16,791 INFO C4 lev 0 off [18, 26, 24] solve 272 ms
+2026-12-09 08:43:21,801 INFO C4 lev 0 off [20, 28, 24] solve 275 ms
+2026-12-09 08:43:26,793 INFO C4 lev 0 off [12, 26, 29] solve 264 ms
+2026-12-09 08:43:31,773 INFO C4 lev 0 off [16, 22, 25] solve 256 ms
+2026-12-09 08:43:36,789 INFO C4 lev 0 off [16, 24, 29] solve 265 ms
+2026-12-09 08:43:41,774 INFO C4 lev 0 off [12, 27, 29] solve 264 ms
+2026-12-09 08:43:46,789 INFO C4 lev 0 off [10, 33, 29] solve 267 ms
+2026-12-09 08:43:51,780 INFO C4 lev 0 off [10, 30, 28] solve 272 ms
+2026-12-09 08:43:56,783 INFO C4 lev 0 off [9, 30, 31] solve 263 ms
+2026-12-09 08:44:01,800 INFO C4 lev 0 off [13, 40, 34] solve 268 ms
+2026-12-09 08:44:06,787 INFO C4 lev 0 off [14, 38, 35] solve 270 ms
+2026-12-09 08:44:11,785 INFO C4 lev 0 off [15, 39, 45] solve 262 ms
+2026-12-09 08:44:16,783 INFO C4 lev 0 off [14, 38, 48] solve 258 ms
+2026-12-09 08:44:21,753 INFO C4 lev 0 off [12, 41, 54] solve 227 ms
+2026-12-09 08:44:22,393 INFO furmark run 1: frames 37956, score 37956, fps_min 612, fps_avg 633, fps_max 645, bench_ms 60001, t_gpu_max 73 in 67 s
+2026-12-09 08:44:26,791 INFO C4 lev 0 off [12, 41, 54] solve 270 ms
+2026-12-09 08:44:31,787 INFO C4 lev 0 off [12, 41, 54] solve 275 ms
+2026-12-09 08:44:36,800 INFO C4 lev 0 off [12, 41, 54] solve 275 ms
+2026-12-09 08:44:41,796 INFO C4 lev 0 off [12, 41, 54] solve 275 ms
+2026-12-09 08:44:46,787 INFO C4 lev 0 off [12, 41, 54] solve 277 ms
+2026-12-09 08:44:51,796 INFO C4 lev 0 off [12, 41, 54] solve 266 ms
+2026-12-09 08:44:56,783 INFO C4 lev 0 off [9, 43, 56] solve 264 ms
+2026-12-09 08:45:01,794 INFO C4 lev 0 off [9, 43, 56] solve 270 ms
+2026-12-09 08:45:06,792 INFO C4 lev 0 off [10, 45, 60] solve 263 ms
+2026-12-09 08:45:11,777 INFO C4 lev 0 off [9, 42, 58] solve 263 ms
+2026-12-09 08:45:16,794 INFO C4 lev 0 off [12, 40, 59] solve 269 ms
+2026-12-09 08:45:21,796 INFO C4 lev 0 off [13, 46, 62] solve 273 ms
+2026-12-09 08:45:26,805 INFO C4 lev 0 off [12, 45, 63] solve 278 ms
+2026-12-09 08:45:29,140 INFO furmark run 2: frames 37668, score 37668, fps_min 613, fps_avg 628, fps_max 638, bench_ms 60001, t_gpu_max 74 in 67 s
+2026-12-09 08:45:31,800 INFO C4 lev 0 off [14, 45, 62] solve 276 ms
+2026-12-09 08:45:36,775 INFO C4 lev 0 off [13, 39, 62] solve 259 ms
+2026-12-09 08:45:41,798 INFO C4 lev 0 off [17, 40, 62] solve 274 ms
+2026-12-09 08:45:46,789 INFO C4 lev 0 off [15, 38, 59] solve 269 ms
+2026-12-09 08:45:51,791 INFO C4 lev 0 off [13, 41, 62] solve 268 ms
+2026-12-09 08:45:56,783 INFO C4 lev 0 off [12, 44, 63] solve 260 ms
+2026-12-09 08:46:01,785 INFO C4 lev 0 off [12, 40, 60] solve 257 ms
+2026-12-09 08:46:06,791 INFO C4 lev 0 off [12, 45, 61] solve 264 ms
+2026-12-09 08:46:11,796 INFO C4 lev 0 off [12, 43, 60] solve 273 ms
+2026-12-09 08:46:16,793 INFO C4 lev 0 off [14, 42, 62] solve 277 ms
+2026-12-09 08:46:21,805 INFO C4 lev 0 off [13, 43, 62] solve 271 ms
+2026-12-09 08:46:26,788 INFO C4 lev 0 off [15, 40, 63] solve 275 ms
+2026-12-09 08:46:31,794 INFO C4 lev 0 off [14, 41, 59] solve 268 ms
+2026-12-09 08:46:35,891 INFO furmark run 3: frames 37632, score 37632, fps_min 606, fps_avg 627, fps_max 636, bench_ms 60000, t_gpu_max 74 in 67 s
+2026-12-09 08:46:36,755 INFO C4 lev 0 off [15, 39, 60] solve 247 ms
+2026-12-09 08:46:41,773 INFO C4 lev 0 off [18, 36, 60] solve 257 ms
+2026-12-09 08:46:46,780 INFO C4 lev 0 off [17, 32, 60] solve 267 ms
+2026-12-09 08:46:51,788 INFO C4 lev 0 off [14, 39, 59] solve 266 ms
+2026-12-09 08:46:56,772 INFO C4 lev 0 off [15, 36, 59] solve 249 ms
+2026-12-09 08:47:01,793 INFO C4 lev 0 off [16, 38, 58] solve 275 ms
+2026-12-09 08:47:06,772 INFO C4 lev 0 off [14, 35, 60] solve 259 ms
+2026-12-09 08:47:11,798 INFO C4 lev 0 off [12, 37, 60] solve 274 ms
+2026-12-09 08:47:16,803 INFO C4 lev 0 off [13, 37, 59] solve 284 ms
+2026-12-09 08:47:21,772 INFO C4 lev 0 off [13, 36, 58] solve 258 ms
+2026-12-09 08:47:26,791 INFO C4 lev 0 off [18, 33, 58] solve 265 ms
+2026-12-09 08:47:31,776 INFO C4 lev 0 off [12, 37, 54] solve 260 ms
+2026-12-09 08:47:36,793 INFO C4 lev 0 off [14, 39, 53] solve 266 ms
+2026-12-09 08:47:41,758 INFO C4 lev 0 off [13, 42, 54] solve 245 ms
+2026-12-09 08:47:42,632 INFO furmark run 4: frames 37581, score 37581, fps_min 613, fps_avg 626, fps_max 636, bench_ms 60001, t_gpu_max 75 in 67 s
+2026-12-09 08:47:46,776 INFO C4 lev 0 off [17, 40, 52] solve 262 ms
+2026-12-09 08:47:51,800 INFO C4 lev 0 off [16, 41, 42] solve 273 ms
+2026-12-09 08:47:56,800 INFO C4 lev 0 off [12, 41, 32] solve 276 ms
+2026-12-09 08:48:01,797 INFO C4 lev 0 off [14, 42, 22] solve 280 ms
+2026-12-09 08:48:06,816 INFO C4 lev 0 off [12, 43, 19] solve 283 ms
+2026-12-09 08:48:11,756 INFO C4 lev 0 off [12, 43, 19] solve 233 ms
+2026-12-09 08:48:11,931 INFO furmark run 5: frames 14417, score 14417, fps_min 620, fps_avg 627, fps_max 635, bench_ms 23000, t_gpu_max 77 in 29 s
+2026-12-09 08:48:15,684 INFO C4_T1 trace end
+2026-12-09 08:48:16,576 WARNING MQTT disconnected
+2026-12-09 08:48:16,621 INFO C4_T1 end end
+2026-12-09 08:48:17,623 WARNING MQTT disconnected: Normal disconnection
+exporting 08:16:51-08:48:27 UTC to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C4_T1-20261209-081751
+  sensors_array         1896 rows   11 fields  (2.1 s)
+  sensors_meta            41 rows   21 fields  (1.1 s)
+  ws_hwinfo             1894 rows   39 fields  (2.0 s)
+  ws_nvml               1896 rows   22 fields  (1.6 s)
+  power_workstation     1896 rows    5 fields  (1.2 s)
+  power_levoit          1896 rows    3 fields  (1.1 s)
+  levoit_state          1896 rows   15 fields  (1.4 s)
+  fans_state            1896 rows    6 fields  (1.2 s)
+  ext_weather              2 rows    9 fields  (1.0 s)
+  ext_carbon               0 rows    0 fields  (1.0 s)
+  jobs_block             122 rows   11 fields  (1.0 s)
+  jobs_perf               10 rows   12 fields  (1.0 s)
+  jobs_excitation          0 rows    0 fields  (1.0 s)
+  jobs_commission          8 rows    5 fields  (1.1 s)
+  jobs_announce            2 rows    6 fields  (1.1 s)
+  controller_state       244 rows   19 fields  (1.1 s)
+2026-12-09 08:48:47,709 INFO === session 1: C0 on T1 ===
+2026-12-09 08:48:47,714 INFO recording the schedule to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C0_T1-20261209-084847\blocks.jsonl
+2026-12-09 08:48:47,714 INFO C0_T1 start start
+2026-12-09 08:48:47,714 INFO FanControl configuration experiment.json; 10 s for it to take over
+2026-12-09 08:48:47,778 INFO MQTT connected to 192.168.8.108:8883 as workstation
+2026-12-09 08:48:57,717 INFO C0_T1 phase precool
+  pre-cool:  8.0 min left
+  pre-cool:  7.5 min left
+  pre-cool:  7.0 min left
+  pre-cool:  6.5 min left
+  pre-cool:  6.0 min left
+  pre-cool:  5.5 min left
+  pre-cool:  5.0 min left
+  pre-cool:  4.5 min left
+  pre-cool:  4.0 min left
+  pre-cool:  3.5 min left
+  pre-cool:  3.0 min left
+  pre-cool:  2.5 min left
+  pre-cool:  2.0 min left
+  pre-cool:  1.5 min left
+  pre-cool:  1.0 min left
+  pre-cool:  0.5 min left
+  pre-cool:  0.0 min left
+2026-12-09 08:57:00,848 INFO C0_T1 phase settle
+2026-12-09 08:57:00,848 INFO switching FanControl to stock.json (now experiment.json)
+2026-12-09 08:57:02,854 INFO FanControl configuration stock.json; 10 s for it to take over
+  settle:  2.0 min left
+  settle:  1.5 min left
+  settle:  1.0 min left
+  settle:  0.5 min left
+  settle:  0.0 min left
+2026-12-09 08:59:16,575 INFO controller C0 running (live)
+2026-12-09 08:59:16,651 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 08:59:21,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:59:21,806 INFO C0_T1 trace start
+2026-12-09 08:59:21,904 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 08:59:26,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:59:31,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:59:36,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:59:41,506 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:59:46,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  4.5 min left
+2026-12-09 08:59:51,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 08:59:56,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:00:01,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:00:06,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:00:11,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:00:16,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  4.0 min left
+2026-12-09 09:00:21,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:00:26,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:00:31,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:00:36,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:00:41,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:00:46,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  3.5 min left
+2026-12-09 09:00:51,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:00:56,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:01:01,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:01:06,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:01:11,506 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:01:16,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:01:21,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  3.0 min left
+2026-12-09 09:01:26,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:01:31,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:01:36,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:01:41,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:01:46,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:01:51,508 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  2.5 min left
+2026-12-09 09:01:56,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:02:01,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:02:06,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:02:11,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:02:16,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  2.0 min left
+2026-12-09 09:02:21,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:02:26,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:02:31,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:02:36,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:02:41,529 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:02:46,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  1.5 min left
+2026-12-09 09:02:51,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:02:56,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:03:01,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:03:06,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:03:11,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:03:16,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:03:21,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  1.0 min left
+2026-12-09 09:03:26,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:03:31,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:03:36,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:03:41,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:03:46,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:03:51,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  0.5 min left
+2026-12-09 09:03:56,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:04:01,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:04:06,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:04:11,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:04:16,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  0.0 min left
+2026-12-09 09:04:21,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:04:21,816 INFO block 8061271: furmark for 5.0 min
+2026-12-09 09:04:26,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:04:31,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:04:36,528 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:04:41,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:04:46,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:04:51,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:04:56,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:01,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:06,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:11,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:16,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:21,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:26,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:28,150 INFO furmark run 1: frames 37888, score 37888, fps_min 618, fps_avg 632, fps_max 644, bench_ms 60001, t_gpu_max 75 in 66 s
+2026-12-09 09:05:31,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:36,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:41,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:46,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:51,530 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:05:56,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:01,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:06,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:11,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:16,532 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:21,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:26,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:31,529 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:34,478 INFO furmark run 2: frames 37442, score 37442, fps_min 612, fps_avg 624, fps_max 634, bench_ms 60000, t_gpu_max 81 in 66 s
+2026-12-09 09:06:36,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:41,509 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:46,528 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:51,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:06:56,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:01,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:06,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:11,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:16,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:21,507 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:26,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:31,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:36,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:40,958 INFO furmark run 3: frames 37206, score 37206, fps_min 601, fps_avg 620, fps_max 630, bench_ms 60000, t_gpu_max 83 in 66 s
+2026-12-09 09:07:41,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:46,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:51,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:07:56,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:01,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:06,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:11,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:16,509 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:21,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:26,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:31,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:36,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:41,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:46,533 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:47,669 INFO furmark run 4: frames 37075, score 37075, fps_min 585, fps_avg 618, fps_max 628, bench_ms 60000, t_gpu_max 84 in 67 s
+2026-12-09 09:08:51,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:08:56,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:09:01,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:09:06,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:09:11,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:09:16,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:09:17,993 INFO furmark run 5: frames 14838, score 14838, fps_min 612, fps_avg 618, fps_max 626, bench_ms 24001, t_gpu_max 84 in 30 s
+2026-12-09 09:09:21,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:09:26,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:09:31,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:09:36,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:09:41,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:09:46,529 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  4.5 min left
+2026-12-09 09:09:51,510 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:09:56,534 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:10:01,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:10:06,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:10:11,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:10:16,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  4.0 min left
+2026-12-09 09:10:21,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:10:26,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:10:31,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:10:36,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:10:41,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:10:46,508 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  3.5 min left
+2026-12-09 09:10:51,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:10:56,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:11:01,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:11:06,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:11:11,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:11:16,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:11:21,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  3.0 min left
+2026-12-09 09:11:26,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:11:31,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:11:36,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:11:41,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:11:46,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:11:51,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  2.5 min left
+2026-12-09 09:11:56,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:12:01,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:12:06,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:12:11,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:12:16,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  2.0 min left
+2026-12-09 09:12:21,509 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:12:26,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:12:31,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:12:36,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:12:41,510 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:12:46,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  1.5 min left
+2026-12-09 09:12:51,529 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:12:56,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:13:01,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:13:06,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:13:11,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:13:16,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  1.0 min left
+2026-12-09 09:13:21,531 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:13:26,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:13:31,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:13:36,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:13:41,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:13:46,508 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  0.5 min left
+2026-12-09 09:13:51,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:13:56,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:14:01,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:14:06,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:14:11,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:14:16,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+  idle:  0.0 min left
+2026-12-09 09:14:21,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:14:21,816 INFO block 8061272: furmark for 5.0 min
+2026-12-09 09:14:26,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:14:31,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:14:36,509 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:14:41,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:14:46,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:14:51,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:14:56,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:01,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:06,525 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:11,529 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:16,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:21,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:26,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:28,535 INFO furmark run 1: frames 37761, score 37761, fps_min 606, fps_avg 630, fps_max 641, bench_ms 60001, t_gpu_max 78 in 67 s
+2026-12-09 09:15:31,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:36,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:41,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:46,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:51,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:15:56,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:01,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:06,523 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:11,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:16,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:21,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:26,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:31,526 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:35,209 INFO furmark run 2: frames 37255, score 37255, fps_min 609, fps_avg 621, fps_max 631, bench_ms 60001, t_gpu_max 83 in 67 s
+2026-12-09 09:16:36,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:41,514 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:46,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:51,524 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:16:56,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:01,509 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:06,531 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:11,508 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:16,532 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:21,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:26,519 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:31,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:36,529 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:41,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:41,919 INFO furmark run 3: frames 37066, score 37066, fps_min 602, fps_avg 618, fps_max 628, bench_ms 60000, t_gpu_max 84 in 67 s
+2026-12-09 09:17:46,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:51,513 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:17:56,532 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:01,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:06,527 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:11,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:16,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:21,515 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:26,512 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:31,522 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:36,511 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:41,528 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:46,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:48,665 INFO furmark run 4: frames 37058, score 37058, fps_min 598, fps_avg 618, fps_max 627, bench_ms 60001, t_gpu_max 85 in 67 s
+2026-12-09 09:18:51,529 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:18:56,520 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:19:01,517 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:19:06,516 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:19:11,521 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:19:16,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:19:17,970 INFO furmark run 5: frames 14209, score 14209, fps_min 612, fps_avg 618, fps_max 625, bench_ms 23001, t_gpu_max 85 in 29 s
+2026-12-09 09:19:21,518 INFO C0 lev 0 off [0, 0, 0] solve 0 ms
+2026-12-09 09:19:21,817 INFO C0_T1 trace end
+2026-12-09 09:19:22,686 WARNING MQTT disconnected
+2026-12-09 09:19:22,693 INFO C0_T1 end end
+2026-12-09 09:19:23,703 WARNING MQTT disconnected: Normal disconnection
+exporting 08:47:47-09:19:33 UTC to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C0_T1-20261209-084847
+  sensors_array         1906 rows   11 fields  (2.4 s)
+  sensors_meta            42 rows   21 fields  (1.1 s)
+  ws_hwinfo             1904 rows   39 fields  (2.0 s)
+  ws_nvml               1906 rows   22 fields  (1.6 s)
+  power_workstation     1906 rows    5 fields  (1.2 s)
+  power_levoit          1906 rows    3 fields  (1.2 s)
+  levoit_state          1906 rows   15 fields  (1.5 s)
+  fans_state            1906 rows    6 fields  (1.2 s)
+  ext_weather              2 rows    9 fields  (1.0 s)
+  ext_carbon               0 rows    0 fields  (1.0 s)
+  jobs_block             129 rows   11 fields  (1.1 s)
+  jobs_perf               11 rows   12 fields  (1.0 s)
+  jobs_excitation          0 rows    0 fields  (1.0 s)
+  jobs_commission          8 rows    5 fields  (1.0 s)
+  jobs_announce            2 rows    6 fields  (1.0 s)
+  controller_state       246 rows   19 fields  (1.0 s)
+2026-12-09 09:19:54,268 INFO === session 1: C3 on T1 ===
+2026-12-09 09:19:54,272 INFO recording the schedule to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C3_T1-20261209-091954\blocks.jsonl
+2026-12-09 09:19:54,276 INFO C3_T1 start start
+2026-12-09 09:19:54,276 INFO switching FanControl to experiment.json (now stock.json)
+2026-12-09 09:19:54,343 INFO MQTT connected to 192.168.8.108:8883 as workstation
+2026-12-09 09:19:56,281 INFO FanControl configuration experiment.json; 10 s for it to take over
+2026-12-09 09:20:06,282 INFO C3_T1 phase precool
+  pre-cool:  8.0 min left
+  pre-cool:  7.5 min left
+  pre-cool:  7.0 min left
+  pre-cool:  6.5 min left
+  pre-cool:  6.0 min left
+  pre-cool:  5.5 min left
+  pre-cool:  5.0 min left
+  pre-cool:  4.5 min left
+  pre-cool:  4.0 min left
+  pre-cool:  3.5 min left
+  pre-cool:  3.0 min left
+  pre-cool:  2.5 min left
+  pre-cool:  2.0 min left
+  pre-cool:  1.5 min left
+  pre-cool:  1.0 min left
+  pre-cool:  0.5 min left
+  pre-cool:  0.0 min left
+2026-12-09 09:28:09,272 INFO C3_T1 phase settle
+  settle:  2.0 min left
+  settle:  1.5 min left
+  settle:  1.0 min left
+  settle:  0.5 min left
+  settle:  0.0 min left
+2026-12-09 09:30:15,192 INFO controller C3 running (live)
+2026-12-09 09:30:15,278 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 09:30:18,137 INFO C3_T1 trace start
+2026-12-09 09:30:18,222 INFO MQTT connected to 192.168.8.108:8883
+2026-12-09 09:30:21,832 INFO C3 lev 0 off [0, 0, 0] solve 299 ms
+2026-12-09 09:30:27,324 INFO C3 lev 0 off [0, 0, 0] solve 809 ms
+2026-12-09 09:30:31,750 INFO C3 lev 0 off [0, 0, 0] solve 234 ms
+2026-12-09 09:30:36,758 INFO C3 lev 0 off [0, 0, 0] solve 237 ms
+2026-12-09 09:30:41,748 INFO C3 lev 0 off [0, 0, 0] solve 236 ms
+2026-12-09 09:30:46,757 INFO C3 lev 0 off [0, 0, 0] solve 230 ms
+  idle:  4.5 min left
+2026-12-09 09:30:51,746 INFO C3 lev 0 off [0, 0, 0] solve 232 ms
+2026-12-09 09:30:56,749 INFO C3 lev 0 off [0, 0, 0] solve 223 ms
+2026-12-09 09:31:01,746 INFO C3 lev 0 off [0, 0, 0] solve 233 ms
+2026-12-09 09:31:06,750 INFO C3 lev 0 off [0, 0, 0] solve 227 ms
+2026-12-09 09:31:11,749 INFO C3 lev 0 off [0, 0, 0] solve 226 ms
+2026-12-09 09:31:16,755 INFO C3 lev 0 off [0, 0, 0] solve 230 ms
+  idle:  4.0 min left
+2026-12-09 09:31:21,747 INFO C3 lev 0 off [0, 0, 0] solve 222 ms
+2026-12-09 09:31:26,750 INFO C3 lev 0 off [0, 0, 0] solve 231 ms
+2026-12-09 09:31:31,741 INFO C3 lev 0 off [0, 0, 0] solve 230 ms
+2026-12-09 09:31:36,747 INFO C3 lev 0 off [0, 0, 0] solve 228 ms
+2026-12-09 09:31:41,736 INFO C3 lev 0 off [0, 0, 0] solve 226 ms
+2026-12-09 09:31:46,751 INFO C3 lev 0 off [0, 0, 0] solve 227 ms
+  idle:  3.5 min left
+2026-12-09 09:31:51,745 INFO C3 lev 0 off [0, 0, 0] solve 231 ms
+2026-12-09 09:31:56,750 INFO C3 lev 0 off [0, 0, 0] solve 230 ms
+2026-12-09 09:32:01,735 INFO C3 lev 0 off [0, 0, 0] solve 222 ms
+2026-12-09 09:32:06,752 INFO C3 lev 0 off [0, 0, 0] solve 231 ms
+2026-12-09 09:32:11,752 INFO C3 lev 0 off [0, 0, 0] solve 240 ms
+2026-12-09 09:32:16,765 INFO C3 lev 0 off [0, 0, 0] solve 245 ms
+  idle:  3.0 min left
+2026-12-09 09:32:21,747 INFO C3 lev 0 off [0, 0, 0] solve 224 ms
+2026-12-09 09:32:26,748 INFO C3 lev 0 off [0, 0, 0] solve 235 ms
+2026-12-09 09:32:31,753 INFO C3 lev 0 off [0, 0, 0] solve 235 ms
+2026-12-09 09:32:36,729 INFO C3 lev 0 off [0, 0, 0] solve 224 ms
+2026-12-09 09:32:41,755 INFO C3 lev 0 off [0, 0, 0] solve 234 ms
+2026-12-09 09:32:46,763 INFO C3 lev 0 off [0, 0, 0] solve 236 ms
+  idle:  2.5 min left
+2026-12-09 09:32:51,733 INFO C3 lev 0 off [0, 0, 0] solve 224 ms
+2026-12-09 09:32:56,756 INFO C3 lev 0 off [0, 0, 0] solve 235 ms
+2026-12-09 09:33:01,742 INFO C3 lev 0 off [0, 0, 0] solve 231 ms
+2026-12-09 09:33:06,756 INFO C3 lev 0 off [0, 0, 0] solve 234 ms
+2026-12-09 09:33:11,755 INFO C3 lev 0 off [0, 0, 0] solve 232 ms
+2026-12-09 09:33:16,743 INFO C3 lev 0 off [0, 0, 0] solve 230 ms
+  idle:  2.0 min left
+2026-12-09 09:33:21,749 INFO C3 lev 0 off [0, 0, 0] solve 237 ms
+2026-12-09 09:33:26,747 INFO C3 lev 0 off [0, 0, 0] solve 236 ms
+2026-12-09 09:33:31,757 INFO C3 lev 0 off [0, 0, 0] solve 236 ms
+2026-12-09 09:33:36,751 INFO C3 lev 0 off [0, 0, 0] solve 231 ms
+2026-12-09 09:33:41,744 INFO C3 lev 0 off [0, 0, 0] solve 226 ms
+2026-12-09 09:33:46,743 INFO C3 lev 0 off [0, 0, 0] solve 230 ms
+  idle:  1.5 min left
+2026-12-09 09:33:51,748 INFO C3 lev 0 off [0, 0, 0] solve 230 ms
+2026-12-09 09:33:56,742 INFO C3 lev 0 off [0, 0, 0] solve 231 ms
+2026-12-09 09:34:01,753 INFO C3 lev 0 off [0, 0, 0] solve 240 ms
+2026-12-09 09:34:06,745 INFO C3 lev 0 off [0, 0, 0] solve 229 ms
+2026-12-09 09:34:11,753 INFO C3 lev 0 off [0, 0, 0] solve 233 ms
+2026-12-09 09:34:16,750 INFO C3 lev 0 off [0, 0, 0] solve 229 ms
+  idle:  1.0 min left
+2026-12-09 09:34:21,745 INFO C3 lev 0 off [0, 0, 0] solve 233 ms
+2026-12-09 09:34:26,758 INFO C3 lev 0 off [0, 0, 0] solve 235 ms
+2026-12-09 09:34:31,759 INFO C3 lev 0 off [0, 0, 0] solve 238 ms
+2026-12-09 09:34:36,746 INFO C3 lev 0 off [0, 0, 0] solve 235 ms
+2026-12-09 09:34:41,760 INFO C3 lev 0 off [0, 0, 0] solve 237 ms
+2026-12-09 09:34:46,763 INFO C3 lev 0 off [0, 0, 0] solve 238 ms
+  idle:  0.5 min left
+2026-12-09 09:34:51,749 INFO C3 lev 0 off [0, 0, 0] solve 236 ms
+2026-12-09 09:34:56,763 INFO C3 lev 0 off [0, 0, 0] solve 236 ms
+2026-12-09 09:35:01,752 INFO C3 lev 0 off [0, 0, 0] solve 238 ms
+2026-12-09 09:35:06,746 INFO C3 lev 0 off [0, 0, 0] solve 233 ms
+2026-12-09 09:35:11,760 INFO C3 lev 0 off [0, 0, 0] solve 236 ms
+2026-12-09 09:35:16,761 INFO C3 lev 0 off [0, 0, 0] solve 236 ms
+  idle:  0.0 min left
+2026-12-09 09:35:18,152 INFO block 8079941: furmark for 5.0 min
+2026-12-09 09:35:21,772 INFO C3 lev 0 off [0, 0, 0] solve 261 ms
+2026-12-09 09:35:26,779 INFO C3 lev 2 off [2, 0, 10] solve 265 ms
+2026-12-09 09:35:31,793 INFO C3 lev 2 off [12, 10, 20] solve 266 ms
+2026-12-09 09:35:36,783 INFO C3 lev 2 off [13, 18, 18] solve 262 ms
+2026-12-09 09:35:41,781 INFO C3 lev 2 off [10, 10, 27] solve 260 ms
+2026-12-09 09:35:46,780 INFO C3 lev 2 off [11, 19, 24] solve 266 ms
+2026-12-09 09:35:51,803 INFO C3 lev 2 off [14, 18, 31] solve 277 ms
+2026-12-09 09:35:56,784 INFO C3 lev 2 off [12, 21, 36] solve 267 ms
+2026-12-09 09:36:01,795 INFO C3 lev 2 off [16, 21, 40] solve 275 ms
+2026-12-09 09:36:06,798 INFO C3 lev 0 off [6, 21, 42] solve 272 ms
+2026-12-09 09:36:11,785 INFO C3 lev 0 off [12, 19, 48] solve 270 ms
+2026-12-09 09:36:16,793 INFO C3 lev 0 off [12, 20, 50] solve 279 ms
+2026-12-09 09:36:21,779 INFO C3 lev 0 off [15, 26, 49] solve 265 ms
+2026-12-09 09:36:24,488 INFO furmark run 1: frames 38010, score 38010, fps_min 612, fps_avg 634, fps_max 646, bench_ms 60001, t_gpu_max 71 in 66 s
+2026-12-09 09:36:26,800 INFO C3 lev 0 off [15, 26, 49] solve 273 ms
+2026-12-09 09:36:31,796 INFO C3 lev 0 off [15, 26, 49] solve 273 ms
+2026-12-09 09:36:36,787 INFO C3 lev 0 off [21, 32, 48] solve 267 ms
+2026-12-09 09:36:41,801 INFO C3 lev 0 off [21, 26, 52] solve 269 ms
+2026-12-09 09:36:46,787 INFO C3 lev 0 off [21, 30, 52] solve 262 ms
+2026-12-09 09:36:51,792 INFO C3 lev 0 off [21, 34, 54] solve 268 ms
+2026-12-09 09:36:56,776 INFO C3 lev 0 off [16, 30, 53] solve 259 ms
+2026-12-09 09:37:01,790 INFO C3 lev 0 off [20, 34, 57] solve 265 ms
+2026-12-09 09:37:06,788 INFO C3 lev 0 off [20, 34, 57] solve 269 ms
+2026-12-09 09:37:11,791 INFO C3 lev 0 off [20, 34, 57] solve 271 ms
+2026-12-09 09:37:16,799 INFO C3 lev 0 off [20, 34, 57] solve 271 ms
+2026-12-09 09:37:21,774 INFO C3 lev 0 off [20, 34, 57] solve 249 ms
+2026-12-09 09:37:26,796 INFO C3 lev 0 off [20, 34, 57] solve 273 ms
+2026-12-09 09:37:30,893 INFO furmark run 2: frames 37691, score 37691, fps_min 610, fps_avg 628, fps_max 638, bench_ms 60000, t_gpu_max 73 in 66 s
+2026-12-09 09:37:31,765 INFO C3 lev 0 off [20, 34, 57] solve 254 ms
+2026-12-09 09:37:36,794 INFO C3 lev 0 off [20, 34, 57] solve 264 ms
+2026-12-09 09:37:41,784 INFO C3 lev 0 off [20, 34, 57] solve 271 ms
+2026-12-09 09:37:46,776 INFO C3 lev 0 off [20, 34, 57] solve 262 ms
+2026-12-09 09:37:51,783 INFO C3 lev 0 off [20, 34, 57] solve 266 ms
+2026-12-09 09:37:56,784 INFO C3 lev 0 off [20, 34, 57] solve 266 ms
+2026-12-09 09:38:01,779 INFO C3 lev 0 off [20, 34, 57] solve 271 ms
+2026-12-09 09:38:06,786 INFO C3 lev 0 off [20, 34, 57] solve 266 ms
+2026-12-09 09:38:11,774 INFO C3 lev 0 off [20, 34, 57] solve 267 ms
+2026-12-09 09:38:16,781 INFO C3 lev 0 off [20, 34, 57] solve 261 ms
+2026-12-09 09:38:21,789 INFO C3 lev 0 off [20, 34, 57] solve 276 ms
+2026-12-09 09:38:26,786 INFO C3 lev 0 off [20, 34, 57] solve 273 ms
+2026-12-09 09:38:31,788 INFO C3 lev 0 off [20, 34, 57] solve 268 ms
+2026-12-09 09:38:36,773 INFO C3 lev 0 off [20, 34, 57] solve 255 ms
+2026-12-09 09:38:37,606 INFO furmark run 3: frames 37606, score 37606, fps_min 613, fps_avg 627, fps_max 637, bench_ms 60000, t_gpu_max 74 in 67 s
+2026-12-09 09:38:41,790 INFO C3 lev 0 off [20, 34, 57] solve 272 ms
+2026-12-09 09:38:46,793 INFO C3 lev 0 off [20, 34, 57] solve 278 ms
+2026-12-09 09:38:51,792 INFO C3 lev 0 off [24, 28, 62] solve 267 ms
+2026-12-09 09:38:56,778 INFO C3 lev 0 off [20, 26, 62] solve 268 ms
+2026-12-09 09:39:01,791 INFO C3 lev 0 off [20, 26, 62] solve 268 ms
+2026-12-09 09:39:06,785 INFO C3 lev 0 off [20, 26, 62] solve 264 ms
+2026-12-09 09:39:11,780 INFO C3 lev 0 off [20, 26, 62] solve 264 ms
+2026-12-09 09:39:16,796 INFO C3 lev 0 off [20, 26, 62] solve 272 ms
+2026-12-09 09:39:21,775 INFO C3 lev 0 off [20, 26, 62] solve 255 ms
+2026-12-09 09:39:26,775 INFO C3 lev 0 off [20, 26, 62] solve 260 ms
+2026-12-09 09:39:31,786 INFO C3 lev 0 off [20, 26, 62] solve 266 ms
+2026-12-09 09:39:36,784 INFO C3 lev 0 off [20, 26, 62] solve 272 ms
+2026-12-09 09:39:41,793 INFO C3 lev 0 off [20, 26, 62] solve 267 ms
+2026-12-09 09:39:44,338 INFO furmark run 4: frames 37588, score 37588, fps_min 614, fps_avg 626, fps_max 636, bench_ms 60000, t_gpu_max 74 in 67 s
+2026-12-09 09:39:46,785 INFO C3 lev 0 off [20, 26, 62] solve 271 ms
+2026-12-09 09:39:51,797 INFO C3 lev 0 off [20, 26, 62] solve 277 ms
+2026-12-09 09:39:56,775 INFO C3 lev 0 off [20, 26, 62] solve 248 ms
+2026-12-09 09:40:01,770 INFO C3 lev 0 off [20, 26, 62] solve 252 ms
+2026-12-09 09:40:06,790 INFO C3 lev 0 off [20, 26, 62] solve 262 ms
+2026-12-09 09:40:11,773 INFO C3 lev 0 off [20, 26, 62] solve 251 ms
+2026-12-09 09:40:14,656 INFO furmark run 5: frames 15044, score 15044, fps_min 621, fps_avg 627, fps_max 635, bench_ms 24000, t_gpu_max 74 in 30 s
+2026-12-09 09:40:16,746 INFO C3 lev 0 off [20, 26, 62] solve 236 ms
+2026-12-09 09:40:21,763 INFO C3 lev 0 off [20, 26, 62] solve 241 ms
+2026-12-09 09:40:26,746 INFO C3 lev 0 off [20, 26, 62] solve 234 ms
+2026-12-09 09:40:31,745 INFO C3 lev 0 off [20, 26, 62] solve 234 ms
+2026-12-09 09:40:36,762 INFO C3 lev 0 off [18, 26, 56] solve 236 ms
+2026-12-09 09:40:41,760 INFO C3 lev 0 off [17, 32, 53] solve 235 ms
+2026-12-09 09:40:46,762 INFO C3 lev 0 off [15, 32, 45] solve 238 ms
+  idle:  4.5 min left
+2026-12-09 09:40:51,744 INFO C3 lev 0 off [12, 31, 35] solve 234 ms
+2026-12-09 09:40:56,756 INFO C3 lev 0 off [14, 33, 25] solve 238 ms
+2026-12-09 09:41:01,753 INFO C3 lev 0 off [12, 33, 21] solve 239 ms
+2026-12-09 09:41:06,759 INFO C3 lev 0 off [12, 33, 21] solve 234 ms
+2026-12-09 09:41:11,757 INFO C3 lev 0 off [12, 33, 21] solve 235 ms
+2026-12-09 09:41:16,753 INFO C3 lev 0 off [12, 33, 21] solve 233 ms
+  idle:  4.0 min left
+2026-12-09 09:41:21,746 INFO C3 lev 0 off [12, 33, 21] solve 236 ms
+2026-12-09 09:41:26,758 INFO C3 lev 0 off [12, 33, 21] solve 235 ms
+2026-12-09 09:41:31,754 INFO C3 lev 0 off [12, 33, 21] solve 228 ms
+2026-12-09 09:41:36,755 INFO C3 lev 0 off [12, 33, 21] solve 236 ms
+2026-12-09 09:41:41,746 INFO C3 lev 0 off [12, 33, 21] solve 235 ms
+2026-12-09 09:41:46,755 INFO C3 lev 0 off [12, 33, 21] solve 234 ms
+  idle:  3.5 min left
+2026-12-09 09:41:51,747 INFO C3 lev 0 off [12, 33, 21] solve 231 ms
+2026-12-09 09:41:56,745 INFO C3 lev 0 off [12, 33, 21] solve 228 ms
+2026-12-09 09:42:01,746 INFO C3 lev 0 off [12, 33, 21] solve 234 ms
+2026-12-09 09:42:06,746 INFO C3 lev 0 off [12, 33, 21] solve 233 ms
+2026-12-09 09:42:11,748 INFO C3 lev 0 off [12, 33, 21] solve 233 ms
+2026-12-09 09:42:16,736 INFO C3 lev 0 off [15, 38, 17] solve 225 ms
+  idle:  3.0 min left
+2026-12-09 09:42:21,763 INFO C3 lev 0 off [15, 38, 17] solve 237 ms
+2026-12-09 09:42:26,758 INFO C3 lev 0 off [15, 38, 17] solve 234 ms
+2026-12-09 09:42:31,744 INFO C3 lev 0 off [15, 38, 17] solve 230 ms
+2026-12-09 09:42:36,749 INFO C3 lev 0 off [15, 38, 17] solve 234 ms
+2026-12-09 09:42:41,759 INFO C3 lev 0 off [15, 38, 17] solve 233 ms
+2026-12-09 09:42:46,745 INFO C3 lev 0 off [15, 38, 17] solve 233 ms
+  idle:  2.5 min left
+2026-12-09 09:42:51,760 INFO C3 lev 0 off [15, 38, 17] solve 236 ms
+2026-12-09 09:42:56,757 INFO C3 lev 0 off [15, 38, 17] solve 235 ms
+2026-12-09 09:43:01,745 INFO C3 lev 0 off [15, 38, 17] solve 225 ms
+2026-12-09 09:43:06,754 INFO C3 lev 0 off [15, 38, 17] solve 235 ms
+2026-12-09 09:43:11,756 INFO C3 lev 0 off [15, 38, 17] solve 231 ms
+2026-12-09 09:43:16,757 INFO C3 lev 0 off [15, 38, 17] solve 234 ms
+  idle:  2.0 min left
+2026-12-09 09:43:21,741 INFO C3 lev 0 off [15, 38, 17] solve 232 ms
+2026-12-09 09:43:26,752 INFO C3 lev 0 off [15, 38, 17] solve 231 ms
+2026-12-09 09:43:31,753 INFO C3 lev 0 off [15, 38, 17] solve 237 ms
+2026-12-09 09:43:36,749 INFO C3 lev 0 off [15, 38, 17] solve 229 ms
+2026-12-09 09:43:41,744 INFO C3 lev 0 off [15, 38, 17] solve 227 ms
+2026-12-09 09:43:46,730 INFO C3 lev 0 off [15, 38, 17] solve 226 ms
+  idle:  1.5 min left
+2026-12-09 09:43:51,748 INFO C3 lev 0 off [15, 38, 17] solve 230 ms
+2026-12-09 09:43:56,738 INFO C3 lev 0 off [15, 38, 17] solve 224 ms
+2026-12-09 09:44:01,736 INFO C3 lev 0 off [15, 38, 17] solve 223 ms
+2026-12-09 09:44:06,754 INFO C3 lev 0 off [15, 38, 17] solve 234 ms
+2026-12-09 09:44:11,744 INFO C3 lev 0 off [15, 38, 17] solve 228 ms
+2026-12-09 09:44:16,733 INFO C3 lev 0 off [15, 38, 17] solve 221 ms
+  idle:  1.0 min left
+2026-12-09 09:44:21,755 INFO C3 lev 0 off [15, 38, 17] solve 236 ms
+2026-12-09 09:44:26,745 INFO C3 lev 0 off [15, 38, 17] solve 233 ms
+2026-12-09 09:44:31,748 INFO C3 lev 0 off [15, 38, 17] solve 226 ms
+2026-12-09 09:44:36,745 INFO C3 lev 0 off [15, 38, 17] solve 234 ms
+2026-12-09 09:44:41,746 INFO C3 lev 0 off [15, 38, 17] solve 229 ms
+2026-12-09 09:44:46,738 INFO C3 lev 0 off [15, 38, 17] solve 221 ms
+  idle:  0.5 min left
+2026-12-09 09:44:51,747 INFO C3 lev 0 off [15, 38, 17] solve 231 ms
+2026-12-09 09:44:56,754 INFO C3 lev 0 off [15, 38, 17] solve 234 ms
+2026-12-09 09:45:01,766 INFO C3 lev 0 off [15, 38, 17] solve 237 ms
+2026-12-09 09:45:06,749 INFO C3 lev 0 off [15, 38, 17] solve 231 ms
+2026-12-09 09:45:11,735 INFO C3 lev 0 off [15, 38, 17] solve 226 ms
+2026-12-09 09:45:16,749 INFO C3 lev 0 off [15, 38, 17] solve 221 ms
+  idle:  0.0 min left
+2026-12-09 09:45:18,146 INFO block 8079942: furmark for 5.0 min
+2026-12-09 09:45:21,783 INFO C3 lev 0 off [15, 38, 17] solve 268 ms
+2026-12-09 09:45:26,774 INFO C3 lev 1 off [5, 41, 27] solve 247 ms
+2026-12-09 09:45:31,774 INFO C3 lev 1 off [15, 40, 30] solve 255 ms
+2026-12-09 09:45:36,773 INFO C3 lev 1 off [16, 38, 40] solve 253 ms
+2026-12-09 09:45:41,801 INFO C3 lev 1 off [16, 37, 35] solve 271 ms
+2026-12-09 09:45:46,784 INFO C3 lev 1 off [12, 35, 33] solve 270 ms
+2026-12-09 09:45:51,780 INFO C3 lev 1 off [14, 38, 34] solve 254 ms
+2026-12-09 09:45:56,761 INFO C3 lev 1 off [13, 42, 35] solve 241 ms
+2026-12-09 09:46:01,782 INFO C3 lev 1 off [10, 38, 36] solve 264 ms
+2026-12-09 09:46:06,784 INFO C3 lev 1 off [11, 40, 36] solve 251 ms
+2026-12-09 09:46:11,777 INFO C3 lev 0 off [10, 42, 42] solve 257 ms
+2026-12-09 09:46:16,776 INFO C3 lev 0 off [12, 44, 43] solve 259 ms
+2026-12-09 09:46:21,790 INFO C3 lev 0 off [12, 38, 46] solve 265 ms
+2026-12-09 09:46:24,826 INFO furmark run 1: frames 38038, score 38038, fps_min 610, fps_avg 634, fps_max 646, bench_ms 60000, t_gpu_max 72 in 67 s
+2026-12-09 09:46:26,777 INFO C3 lev 0 off [12, 38, 46] solve 250 ms
+2026-12-09 09:46:31,771 INFO C3 lev 0 off [12, 38, 46] solve 248 ms
+2026-12-09 09:46:36,790 INFO C3 lev 0 off [22, 45, 56] solve 270 ms
+2026-12-09 09:46:41,755 INFO C3 lev 0 off [22, 45, 56] solve 244 ms
+2026-12-09 09:46:46,787 INFO C3 lev 0 off [22, 45, 56] solve 268 ms
+2026-12-09 09:46:51,797 INFO C3 lev 0 off [22, 45, 56] solve 271 ms
+2026-12-09 09:46:56,793 INFO C3 lev 0 off [22, 45, 56] solve 277 ms
+2026-12-09 09:47:01,798 INFO C3 lev 0 off [22, 45, 56] solve 273 ms
+2026-12-09 09:47:06,763 INFO C3 lev 0 off [22, 45, 56] solve 254 ms
+2026-12-09 09:47:11,779 INFO C3 lev 0 off [22, 45, 56] solve 256 ms
+2026-12-09 09:47:16,762 INFO C3 lev 0 off [22, 45, 56] solve 249 ms
+2026-12-09 09:47:21,781 INFO C3 lev 0 off [22, 45, 56] solve 258 ms
+2026-12-09 09:47:26,776 INFO C3 lev 0 off [22, 45, 56] solve 262 ms
+2026-12-09 09:47:31,538 INFO furmark run 2: frames 37627, score 37627, fps_min 611, fps_avg 627, fps_max 637, bench_ms 60000, t_gpu_max 74 in 67 s
+2026-12-09 09:47:31,767 INFO C3 lev 0 off [22, 45, 56] solve 251 ms
+2026-12-09 09:47:36,775 INFO C3 lev 0 off [22, 45, 56] solve 259 ms
+2026-12-09 09:47:41,786 INFO C3 lev 0 off [22, 45, 56] solve 261 ms
+2026-12-09 09:47:46,774 INFO C3 lev 0 off [22, 45, 56] solve 256 ms
+2026-12-09 09:47:51,784 INFO C3 lev 0 off [22, 45, 56] solve 266 ms
+2026-12-09 09:47:56,794 INFO C3 lev 0 off [22, 45, 56] solve 276 ms
+2026-12-09 09:48:01,779 INFO C3 lev 0 off [22, 45, 56] solve 263 ms
+2026-12-09 09:48:06,801 INFO C3 lev 0 off [22, 45, 56] solve 271 ms
+2026-12-09 09:48:11,791 INFO C3 lev 0 off [22, 45, 56] solve 277 ms
+2026-12-09 09:48:16,790 INFO C3 lev 0 off [22, 45, 56] solve 274 ms
+2026-12-09 09:48:21,790 INFO C3 lev 0 off [22, 45, 56] solve 268 ms
+2026-12-09 09:48:26,783 INFO C3 lev 0 off [22, 45, 56] solve 261 ms
+2026-12-09 09:48:31,795 INFO C3 lev 0 off [22, 45, 56] solve 265 ms
+2026-12-09 09:48:36,785 INFO C3 lev 0 off [22, 45, 56] solve 262 ms
+2026-12-09 09:48:38,280 INFO furmark run 3: frames 37613, score 37613, fps_min 614, fps_avg 627, fps_max 637, bench_ms 60000, t_gpu_max 75 in 67 s
+2026-12-09 09:48:41,783 INFO C3 lev 0 off [22, 45, 56] solve 269 ms
+2026-12-09 09:48:46,792 INFO C3 lev 0 off [22, 45, 56] solve 270 ms
+2026-12-09 09:48:51,776 INFO C3 lev 0 off [22, 45, 56] solve 260 ms
+2026-12-09 09:48:56,781 INFO C3 lev 0 off [22, 45, 56] solve 264 ms
+2026-12-09 09:49:01,777 INFO C3 lev 0 off [22, 45, 56] solve 259 ms
+2026-12-09 09:49:06,797 INFO C3 lev 0 off [22, 45, 56] solve 274 ms
+2026-12-09 09:49:11,783 INFO C3 lev 0 off [22, 45, 56] solve 265 ms
+2026-12-09 09:49:16,800 INFO C3 lev 0 off [20, 46, 61] solve 271 ms
+2026-12-09 09:49:21,787 INFO C3 lev 0 off [20, 46, 61] solve 267 ms
+2026-12-09 09:49:26,787 INFO C3 lev 0 off [20, 46, 61] solve 258 ms
+2026-12-09 09:49:31,781 INFO C3 lev 0 off [20, 46, 61] solve 260 ms
+2026-12-09 09:49:36,776 INFO C3 lev 0 off [20, 46, 61] solve 266 ms
+2026-12-09 09:49:41,774 INFO C3 lev 0 off [20, 46, 61] solve 253 ms
+2026-12-09 09:49:45,007 INFO furmark run 4: frames 37549, score 37549, fps_min 614, fps_avg 626, fps_max 635, bench_ms 60000, t_gpu_max 75 in 67 s
+2026-12-09 09:49:46,786 INFO C3 lev 0 off [20, 46, 61] solve 265 ms
+2026-12-09 09:49:51,789 INFO C3 lev 0 off [20, 46, 61] solve 263 ms
+2026-12-09 09:49:56,800 INFO C3 lev 0 off [20, 46, 61] solve 274 ms
+2026-12-09 09:50:01,784 INFO C3 lev 0 off [20, 46, 61] solve 267 ms
+2026-12-09 09:50:06,772 INFO C3 lev 0 off [20, 46, 61] solve 263 ms
+2026-12-09 09:50:11,789 INFO C3 lev 0 off [20, 46, 61] solve 269 ms
+2026-12-09 09:50:14,331 INFO furmark run 5: frames 14391, score 14391, fps_min 620, fps_avg 625, fps_max 634, bench_ms 23000, t_gpu_max 75 in 29 s
+2026-12-09 09:50:16,750 INFO C3 lev 0 off [20, 46, 61] solve 234 ms
+2026-12-09 09:50:18,148 INFO C3_T1 trace end
+2026-12-09 09:50:18,960 WARNING MQTT disconnected
+2026-12-09 09:50:19,011 INFO C3_T1 end end
+2026-12-09 09:50:20,014 WARNING MQTT disconnected: Normal disconnection
+exporting 09:18:54-09:50:30 UTC to C:\Users\CarstenZ\OneDrive - Imperial College London\SIoT\data\raw\eval\C3_T1-20261209-091954
+  sensors_array         1896 rows   11 fields  (2.0 s)
+  sensors_meta            41 rows   21 fields  (1.0 s)
+  ws_hwinfo             1893 rows   39 fields  (2.0 s)
+  ws_nvml               1896 rows   22 fields  (1.5 s)
+  power_workstation     1896 rows    5 fields  (1.2 s)
+  power_levoit          1896 rows    3 fields  (1.1 s)
+  levoit_state          1899 rows   15 fields  (1.4 s)
+  fans_state            1896 rows    6 fields  (1.2 s)
+  ext_weather              2 rows    9 fields  (1.0 s)
+  ext_carbon               0 rows    0 fields  (1.0 s)
+  jobs_block             129 rows   11 fields  (1.1 s)
+  jobs_perf               11 rows   12 fields  (1.0 s)
+  jobs_excitation          0 rows    0 fields  (1.0 s)
+  jobs_commission          8 rows    5 fields  (1.0 s)
+  jobs_announce            2 rows    6 fields  (1.0 s)
+  controller_state       246 rows   19 fields  (1.1 s)
+EXIT 0 2026-12-09T09:50:49Z

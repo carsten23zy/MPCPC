@@ -1,0 +1,20 @@
+[Unit]
+Description=Cooling: hub API and control panel (FastAPI, port 8000)
+After=network-online.target influxdb.service mosquitto.service
+Wants=network-online.target
+
+[Service]
+User=carsten
+WorkingDirectory=/opt/cooling
+EnvironmentFile=/opt/cooling/.env
+ExecStart=/opt/cooling/.venv/bin/python -u hub/api/app.py --host 0.0.0.0 --port 8000
+Restart=always
+RestartSec=5
+# 1 GB hub: one process, one worker; ~50-65 MB measured on Windows (check `systemctl status` on
+# the hub). Throttle past 120 MB and kill past 160 MB rather than let a large query push InfluxDB
+# or Mosquitto into swap.
+MemoryHigh=120M
+MemoryMax=160M
+
+[Install]
+WantedBy=multi-user.target

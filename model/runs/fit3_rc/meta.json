@@ -1,0 +1,146 @@
+{
+  "main": "rc_multistep",
+  "amb_columns": [
+    "sensors_array.t_lev_out"
+  ],
+  "loss_scale_c": [
+    2.0,
+    0.5,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "min_samples": {
+    "ws_hwinfo": 3
+  },
+  "residual": false,
+  "substeps": 5,
+  "residual_kept": true,
+  "sessions": [
+    "data/processed/excite1",
+    "data/processed/excite2"
+  ],
+  "test": [],
+  "test_workloads": [],
+  "split": {
+    "train_blocks": 4008,
+    "val_blocks": 721,
+    "train_segments": 2,
+    "val_segments": 1,
+    "held_out": [
+      "llm"
+    ],
+    "val_last_s": 3600,
+    "buffer_s": 1200
+  },
+  "n4sid_order": 7,
+  "n4sid_spectral_radius": 0.9786417291319024,
+  "val_rmse_gpu_60": {
+    "persistence": 18.50649859363133,
+    "n4sid": 3.9043325790394974,
+    "rc_onestep": 4.425018728343248,
+    "rc_multistep": 1.581328092645212,
+    "rcres_onestep": 2.240942264391666,
+    "rcres_multistep": 1.4390769156691852
+  },
+  "val_rmse_cpu_60": {
+    "persistence": 14.84677050554916,
+    "n4sid": 5.762249138805681,
+    "rc_onestep": 8.32216678200114,
+    "rc_multistep": 4.224754640158785,
+    "rcres_onestep": 5.788019976060815,
+    "rcres_multistep": 4.0525199223049615
+  },
+  "params": {
+    "C_cd": 3.3708289029132574,
+    "C_gd": 30.726489871817215,
+    "C_ch": 227.65241360522504,
+    "C_gh": 628.001748071626,
+    "C_ac": 0.5046862074481,
+    "C_ag": 486.4572157610183,
+    "C_e": 1224.6052114970616,
+    "G_dhc": 2.657324677666598,
+    "G_dhc_p": 0.2899024388661557,
+    "G_dhg": 19.522383288139224,
+    "G_hac0": 3.107048923873966,
+    "G_hac1": 12.54814623678443,
+    "G_hag0": 1.600328305843652,
+    "G_hag1": 30.087607509008425,
+    "V_c0": 0.03018861674479502,
+    "V_c1": 5.5477008077369465,
+    "V_g0": 8.692508164087709,
+    "V_g1": 2.6231060375345,
+    "V_g2": 29.25920452431496,
+    "G_x": 0.40201191181111856,
+    "G_pan": 0.17423434494265466,
+    "E_0": 23.69252775865172,
+    "E_1": 6.648100850849881,
+    "E_amb": 0.05579847183777207,
+    "k_pc": 0.002666007636602531,
+    "k_pa": 0.003662049019277106,
+    "k_lvp": 0.014837561366129855,
+    "k_lvs": 0.041043849584235056,
+    "k_lev": 0.09926011035910676,
+    "tau_q": 6.984121218868174e-05,
+    "w_cpu": 0.1043923453683411,
+    "recirc": 0.000378503158793562,
+    "fan_beta": [
+      1.5011825813161228,
+      0.27504927940004814,
+      1.5056079600676404
+    ],
+    "lev_map": [
+      0.0,
+      0.022460938984863003,
+      0.06454775579517817,
+      0.08690822009920657,
+      0.2892505851663022,
+      0.5310001026149147,
+      0.5325767286743438,
+      0.5326369729514885,
+      0.5326770695098173,
+      0.5327003315211009,
+      0.5815119471870852,
+      0.6223533619929149,
+      1.0000000000000002
+    ]
+  },
+  "training": {
+    "rc_onestep": {
+      "mode": "onestep",
+      "iters": 600,
+      "best_val": 0.8130638530644755,
+      "seconds": 161.5
+    },
+    "rc_multistep": {
+      "mode": "multistep",
+      "iters": 600,
+      "best_val": 4.555594677315259,
+      "seconds": 691.1
+    },
+    "rcres_onestep": {
+      "mode": "onestep",
+      "iters": 600,
+      "best_val": 0.6930055511421306,
+      "seconds": 110.6
+    },
+    "rcres_multistep": {
+      "mode": "multistep",
+      "iters": 600,
+      "best_val": 3.379339299123006,
+      "seconds": 523.2
+    }
+  },
+  "wall": {
+    "c0": -62.42048645900291,
+    "c_cpu": 1.3728280452506438,
+    "c_gpu": 1.0216559124395805,
+    "rmse_w": 15.1529532273976,
+    "kappa_gpu": 0.0,
+    "actuator_power": "C:\\Users\\CarstenZ\\OneDrive - Imperial College London\\SIoT\\commissioning\\results\\power_map.csv"
+  },
+  "derived_from": "fit3",
+  "choice_note": "RC-only chosen on 9 Dec 2026: the residual beat RC-only on fit3's validation by 0.09 C (1.49 vs 1.58 C GPU at 60 steps) and lost on the session swap's by 0.12 C (1.23 vs 1.11 C); not robust, so the physics-only model.",
+  "wall_note": "kappa_gpu re-estimated 9 Dec 2026 with model.power.fit_leakage (fan-instrumented): -0.01 W/K, 90 % [-1.38, +0.59] -> 0. Was 1.746 W/K by OLS."
+}

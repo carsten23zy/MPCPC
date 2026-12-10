@@ -1,0 +1,46 @@
+# /etc/mosquitto/acl on the hub. Users and passwords are in /etc/mosquitto/passwd (not in the repo).
+# every client may publish its own online/offline status (last will)
+pattern write cooling/status/%u
+
+user esp32
+topic write cooling/sensors/#
+topic write cooling/levoit/state
+topic read  cooling/levoit/cmd
+topic read  cooling/power/levoit
+
+user workstation
+topic write cooling/fans/cmd
+topic write cooling/levoit/cmd
+topic write cooling/ws/#
+topic write cooling/jobs/#
+
+user controller
+topic write cooling/fans/cmd
+topic write cooling/levoit/cmd
+topic write cooling/controller/#
+topic read  cooling/#
+
+user tapo
+topic write cooling/power/#
+
+user apis
+topic write cooling/ext/#
+
+# hub API (cooling-api): job announcements only, never actuator topics
+user api
+topic write cooling/jobs/announce
+
+user telegraf
+topic read cooling/#
+
+user watchdog
+topic read cooling/#
+
+user fancontrol
+topic read  cooling/fans/cmd
+topic write cooling/fans/state
+
+# hub load test (evaluation/loadtest.py), added 9 Dec 2026
+user loadtest
+topic write cooling/loadtest/#
+topic read  $SYS/broker/#

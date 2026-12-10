@@ -1,0 +1,393 @@
+{
+  "__VERSION__": "284",
+  "FanControl": {
+    "Controls": [
+      {
+        "NickName": "Chassis Fan",
+        "Identifier": "/lpc/nct6798d/control/0",
+        "IsHidden": false,
+        "Enable": true,
+        "SelectedFanCurve": {
+          "Name": "Stock CPU&Chassis"
+        },
+        "SelectedOffset": 0,
+        "PairedFanSensor": {
+          "Identifier": "/lpc/nct6798d/fan/0"
+        },
+        "SelectedStart": 0,
+        "SelectedStop": 0,
+        "MinimumPercent": 0,
+        "SelectedCommandStepUp": 8,
+        "SelectedCommandStepDown": 8,
+        "ManualControlValue": 50,
+        "ManualControl": false,
+        "ForceApply": true,
+        "Calibration": [
+          [
+            0,
+            549,
+            false
+          ],
+          [
+            1,
+            549,
+            false
+          ],
+          [
+            10,
+            551,
+            false
+          ],
+          [
+            20,
+            697,
+            false
+          ],
+          [
+            30,
+            911,
+            false
+          ],
+          [
+            40,
+            1104,
+            false
+          ],
+          [
+            50,
+            1266,
+            false
+          ],
+          [
+            60,
+            1412,
+            false
+          ],
+          [
+            70,
+            1551,
+            false
+          ],
+          [
+            80,
+            1682,
+            false
+          ],
+          [
+            90,
+            1801,
+            false
+          ],
+          [
+            100,
+            2006,
+            false
+          ]
+        ]
+      },
+      {
+        "NickName": "CPU Fan",
+        "Identifier": "/lpc/nct6798d/control/1",
+        "IsHidden": false,
+        "Enable": true,
+        "SelectedFanCurve": {
+          "Name": "Stock CPU&Chassis"
+        },
+        "SelectedOffset": 0,
+        "PairedFanSensor": {
+          "Identifier": "/lpc/nct6798d/fan/1"
+        },
+        "SelectedStart": 0,
+        "SelectedStop": 0,
+        "MinimumPercent": 0,
+        "SelectedCommandStepUp": 8,
+        "SelectedCommandStepDown": 8,
+        "ManualControlValue": 50,
+        "ManualControl": false,
+        "ForceApply": true,
+        "Calibration": [
+          [
+            1,
+            341,
+            false
+          ],
+          [
+            10,
+            345,
+            false
+          ],
+          [
+            20,
+            537,
+            false
+          ],
+          [
+            30,
+            750,
+            false
+          ],
+          [
+            40,
+            928,
+            false
+          ],
+          [
+            50,
+            1070,
+            false
+          ],
+          [
+            60,
+            1211,
+            false
+          ],
+          [
+            70,
+            1329,
+            false
+          ],
+          [
+            80,
+            1438,
+            false
+          ],
+          [
+            90,
+            1536,
+            false
+          ],
+          [
+            100,
+            1652,
+            false
+          ]
+        ]
+      },
+      {
+        "NickName": "AIO Pump",
+        "Identifier": "/lpc/nct6798d/control/5",
+        "IsHidden": true,
+        "Enable": false,
+        "SelectedFanCurve": null,
+        "SelectedOffset": 0,
+        "PairedFanSensor": null,
+        "SelectedStart": 0,
+        "SelectedStop": 0,
+        "MinimumPercent": 0,
+        "SelectedCommandStepUp": 8,
+        "SelectedCommandStepDown": 8,
+        "ManualControlValue": 50,
+        "ManualControl": false,
+        "ForceApply": false,
+        "Calibration": []
+      },
+      {
+        "NickName": "Control 1 - NVIDIA GeForce RTX 4090",
+        "Identifier": "NVApiWrapper/0-AD102-A/control/0",
+        "IsHidden": false,
+        "Enable": false,
+        "SelectedFanCurve": {
+          "Name": "Stock GPU"
+        },
+        "SelectedOffset": 0,
+        "PairedFanSensor": {
+          "Identifier": "NVApiWrapper/0-AD102-A/fan/0"
+        },
+        "SelectedStart": 0,
+        "SelectedStop": 0,
+        "MinimumPercent": 0,
+        "SelectedCommandStepUp": 8,
+        "SelectedCommandStepDown": 8,
+        "ManualControlValue": 50,
+        "ManualControl": false,
+        "ForceApply": true,
+        "Calibration": [
+          [
+            0,
+            1084,
+            false
+          ],
+          [
+            1,
+            1084,
+            false
+          ],
+          [
+            10,
+            1085,
+            false
+          ],
+          [
+            20,
+            1085,
+            false
+          ],
+          [
+            30,
+            1085,
+            false
+          ],
+          [
+            40,
+            1284,
+            false
+          ],
+          [
+            50,
+            1572,
+            false
+          ],
+          [
+            60,
+            1862,
+            false
+          ],
+          [
+            70,
+            2145,
+            false
+          ],
+          [
+            80,
+            2436,
+            false
+          ],
+          [
+            90,
+            2728,
+            false
+          ],
+          [
+            100,
+            2994,
+            false
+          ]
+        ]
+      }
+    ],
+    "CustomSensors": [],
+    "FanCurves": [
+      {
+        "Name": "Stock CPU&Chassis",
+        "IsHidden": false,
+        "CommandMode": 0,
+        "SelectedTempSource": {
+          "Identifier": "/intelcpu/0/temperature/16"
+        },
+        "Points": [
+          "40,20",
+          "55,30.3",
+          "70,45",
+          "90,75.36177777777777",
+          "100,95"
+        ],
+        "MaximumTemperature": 100,
+        "MinimumTemperature": 20,
+        "MaximumCommand": 100,
+        "HysteresisConfig": {
+          "ResponseTimeUp": 1,
+          "ResponseTimeDown": 1,
+          "HysteresisValueUp": 2,
+          "HysteresisValueDown": 2,
+          "IgnoreHysteresisAtLimits": true
+        }
+      },
+      {
+        "Name": "Stock GPU",
+        "IsHidden": false,
+        "CommandMode": 0,
+        "SelectedTempSource": {
+          "Identifier": "NVApiWrapper/0-AD102-A/sensor/0"
+        },
+        "Points": [
+          "40,30",
+          "59.959476721138174,40",
+          "80.25635378584327,60",
+          "100,95"
+        ],
+        "MaximumTemperature": 100,
+        "MinimumTemperature": 20,
+        "MaximumCommand": 100,
+        "HysteresisConfig": {
+          "ResponseTimeUp": 1,
+          "ResponseTimeDown": 1,
+          "HysteresisValueUp": 2,
+          "HysteresisValueDown": 2,
+          "IgnoreHysteresisAtLimits": true
+        }
+      }
+    ],
+    "FanSensors": [
+      {
+        "Identifier": "/lpc/nct6798d/fan/0",
+        "IsHidden": false,
+        "NickName": "Chassis Fan"
+      },
+      {
+        "Identifier": "/lpc/nct6798d/fan/1",
+        "IsHidden": false,
+        "NickName": "CPU Fan"
+      },
+      {
+        "Identifier": "/lpc/nct6798d/fan/5",
+        "IsHidden": false,
+        "NickName": "AIO Pump"
+      },
+      {
+        "Identifier": "NVApiWrapper/0-AD102-A/fan/0",
+        "IsHidden": false,
+        "NickName": "Control 1 - NVIDIA GeForce RTX 4090"
+      },
+      {
+        "Identifier": "HWInfo/HWInfo/ASUS ROG STRIX B760-I GAMING WIFI (Nuvoton NCT6798D)/CPU/RPM",
+        "IsHidden": false,
+        "NickName": "CPU - ASUS ROG STRIX B760-I GAMING WIFI (Nuvoton NCT6798D)"
+      },
+      {
+        "Identifier": "HWInfo/HWInfo/dGPU [#0]: NVIDIA GeForce RTX 4090: GIGABYTE GeForce RTX 4090 WINDFORCE V2 24G (GV-N4090WF3V2-24GD)/GPU Fan1/RPM",
+        "IsHidden": false,
+        "NickName": "GPU Fan1 - dGPU [#0]: NVIDIA GeForce RTX 4090: GIGABYTE GeForce RTX 4090 WINDFORCE V2 24G (GV-N4090WF3V2-24GD)"
+      }
+    ],
+    "TemperatureSensors": []
+  },
+  "Sensors": {
+    "AdlxWrapperSettings": {
+      "Enabled": false
+    },
+    "DisabledPlugins": [],
+    "DisableStorageSensors": true,
+    "LibreHardwareMonitorSettings": {
+      "Controller": false,
+      "CPU": true,
+      "EmbeddedEC": true,
+      "ExcludeUsbStorage": false,
+      "GPU": true,
+      "Memory": true,
+      "Motherboard": true,
+      "PowerMonitor": true,
+      "PSU": false,
+      "Storage": false,
+      "StorageUpdateInterval": "00:01:00",
+      "ZeroRPMOverride": false
+    },
+    "NvAPIWrapperSettings": {
+      "Enabled": true,
+      "ZeroRPMOverride": false
+    }
+  },
+  "MainWindow": {
+    "Fahrenheit": false,
+    "HideCalibration": false,
+    "HideFanSpeedCards": true,
+    "HorizontalUIOrientation": false,
+    "PrimaryColor": "#FF607D8B",
+    "SecondaryColor": "#FFAEEA00",
+    "SelectedTheme": "",
+    "ShowHiddenCards": true,
+    "SyncThemeWithWindows": true,
+    "SyncTrayIconColorWithWindows": true,
+    "TrayIconColor": null,
+    "TrayIcons": []
+  }
+}

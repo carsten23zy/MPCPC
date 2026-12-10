@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 872 500" width="180.0mm" height="103.2mm" font-family="Arial, Helvetica, sans-serif">
+<rect width="872" height="500" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6e7781"/></marker><marker id="a-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f63d6"/></marker></defs>
+<text x="16" y="45" font-size="11.5" font-weight="bold" fill="#4b535c" text-anchor="start">Devices</text>
+<rect x="232" y="28" width="368" height="404" rx="8" fill="#f3f5f8" stroke="#6e7781" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="244" y="45" font-size="11.5" font-weight="bold" fill="#4b535c" text-anchor="start">Orange Pi Zero3 hub (always on)</text>
+<rect x="616" y="28" width="248" height="464" rx="8" fill="#f3f5f8" stroke="#6e7781" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="628" y="45" font-size="11.5" font-weight="bold" fill="#4b535c" text-anchor="start">Workstation (Windows)</text>
+<rect x="16" y="56" width="196" height="48" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="26" y="74" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">External APIs</text>
+<text x="26" y="90" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Open-Meteo 15 min, NESO 30 min</text>
+<rect x="16" y="114" width="196" height="48" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="26" y="132" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">Tapo P110 × 2</text>
+<text x="26" y="148" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Workstation and Levoit power</text>
+<rect x="16" y="168" width="196" height="88" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="26" y="186" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">ESP32-S3 node</text>
+<text x="26" y="202" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">8 × LM75-type, 0.125 °C, 1 Hz</text>
+<text x="26" y="217" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">I²C via PCA9548A mux</text>
+<text x="26" y="232" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">IR LED, Levoit level loop</text>
+<rect x="16" y="290" width="196" height="48" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="26" y="308" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">Levoit tower fan</text>
+<text x="26" y="324" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Levels 0–12, metered by a P110</text>
+<text x="16" y="372" font-size="11.5" font-weight="bold" fill="#1f63d6" text-anchor="start">Levoit level loop (blue)</text>
+<text x="16" y="389" font-size="10.5" font-weight="normal" fill="#4b535c" text-anchor="start">The P110 meters the Levoit's power; the</text>
+<text x="16" y="404" font-size="10.5" font-weight="normal" fill="#4b535c" text-anchor="start">hub poller publishes it; the ESP32 maps</text>
+<text x="16" y="419" font-size="10.5" font-weight="normal" fill="#4b535c" text-anchor="start">power to a level and presses IR until</text>
+<text x="16" y="434" font-size="10.5" font-weight="normal" fill="#4b535c" text-anchor="start">it matches the command (18–40 s).</text>
+<rect x="246" y="56" width="170" height="84" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="256" y="74" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">Pollers</text>
+<text x="256" y="90" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Tapo plugs, 1 Hz</text>
+<text x="256" y="105" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Weather + carbon,</text>
+<text x="256" y="120" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">polled every 5 min</text>
+<rect x="432" y="56" width="154" height="64" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="442" y="74" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">Telegraf → InfluxDB 2</text>
+<text x="442" y="90" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">raw: 1 Hz, payload ts</text>
+<text x="442" y="105" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">agg5s: 5 s means</text>
+<rect x="246" y="172" width="340" height="80" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="256" y="190" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">Mosquitto broker (MQTT 5)</text>
+<text x="256" y="206" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">TLS :8883 on the LAN, :1883 local; user + ACL per client</text>
+<text x="256" y="221" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Commands: cooling/fans/cmd → FanControl plugin,</text>
+<text x="256" y="236" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">cooling/levoit/cmd → ESP32 (never device to device)</text>
+<rect x="246" y="284" width="170" height="64" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="256" y="302" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">Watchdog + backup</text>
+<text x="256" y="318" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Silent source → ntfy alert</text>
+<text x="256" y="333" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Nightly backup → workstation</text>
+<rect x="432" y="284" width="154" height="64" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="442" y="302" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">FastAPI + control panel</text>
+<text x="442" y="318" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Port 8000, live state</text>
+<text x="442" y="333" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Job announcements</text>
+<rect x="432" y="368" width="154" height="48" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="442" y="386" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">Grafana</text>
+<text x="442" y="402" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Overview dashboard, :3000</text>
+<rect x="644" y="56" width="208" height="48" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="654" y="74" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">Telemetry</text>
+<text x="654" y="90" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">HWiNFO CSV + NVML, 1 Hz</text>
+<rect x="644" y="114" width="208" height="64" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="654" y="132" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">Scheduler (data collection)</text>
+<text x="654" y="148" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Workload blocks; fan and</text>
+<text x="654" y="163" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Levoit commands</text>
+<rect x="644" y="188" width="208" height="48" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="654" y="206" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">cool_run job hook</text>
+<text x="654" y="222" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Announces job class, timing</text>
+<rect x="644" y="246" width="208" height="88" rx="6" fill="#1f63d6" fill-opacity="0.10" stroke="#1f63d6" stroke-width="1.8"/>
+<text x="654" y="264" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">Controller, every 5 s</text>
+<text x="654" y="280" font-size="11.5" font-weight="normal" fill="#1f2328" text-anchor="start">EKF state estimate</text>
+<text x="654" y="295" font-size="11.5" font-weight="normal" fill="#1f2328" text-anchor="start">MPC (CEM), 60 × 5 s horizon</text>
+<text x="654" y="310" font-size="11.5" font-weight="normal" fill="#1f2328" text-anchor="start">Safety shield; model fit3_rc</text>
+<rect x="644" y="344" width="208" height="64" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="654" y="362" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">FanControl + plugin</text>
+<text x="654" y="378" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Applies fan offsets; full</text>
+<text x="654" y="393" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">cooling if cmd &gt; 15 s old</text>
+<rect x="644" y="432" width="208" height="48" rx="6" fill="#ffffff" stroke="#6e7781" stroke-width="1.1"/>
+<text x="654" y="450" font-size="12.5" font-weight="bold" fill="#1f2328" text-anchor="start">Case fans</text>
+<text x="654" y="466" font-size="11.5" font-weight="normal" fill="#4b535c" text-anchor="start">Chassis, CPU cooler, GPU</text>
+<path d="M212 80H246" fill="none" stroke="#6e7781" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M505 172V120" fill="none" stroke="#6e7781" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M586 88H594V316H586" fill="none" stroke="#6e7781" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M594 316V392H586" fill="none" stroke="#6e7781" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M331 252V284" fill="none" stroke="#6e7781" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M505 284V252" fill="none" stroke="#6e7781" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M586 212H630" fill="none" stroke="#6e7781" stroke-width="1.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M630 80V376" fill="none" stroke="#6e7781" stroke-width="1.1"/>
+<path d="M644 80H630" fill="none" stroke="#6e7781" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M644 146H630" fill="none" stroke="#6e7781" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M644 212H630" fill="none" stroke="#6e7781" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M644 290H630" fill="none" stroke="#6e7781" stroke-width="1.1" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M630 376H644" fill="none" stroke="#6e7781" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M748 408V432" fill="none" stroke="#6e7781" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M212 132H246" fill="none" stroke="#1f63d6" stroke-width="1.6" marker-end="url(#a-acc)"/>
+<path d="M331 140V172" fill="none" stroke="#1f63d6" stroke-width="1.6" marker-end="url(#a-acc)"/>
+<path d="M212 212H246" fill="none" stroke="#1f63d6" stroke-width="1.6" marker-start="url(#a-acc)" marker-end="url(#a-acc)"/>
+<path d="M114 256V290" fill="none" stroke="#1f63d6" stroke-width="1.6" marker-end="url(#a-acc)"/>
+<text x="120" y="277" font-size="11.5" font-weight="bold" fill="#1f63d6" text-anchor="start">IR</text>
+<path d="M16 314H8V138H16" fill="none" stroke="#1f63d6" stroke-width="1.6" marker-end="url(#a-acc)"/>
+</svg>

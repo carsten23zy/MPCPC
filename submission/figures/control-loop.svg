@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 834 264" width="834" height="264">
+  <defs>
+    <marker id="a183246" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#183246"/>
+    </marker>
+    <marker id="a23658a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#23658a"/>
+    </marker>
+    <marker id="a087567" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#087567"/>
+    </marker>
+    <marker id="aa34b22" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#a34b22"/>
+    </marker>
+  </defs>
+
+  <g stroke-width="1.2">
+    <rect x="5" y="5" width="234" height="150" rx="7" fill="#f6fafc" stroke="#90a9b6"/>
+    <g fill="#e7f2fa" stroke="#23658a">
+      <rect x="15" y="15" width="214" height="55" rx="5"/>
+      <rect x="15" y="89" width="214" height="55" rx="5"/>
+    </g>
+    <g fill="#f1f4f5" stroke="#183246">
+      <rect x="293" y="42" width="218" height="66" rx="5"/>
+      <rect x="293" y="150" width="218" height="50" rx="5"/>
+    </g>
+    <rect x="583" y="10" width="244" height="50" rx="5" fill="#fff0db" stroke="#a34b22"/>
+    <g fill="#e1f3ed" stroke="#087567">
+      <rect x="583" y="104" width="244" height="58" rx="5"/>
+      <rect x="583" y="206" width="244" height="50" rx="5"/>
+    </g>
+  </g>
+
+  <g fill="none" stroke-width="1.8" stroke-linejoin="round">
+    <g stroke="#23658a" marker-end="url(#a23658a)">
+      <path d="M229 42H256V59H293"/>
+      <path d="M229 116H265V90H293"/>
+      <path d="M511 75H543V133H583"/>
+    </g>
+    <path d="M402 108V150" stroke="#183246" marker-end="url(#a183246)"/>
+    <path d="M705 60V104" stroke="#a34b22" marker-end="url(#aa34b22)"/>
+    <g stroke="#087567" marker-end="url(#a087567)">
+      <path d="M705 162V206"/>
+      <path d="M583 231H122V155"/>
+    </g>
+  </g>
+
+  <g font-family="Arial" text-anchor="middle" fill="#183246">
+    <g font-size="15" font-weight="700">
+      <text x="122" y="39.5" fill="#23658a">Physical measurements</text>
+      <text x="122" y="113.5" fill="#23658a">Workstation telemetry</text>
+      <text x="402" y="72">Orange Pi hub</text>
+      <text x="402" y="172">Operator interface</text>
+      <text x="705" y="32" fill="#a34b22">Job announcement</text>
+      <text x="705" y="130" fill="#087567">Workstation controller</text>
+      <text x="705" y="228" fill="#087567">FanControl and ESP32</text>
+    </g>
+    <g font-size="13">
+      <text x="122" y="57.5">8 air sensors · 2 wall plugs</text>
+      <text x="122" y="131.5">Die temperatures · power · RPM</text>
+      <text x="402" y="90">MQTT broker · InfluxDB</text>
+      <text x="402" y="190">FastAPI · Grafana</text>
+      <text x="705" y="50">Class · start time · duration</text>
+      <text x="705" y="148">Estimate state · plan next move</text>
+      <text x="705" y="246">Internal fans · infrared tower fan</text>
+      <text x="718" y="188" text-anchor="start" fill="#087567">MQTT via hub</text>
+    </g>
+    <text x="357" y="250" font-size="14" font-weight="700" fill="#087567">Airflow changes temperatures, fan speeds and power</text>
+  </g>
+</svg>

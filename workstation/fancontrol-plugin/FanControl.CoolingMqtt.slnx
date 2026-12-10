@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FanControl.CoolingMqtt/FanControl.CoolingMqtt.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FanControl.CoolingMqtt.Tests/FanControl.CoolingMqtt.Tests.csproj" />
+  </Folder>
+</Solution>

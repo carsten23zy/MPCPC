@@ -1,0 +1,12 @@
+{
+  "run": "C:\\Users\\CarstenZ\\OneDrive - Imperial College London\\SIoT\\model\\runs\\fit3_rc",
+  "matrix": "C:\\Users\\CarstenZ\\OneDrive - Imperial College London\\SIoT\\evaluation\\results\\full_fit3rc_tj",
+  "notes": [
+    "r3_sampling_xcorr: GPU die 2.4 % above 0.1 Hz; CPU package 20 % above 0.1 Hz; Case air (exhaust) 0.05 % above 0.1 Hz; p_gpu->t_gpu r +0.863 at 0 s, delay 0.0, band 0.050; p_gpu->t_cpu_front r +0.058 at 265 s, delay 120.0, band 0.050; levoit->t_cpu_back r -0.231 at 0 s, delay 0.0, band 0.050; fan_gpu->t_top_front r -0.096 at 125 s, delay 30.0, band 0.050",
+    "r4_horizon: hardware pooled 5 min RMSE C0 2.69, C3 1.99, C4 1.76",
+    "r5_closed_loop: C0 die last 2 min of pulses 83.1 C, peak 85.0; C3 die last 2 min of pulses 73.8 C, peak 76.0; C4 die last 2 min of pulses 73.1 C, peak 76.4; announcements at [2.93, 12.93] min",
+    "r6_effects: T1 C1-C0 work_rate sim +0.42; T1 C2-C0 work_rate sim +0.66; T1 C3-C0 work_rate sim +1.21; hw +0.97; T1 C4-C0 work_rate sim +1.22; hw +1.07; T1 C7-C0 work_rate sim +1.09; T1 C4-C3 work_rate sim +0.01; hw +0.10; T1 C4-C7 work_rate sim +0.13; T4 C1-C0 work_rate sim +0.38; T4 C2-C0 work_rate sim +1.93; T4 C3-C0 work_rate sim +2.08; hw -0.62; T4 C4-C0 work_rate sim +0.78; hw +0.14; T4 C7-C0 work_rate sim +0.61; T4 C4-C3 work_rate sim -1.28; hw +0.77; T4 C4-C7 work_rate sim +0.16; T1 C1-C0 j_per_unit sim +8.85; T1 C2-C0 j_per_unit sim +1.68; T1 C3-C0 j_per_unit sim -0.85; hw -0.48; T1 C4-C0 j_per_unit sim -0.85; hw -0.75; T1 C7-C0 j_per_unit sim -0.85; T1 C4-C3 j_per_unit sim -0.00; hw -0.26; T1 C4-C7 j_per_unit sim +0.00; T4 C1-C0 j_per_unit sim +4.95; T4 C2-C0 j_per_unit sim +1.05; T4 C3-C0 j_per_unit sim +1.92; hw +1.20; T4 C4-C0 j_per_unit sim +0.75; hw +0.42; T4 C7-C0 j_per_unit sim -0.35; T4 C4-C3 j_per_unit sim -1.15; hw -0.77; T4 C4-C7 j_per_unit sim +1.11",
+    "r7_work_model: pilot-20261208-043312: n 15, free slope -0.165 %/K, r -0.99; excite1: n 45, free slope -0.143 %/K, r -0.29; excite2: n 50, free slope -0.141 %/K, r -0.99; T1 die last 2 min of pulses: C0 82.7, MPC 73.2; ceiling 1.39 %",
+    "rp_carbon_busy"
+  ]
+}

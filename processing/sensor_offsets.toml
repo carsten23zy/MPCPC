@@ -1,0 +1,20 @@
+# Per-sensor offsets for the temperature array, subtracted in processing (never in firmware
+# or in the raw data). Written by commissioning/sensor_offsets.py from the closed-box test:
+# offset = sensor mean minus the group median of sensor means; noise_sd = SD of the detrended
+# 1 Hz readings. Keys are MQTT field names (t_<key>). Processing first undoes any offset the
+# firmware applies (off_<key> in cooling/sensors/meta), then subtracts these.
+
+version = 1
+created = "2026-12-08"
+method = "closed box, still air; offset = sensor mean - median of sensor means"
+window = "2026-12-07T22:13:57Z/22:46:26Z"
+
+[sensors]
+t_amb = { offset = 0.1110, noise_sd = 0.1116, mean = 22.5906, n = 1950, ch = 0, addr = 72 }
+t_lev_out = { offset = 0.2528, noise_sd = 0.1201, mean = 22.7324, n = 1950, ch = 1, addr = 72 }
+t_gpu_front = { offset = -0.1165, noise_sd = 0.0967, mean = 22.3631, n = 1950, ch = 2, addr = 72 }
+t_cpu_front = { offset = -0.1429, noise_sd = 0.0998, mean = 22.3368, n = 1950, ch = 3, addr = 72 }
+t_gpu_back = { offset = -0.0560, noise_sd = 0.0878, mean = 22.4237, n = 1950, ch = 4, addr = 72 }
+t_cpu_back = { offset = -0.0844, noise_sd = 0.0906, mean = 22.3953, n = 1950, ch = 5, addr = 72 }
+t_top_front = { offset = 0.0560, noise_sd = 0.0988, mean = 22.5357, n = 1950, ch = 6, addr = 72 }
+t_top_back = { offset = 0.3875, noise_sd = 0.1260, mean = 22.8672, n = 1950, ch = 7, addr = 72 }

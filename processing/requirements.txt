@@ -1,0 +1,6 @@
+# processing/ and commissioning/ (run with the system Python that also has torch, or any venv)
+numpy>=1.26
+pandas>=2.1
+pyarrow>=14
+scipy>=1.11
+paho-mqtt>=2.1,<3

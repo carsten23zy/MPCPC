@@ -1,0 +1,14 @@
+{
+  "host": "192.168.8.108",
+  "port": 8883,
+  "username": "fancontrol",
+  "password": "<from hub: ~/secrets/mqtt-fancontrol.pw>",
+  "caPath": "ca.crt",
+  "clientId": "fancontrol-plugin",
+  "cmdTopic": "cooling/fans/cmd",
+  "stateTopic": "cooling/fans/state",
+  "statusTopic": "cooling/status/fancontrol",
+  "staleSeconds": 15,
+  "fallbackOffset": 100,
+  "publishIntervalSeconds": 1
+}

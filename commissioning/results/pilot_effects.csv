@@ -1,0 +1,9 @@
+workload,metric,effect,noise,ratio,beyond_noise
+furmark,t_gpu,-2.1847,0.4872,4.4844,True
+furmark,intake_mean,-2.6852,0.4287,6.2631,True
+furmark,fps_avg,0.8333,1.4907,0.5590,False
+furmark,j_per_unit,0.0415,0.0259,1.6023,False
+cinebench,t_cpu,-0.1833,0.2593,0.7071,False
+cinebench,intake_mean,-3.1242,0.8065,3.8736,True
+cinebench,score,101.1940,162.9429,0.6210,False
+cinebench,j_per_unit,0.0407,0.0108,3.7751,True

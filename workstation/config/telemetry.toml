@@ -1,0 +1,78 @@
+# Workstation telemetry (workstation/telemetry/ws_telemetry.py). Not secret: the MQTT password
+# lives in C:\cooling\telemetry\.env (WS_MQTT_PASS), outside the repo and OneDrive.
+#
+# Machine: i5-13600K, ROG STRIX B760-I (NCT6798D), RTX 4090, HWiNFO Pro 8.54.
+
+[mqtt]
+host = "192.168.8.108"
+port = 8883
+username = "workstation"
+client_id = "ws-telemetry"
+ca_path = 'C:\cooling\telemetry\ca.crt'
+status_topic = "cooling/status/workstation"
+
+[hwinfo]
+# HWiNFO writes one CSV per logging session here (Start-HwinfoLogging.ps1 names them by start time);
+# the publisher always follows the newest file.
+log_dir = 'C:\cooling\telemetry\hwinfo-logs'
+pattern = "hwinfo-*.csv"
+date_format = "%d.%m.%Y"      # Windows locale short date as HWiNFO writes it (3.12.2026)
+time_format = "%H:%M:%S.%f"   # 0:43:16.038
+stale_s = 10
+
+# Payload field -> HWiNFO column. "Name#n" picks the n-th column with that name (1-based); the
+# CSV has repeats, e.g. "CPU Package [°C]" is CPU DTS (#1), CPU enhanced (#2) and the board (#3).
+# Everything HWiNFO logs stays in the CSV archive; only these go to MQTT -> InfluxDB.
+[hwinfo.fields]
+# CPU: state x and disturbance w (package power is the heat input)
+t_cpu_pkg = "CPU Package [°C]"
+t_cpu_core_max = "Core Max [°C]"
+t_cpu_core_avg = "Core Temperatures (avg) [°C]"
+p_cpu_pkg_w = "CPU Package Power [W]"
+p_cpu_ia_w = "IA Cores Power [W]"
+p_cpu_vr_w = "VR VCC Power (SVID POUT) [W]"
+clk_cpu_mhz = "Core Clocks (avg) [MHz]"
+clk_cpu_eff_mhz = "Average Effective Clock [MHz]"
+util_cpu = "Total CPU Usage [%]"
+# CPU throttling flags (1 = active during the poll)
+thr_cpu_core_thermal = "Core Thermal Throttling (avg) [Yes/No]"
+thr_cpu_pkg_thermal = "Package/Ring Thermal Throttling [Yes/No]"
+thr_cpu_power_limit = "Core Power Limit Exceeded (avg) [Yes/No]"
+thr_cpu_prochot = "IA: PROCHOT [Yes/No]"
+thr_cpu_pl1 = "IA: Package-Level RAPL/PBM PL1 [Yes/No]"
+thr_cpu_pl2 = "IA: Package-Level RAPL/PBM PL2 PL3 [Yes/No]"
+# Motherboard (Nuvoton NCT6798D) and fans
+t_mb = "Motherboard [°C]"
+t_vrm = "VRM Thermistor [°C]"
+t_pch = "PCH [°C]"
+t_cpu_board = "CPU [°C]"
+rpm_chassis = "Chassis1 [RPM]"
+rpm_cpu_fan = "CPU [RPM]"
+# Memory and SSD
+t_dimm1 = "SPD Hub Temperature [°C]#1"
+t_dimm2 = "SPD Hub Temperature [°C]#2"
+t_ssd = "Drive Temperature [°C]"
+# GPU (NVML gives power, clocks and throttle reasons on cooling/ws/nvml; these add the sensors
+# NVML lacks: hot spot and memory junction)
+t_gpu = "GPU Temperature [°C]"
+t_gpu_hotspot = "GPU Hot Spot Temperature [°C]"
+t_gpu_mem_junction = "GPU Memory Junction Temperature [°C]"
+p_gpu_w = "GPU Power [W]"
+clk_gpu_mhz = "GPU Clock [MHz]"
+clk_gpu_eff_mhz = "GPU Effective Clock [MHz]"
+util_gpu = "GPU Core Load [%]"
+rpm_gpu_fan = "GPU Fan1 [RPM]"
+duty_gpu_fan = "GPU Fan1 [%]"
+lim_gpu_power = "Performance Limit - Power [Yes/No]"
+lim_gpu_thermal = "Performance Limit - Thermal [Yes/No]"
+lim_gpu_rel_voltage = "Performance Limit - Reliability Voltage [Yes/No]"
+lim_gpu_max_voltage = "Performance Limit - Max Operating Voltage [Yes/No]"
+lim_gpu_util = "Performance Limit - Utilization [Yes/No]"
+# Frame rate (PresentMon; 0 when nothing is presenting) for the performance axis
+fps_avg = "Framerate Presented (avg) [FPS]"
+fps_1pct_low = "Framerate Presented (1% low) [FPS]"
+
+[nvml]
+enabled = true
+period_s = 1.0
+gpu_index = 0

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cooling control panel</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --ink: #1b1f24; --muted: #667085; --line: #e3e6ea;
+    --accent: #2563eb; --ok: #15803d; --warn: #b45309; --bad: #b91c1c;
+    --cpu: #dc2626; --gpu: #16a34a; --room: #2563eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111418; --card: #1a1f25; --ink: #e8eaed; --muted: #9aa3ad; --line: #2a3139;
+      --accent: #60a5fa; --ok: #4ade80; --warn: #fbbf24; --bad: #f87171;
+      --cpu: #f87171; --gpu: #4ade80; --room: #60a5fa;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 16px; }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-bottom: 12px; }
+  h1 { font-size: 20px; margin: 0; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 20px 0 8px; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-weight: 600;
+           border: 1px solid var(--line); background: var(--card); }
+  .badge.on { color: var(--ok); border-color: currentColor; }
+  .badge.off { color: var(--warn); border-color: currentColor; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+  .tile { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .tile .label { font-size: 12px; color: var(--muted); }
+  .tile .value { font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .tile .value small { font-size: 13px; font-weight: 400; color: var(--muted); margin-left: 2px; }
+  .tile.stale .value { color: var(--muted); }
+  .tile .age { font-size: 11px; color: var(--muted); }
+  .tile.stale .age { color: var(--warn); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px; }
+  svg { display: block; width: 100%; height: 200px; }
+  .legend { display: flex; gap: 14px; font-size: 13px; margin-top: 6px; flex-wrap: wrap; }
+  .legend i { display: inline-block; width: 12px; height: 3px; vertical-align: middle; margin-right: 4px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 720px) { .cols { grid-template-columns: 1fr; } }
+  form { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; }
+  label { font-size: 13px; color: var(--muted); display: flex; flex-direction: column; gap: 3px; }
+  input, button { font: inherit; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--line);
+                  background: var(--bg); color: var(--ink); min-width: 0; }
+  button { background: var(--accent); color: #fff; border: 0; font-weight: 600; cursor: pointer; grid-column: 1 / -1; }
+  button:disabled { opacity: .6; cursor: default; }
+  #msg { grid-column: 1 / -1; font-size: 13px; min-height: 1.4em; }
+  #msg.err { color: var(--bad); } #msg.ok { color: var(--ok); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 5px 4px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 500; }
+  .kv { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; font-size: 13px; }
+  .kv span:nth-child(odd) { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Workload-aware cooling</h1>
+    <span>Controller <span id="mode" class="badge">…</span></span>
+    <span id="updated" class="muted"></span>
+  </header>
+
+  <h2>Temperatures</h2>
+  <div class="grid" id="temps"></div>
+  <h2>Actuators</h2>
+  <div class="grid" id="acts"></div>
+  <h2>Power and grid</h2>
+  <div class="grid" id="power"></div>
+
+  <h2>Last 30 minutes</h2>
+  <div class="card">
+    <svg id="chart" viewBox="0 0 800 200" preserveAspectRatio="none" role="img" aria-label="Temperatures, last 30 minutes"></svg>
+    <div class="legend">
+      <span><i style="background:var(--cpu)"></i>CPU die</span>
+      <span><i style="background:var(--gpu)"></i>GPU die</span>
+      <span><i style="background:var(--room)"></i>Room</span>
+      <span class="muted" id="range"></span>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div>
+      <h2>Announce a job</h2>
+      <div class="card">
+        <form id="job">
+          <label>Class
+            <input name="class" list="classes" value="train" required pattern="[a-z0-9_\-]{1,32}">
+            <datalist id="classes"><option>train</option><option>llm</option><option>furmark</option><option>cinebench</option></datalist>
+          </label>
+          <label>Starts in (min)<input name="lead" type="number" min="0" max="1440" step="0.5" value="2" required></label>
+          <label>Runs for (min)<input name="dur" type="number" min="0.5" max="2880" step="0.5" value="10" required></label>
+          <label>Write key (if set)<input name="key" type="password" autocomplete="off"></label>
+          <button type="submit">Announce</button>
+          <div id="msg"></div>
+        </form>
+        <p class="muted">The controller pre-cools during the lead time. Start the job yourself when it is due,
+          or use <code>cool-run</code> on the workstation, which also marks start and end.</p>
+      </div>
+    </div>
+    <div>
+      <h2>Controller step</h2>
+      <div class="card kv" id="ctrl"></div>
+      <h2>Jobs (24 h)</h2>
+      <div class="card"><table><thead><tr><th>Class</th><th>Start</th><th>Length</th><th>State</th></tr></thead>
+        <tbody id="jobs"></tbody></table></div>
+    </div>
+  </div>
+</main>
+<script>
+const GROUPS = {temps: ["cpu_die", "gpu_die", "room", "exhaust", "t_out"],
+                acts: ["levoit", "off_chassis", "off_cpu", "off_gpu"],
+                power: ["p_wall", "p_cpu", "p_gpu", "p_levoit", "ci"]};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const fmt = (v, d = 1) => v == null ? "–" : typeof v === "number" ? (Number.isInteger(v) ? String(v) : v.toFixed(d)) : esc(v);
+const age = s => s == null ? "no data" : s < 90 ? `${Math.round(s)} s ago` : s < 5400 ? `${Math.round(s / 60)} min ago` : `${(s / 3600).toFixed(1)} h ago`;
+const hhmm = iso => iso ? new Date(iso).toLocaleTimeString([], {hour: "2-digit", minute: "2-digit"}) : "–";
+const getJSON = async url => { const r = await fetch(url); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || r.statusText); return r.json(); };
+
+function tiles(id, keys, all) {
+  $(id).innerHTML = keys.map(k => {
+    const t = all[k];
+    return `<div class="tile${t.stale ? " stale" : ""}" title="${esc(t.field || "")}">
+      <div class="label">${esc(t.label)}</div>
+      <div class="value">${fmt(t.value, t.unit === "W" || t.unit.startsWith("g") ? 0 : 1)}<small>${esc(t.unit)}</small></div>
+      <div class="age">${age(t.age_s)}</div></div>`;
+  }).join("");
+}
+
+async function refreshPanel() {
+  try {
+    const p = await getJSON("api/panel");
+    for (const [id, keys] of Object.entries(GROUPS)) tiles(id, keys, p.tiles);
+    const c = p.controller, m = $("mode");
+    m.textContent = c.mode ? `${c.mode}${c.running ? "" : " (silent)"}` : "not running";
+    m.className = "badge " + (c.running ? "on" : "off");
+    const a = c.action || {};
+    $("ctrl").innerHTML = c.mode ? [
+      ["Last step", `${hhmm(c.time)} (${age(c.age_s)})`],
+      ["Levoit", fmt(a.levoit)], ["Fan offsets", `${fmt(a.off_chassis, 0)} / ${fmt(a.off_cpu, 0)} / ${fmt(a.off_gpu, 0)} %`],
+      ["Shield", c.shield ? "active" : "off"], ["Solve", c.solve_ms == null ? "–" : `${fmt(c.solve_ms, 0)} ms`],
+      ["Power forecast", `CPU ${fmt(c.power_forecast_w.cpu, 0)} W, GPU ${fmt(c.power_forecast_w.gpu, 0)} W`],
+    ].map(([k, v]) => `<span>${k}</span><span>${v}</span>`).join("") : `<span>State</span><span>no step in the last hour</span>`;
+    $("updated").textContent = "updated " + new Date().toLocaleTimeString();
+  } catch (e) { $("updated").textContent = "API error: " + e.message; }
+}
+
+async function refreshChart() {
+  const F = {"ws/hwinfo/t_cpu_pkg": "--cpu", "ws/nvml/t_gpu": "--gpu", "sensors/array/t_amb": "--room"};
+  try {
+    const w = await getJSON("api/window?start=-30m&every=15s&field=" + Object.keys(F).join(","));
+    const pts = Object.values(w.series).flat();
+    const svg = $("chart");
+    if (!pts.length) { svg.innerHTML = `<text x="400" y="100" text-anchor="middle" fill="currentColor" font-size="14">no data</text>`; return; }
+    const t0 = Date.parse(w.start) / 1000, t1 = Date.parse(w.stop) / 1000;
+    const vs = pts.map(p => p[1]).filter(v => v != null);
+    const step = Math.max(5, Math.ceil((Math.max(...vs) - Math.min(...vs)) / 4 / 5) * 5);
+    const lo = Math.floor(Math.min(...vs) / step) * step, hi = Math.max(lo + 2 * step, Math.ceil(Math.max(...vs) / step) * step);
+    const X = t => 40 + (t - t0) / (t1 - t0) * 755, Y = v => 190 - (v - lo) / (hi - lo) * 180;
+    let g = "";
+    for (let v = lo; v <= hi; v += step) {
+      g += `<line x1="40" x2="795" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/>` +
+           `<text x="34" y="${Y(v) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${Math.round(v)}</text>`;
+    }
+    for (const [f, color] of Object.entries(F)) {
+      const s = w.series[f].filter(p => p[1] != null);
+      if (s.length) g += `<polyline fill="none" stroke="var(${color})" stroke-width="2" vector-effect="non-scaling-stroke" points="${s.map(p => `${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(" ")}"/>`;
+    }
+    svg.innerHTML = g;
+    $("range").textContent = `°C, ${hhmm(w.start)}–${hhmm(w.stop)}, 15 s means`;
+  } catch (e) { $("range").textContent = "chart: " + e.message; }
+}
+
+async function refreshJobs() {
+  try {
+    const jobs = await getJSON("api/jobs?limit=8");
+    $("jobs").innerHTML = jobs.length ? jobs.map(j => `<tr><td>${esc(j.class)}</td><td>${hhmm(j.start_time)}${
+      j.starts_in_s > 0 ? ` <span class="muted">(in ${Math.ceil(j.starts_in_s / 60)} min)</span>` : ""}</td>
+      <td>${j.duration_s == null ? "–" : Math.round(j.duration_s / 60) + " min"}</td><td>${esc(j.state)}</td></tr>`).join("")
+      : `<tr><td colspan="4" class="muted">none</td></tr>`;
+  } catch (e) { $("jobs").innerHTML = `<tr><td colspan="4">${esc(e.message)}</td></tr>`; }
+}
+
+const form = $("job"), msg = $("msg");
+try { form.key.value = localStorage.getItem("apiWriteKey") || ""; } catch (e) {}
+form.addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const btn = form.querySelector("button");
+  btn.disabled = true; msg.className = ""; msg.textContent = "sending…";
+  const headers = {"Content-Type": "application/json"};
+  if (form.key.value) headers.Authorization = "Bearer " + form.key.value;
+  try { localStorage.setItem("apiWriteKey", form.key.value); } catch (e) {}
+  try {
+    const r = await fetch("api/jobs", {method: "POST", headers, body: JSON.stringify({
+      class: form.class.value.trim(), lead_s: +form.lead.value * 60, duration_s: +form.dur.value * 60})});
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(typeof d.detail === "string" ? d.detail : JSON.stringify(d.detail || r.statusText));
+    msg.className = "ok";
+    msg.textContent = `Announced job ${d.payload.job_id} (${d.payload.class}), starts ${hhmm(new Date(d.payload.start_ts * 1000).toISOString())}`;
+    setTimeout(refreshJobs, 1500);
+  } catch (e) { msg.className = "err"; msg.textContent = e.message; }
+  btn.disabled = false;
+});
+
+refreshPanel(); refreshChart(); refreshJobs();
+setInterval(refreshPanel, 5000); setInterval(refreshChart, 30000); setInterval(refreshJobs, 15000);
+</script>
+</body>
+</html>
